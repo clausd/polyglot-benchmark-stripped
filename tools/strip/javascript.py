@@ -111,7 +111,11 @@ def strip_expect_calls(src: str) -> str:
         except ValueError:
             out.append(src[m.start() :])
             break
-        arg_src = src[expect_open + 1 : expect_close]
+        # Extract, then strip surrounding whitespace and any trailing comma
+        # (JS allows `expect(X,)` — the trailing comma is part of the arg list,
+        # not the expression). Without this, `expect(f(x),).toBe(y)` becomes
+        # `f(x),;` which is a syntax error.
+        arg_src = src[expect_open + 1 : expect_close].strip().rstrip(",").rstrip()
 
         # Walk .chain(...) suffix
         j = expect_close + 1
