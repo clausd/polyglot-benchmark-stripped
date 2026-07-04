@@ -31,8 +31,12 @@ Transformations:
   `t.Skip*`, `t.Log*` is deleted. Empty `if` / `case` bodies are left in place;
   Go accepts them.
 - Statement-level calls to `b.Fatalf` etc. (benchmarks) similarly deleted.
-- Top-level `TestXxx` functions renamed to `TestCase001` positionally (so
-  even the function name doesn't reveal what's under test).
+- Top-level `TestXxx` functions renamed to `TestCase001` positionally.
+- In every `[]struct{...}{ CASES }` block, fields whose name contains
+  "expected" (case-insensitive) have their literal values in each case
+  replaced with a type-appropriate zero value (nil for map/slice/pointer/
+  interface, "" for string, 0 for numeric, false for bool). The struct field
+  declarations themselves are left in place so the test file still compiles.
 
 No AST parser needed. Pragmatic regex-based — tuned for Exercism polyglot Go
 files, not general Go.
@@ -192,8 +196,250 @@ def strip_t_asserts(src: str) -> str:
     return "".join(out)
 
 
+STRUCT_ARR_RE = re.compile(r"\[\]\s*struct\s*\{")
+
+FIELD_LINE_RE = re.compile(r"^\s*([A-Za-z_]\w*)\s+([A-Za-z_].*?)\s*(?://.*)?$")
+
+NUMERIC_GO_TYPES = frozenset({
+    "int", "int8", "int16", "int32", "int64",
+    "uint", "uint8", "uint16", "uint32", "uint64",
+    "byte", "rune", "uintptr", "float32", "float64",
+    "complex64", "complex128",
+})
+
+
+def is_oracle_field(name: str) -> bool:
+    """Field names that hold oracle answers. Substring match on "expected"
+    covers `expected`, `expectedFoo`, `errorExpected`, etc."""
+    lower = name.lower()
+    return (
+        "expected" in lower
+        or lower in {"want", "output", "correct", "result", "answer"}
+        or lower.startswith(("want", "output", "correct", "answer"))
+    )
+
+
+def zero_value_for_go_type(type_str: str) -> str:
+    t = type_str.strip()
+    if (
+        t.startswith(("[", "map[", "*", "chan ", "func("))
+        or t == "error"
+        or t == "interface{}"
+        or "interface{" in t
+    ):
+        return "nil"
+    if t == "string":
+        return '""'
+    if t == "bool":
+        return "false"
+    if t in NUMERIC_GO_TYPES:
+        return "0"
+    # Unknown / named struct types — nil compiles for pointer receivers only.
+    # For value structs `T{}` is safest; fall back to `nil` and let compile
+    # errors flag it so we can improve the mapping.
+    return "nil"
+
+
+def _parse_struct_fields(fields_src: str) -> dict[str, str]:
+    """Given the text between `struct {` and `}`, return {field_name: type_str}."""
+    out: dict[str, str] = {}
+    for line in fields_src.splitlines():
+        stripped = line.strip().rstrip(",")
+        if not stripped or stripped.startswith("//"):
+            continue
+        m = FIELD_LINE_RE.match(stripped)
+        if m:
+            out[m.group(1)] = m.group(2).strip()
+    return out
+
+
+def _nullify_field_value(case_content: str, fname: str, zero: str) -> str:
+    """In a single case's content (between its `{` and `}`), replace `fname: <expr>`
+    with `fname: <zero>`. The value may span multiple lines and nested brackets."""
+    pattern = re.compile(rf"\b{re.escape(fname)}\s*:\s*")
+    # iterate in reverse so index-based edits don't invalidate earlier positions
+    for m in reversed(list(pattern.finditer(case_content))):
+        val_start = m.end()
+        i = val_start
+        in_str = None
+        while i < len(case_content):
+            c = case_content[i]
+            if in_str:
+                if c == "\\" and in_str != "`":
+                    i += 2
+                    continue
+                if c == in_str:
+                    in_str = None
+            elif c in "\"'`":
+                in_str = c
+            elif c in "([{":
+                close_ch = ")]}"["([{".index(c)]
+                i = find_balanced(case_content, i, c, close_ch)
+            elif c in (",", "}"):
+                break
+            i += 1
+        case_content = case_content[:val_start] + zero + case_content[i:]
+    return case_content
+
+
+def _nullify_cases_in_array(arr_content: str, fields: dict[str, str]) -> str:
+    """Walk each top-level `{...}` case initializer inside arr_content, nullify."""
+    oracle_fields = {k: v for k, v in fields.items() if is_oracle_field(k)}
+    if not oracle_fields:
+        return arr_content
+    out = []
+    i = 0
+    while i < len(arr_content):
+        j = arr_content.find("{", i)
+        if j == -1:
+            out.append(arr_content[i:])
+            break
+        out.append(arr_content[i:j])
+        try:
+            close = find_balanced(arr_content, j, "{", "}")
+        except ValueError:
+            out.append(arr_content[j:])
+            break
+        case_content = arr_content[j + 1 : close]
+        for fname, ftype in oracle_fields.items():
+            case_content = _nullify_field_value(
+                case_content, fname, zero_value_for_go_type(ftype)
+            )
+        out.append("{" + case_content + "}")
+        i = close + 1
+    return "".join(out)
+
+
+def nullify_expected_fields(src: str) -> str:
+    """Find every `[]struct { FIELDS }{ CASES }` and nullify oracle field values."""
+    out = []
+    i = 0
+    while i < len(src):
+        m = STRUCT_ARR_RE.search(src, i)
+        if not m:
+            out.append(src[i:])
+            break
+        out.append(src[i : m.end()])
+        struct_open = m.end() - 1
+        try:
+            struct_close = find_balanced(src, struct_open, "{", "}")
+        except ValueError:
+            out.append(src[m.end() :])
+            break
+        fields_src = src[struct_open + 1 : struct_close]
+        fields = _parse_struct_fields(fields_src)
+        # emit through struct close
+        out.append(src[struct_open + 1 : struct_close + 1])
+        k = struct_close + 1
+        while k < len(src) and src[k].isspace():
+            k += 1
+        # There should be a `{...}` array literal next
+        if k >= len(src) or src[k] != "{":
+            i = k
+            continue
+        try:
+            arr_close = find_balanced(src, k, "{", "}")
+        except ValueError:
+            out.append(src[struct_close + 1 :])
+            break
+        # emit whitespace between struct close and array open
+        out.append(src[struct_close + 1 : k + 1])
+        arr_content = src[k + 1 : arr_close]
+        arr_content = _nullify_cases_in_array(arr_content, fields)
+        out.append(arr_content)
+        out.append("}")
+        i = arr_close + 1
+    return "".join(out)
+
+
+SHORT_DECL_RE = re.compile(
+    r"^(\s*)([A-Za-z_]\w*(?:\s*,\s*[A-Za-z_]\w*)*)\s*:=\s*(.+?)(?:\n|$)",
+    re.MULTILINE,
+)
+
+
+def _blank_unused_short_decls(src: str) -> str:
+    """
+    Go rejects "declared and not used" for locals. After stripping assertions,
+    tuple-unpack decls like `index, pins, err := f(...)` may leave unread names
+    on the LHS. Replace those with `_`. If all LHS names become `_`, drop the
+    `:= ` and leave the RHS as a bare call statement (Go accepts `f(...)` as
+    a statement).
+
+    Repeat until no changes — later passes may make earlier names unused
+    (e.g., `_, x := f(); _, _ := g(x)` scenario).
+    """
+    changed = True
+    while changed:
+        changed = False
+        # Work function-by-function to scope references correctly
+        out = []
+        i = 0
+        while i < len(src):
+            m = re.search(r"\bfunc\s+\w+\s*\([^)]*\)[^{;]*\{", src[i:])
+            if not m:
+                out.append(src[i:])
+                break
+            head_end = i + m.end()
+            out.append(src[i : head_end])
+            brace_pos = head_end - 1
+            try:
+                close = find_balanced(src, brace_pos, "{", "}")
+            except ValueError:
+                out.append(src[head_end:])
+                break
+            body = src[brace_pos + 1 : close]
+            new_body = _rewrite_body_short_decls(body)
+            if new_body != body:
+                changed = True
+            out.append(new_body)
+            out.append("}")
+            i = close + 1
+        src = "".join(out)
+    return src
+
+
+def _rewrite_body_short_decls(body: str) -> str:
+    """One pass: walk :=-decls, blank unused LHS idents."""
+    out = []
+    i = 0
+    while i < len(body):
+        m = SHORT_DECL_RE.search(body, i)
+        if not m:
+            out.append(body[i:])
+            break
+        # Only rewrite if this line's decl is at statement-level (indent-only prefix)
+        out.append(body[i : m.start()])
+        indent = m.group(1)
+        idents = [x.strip() for x in m.group(2).split(",")]
+        # Compute stmt end via find_stmt_end starting at RHS
+        rhs_start = m.start(3)
+        stmt_end = find_stmt_end(body, rhs_start)
+        rhs = body[rhs_start:stmt_end].rstrip("\n")
+        # References after this stmt (in the remainder of the body)
+        after = body[stmt_end:]
+        new_idents = []
+        for ident in idents:
+            if ident == "_":
+                new_idents.append("_")
+                continue
+            if re.search(rf"\b{re.escape(ident)}\b", after):
+                new_idents.append(ident)
+            else:
+                new_idents.append("_")
+        if all(n == "_" for n in new_idents):
+            # Just the RHS as a statement (assumes RHS is a call — polyglot pattern)
+            out.append(indent + rhs + "\n")
+        else:
+            out.append(indent + ", ".join(new_idents) + " := " + rhs + "\n")
+        i = stmt_end
+    return "".join(out)
+
+
 def strip_source(src: str) -> tuple[str, dict[str, str]]:
     src = strip_t_asserts(src)
+    src = nullify_expected_fields(src)
+    src = _blank_unused_short_decls(src)
     src, desc_map = rename_descriptions(src)
     src, fn_map = rename_test_fns(src)
     return src, {**desc_map, **fn_map}
