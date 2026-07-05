@@ -1,0 +1,19 @@
+{
+  "test_case_001": "garden with single student",
+  "test_case_002": "different garden with single student",
+  "test_case_003": "garden with two students",
+  "test_case_004": "second student's garden",
+  "test_case_005": "third student's garden",
+  "test_case_006": "for Alice, first student's garden",
+  "test_case_007": "for Bob, second student's garden",
+  "test_case_008": "for Charlie",
+  "test_case_009": "for David",
+  "test_case_010": "for Eve",
+  "test_case_011": "for Fred",
+  "test_case_012": "for Ginny",
+  "test_case_013": "for Harriet",
+  "test_case_014": "for Ileana",
+  "test_case_015": "for Joseph",
+  "test_case_016": "for Kincaid, second to last student's garden",
+  "test_case_017": "for Larry, last student's garden"
+}

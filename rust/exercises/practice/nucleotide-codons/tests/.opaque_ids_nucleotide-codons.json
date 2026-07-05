@@ -1,0 +1,13 @@
+{
+  "test_case_001": "methionine",
+  "test_case_002": "cysteine_tgt",
+  "test_case_003": "cysteine_tgy",
+  "test_case_004": "stop",
+  "test_case_005": "valine",
+  "test_case_006": "isoleucine",
+  "test_case_007": "arginine_name",
+  "test_case_008": "empty_is_invalid",
+  "test_case_009": "x_is_not_shorthand_so_is_invalid",
+  "test_case_010": "too_short_is_invalid",
+  "test_case_011": "too_long_is_invalid"
+}

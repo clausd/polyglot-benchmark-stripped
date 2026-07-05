@@ -1,0 +1,14 @@
+{
+  "test_case_001": "1 is an invalid card rank",
+  "test_case_002": "11 is an invalid card rank",
+  "test_case_003": "too few cards",
+  "test_case_004": "too many cards",
+  "test_case_005": "lack of rank",
+  "test_case_006": "lack of suit",
+  "test_case_007": "H is an invalid suit",
+  "test_case_008": "\u2665 is an invalid suit",
+  "test_case_009": "lack of spacing",
+  "test_case_010": "double suits after rank",
+  "TestCase001": "TestBestHandValid",
+  "TestCase002": "TestBestHandInvalid"
+}

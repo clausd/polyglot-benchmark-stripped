@@ -1,0 +1,15 @@
+{
+  "TestCase001": "TestSetInput",
+  "TestCase002": "TestBasicCompute1",
+  "TestCase003": "TestBasicCompute2",
+  "TestCase004": "TestCompute2Diamond",
+  "TestCase005": "TestCompute1Chain",
+  "TestCase006": "TestCompute2Tree",
+  "TestCase007": "TestBasicCallback",
+  "TestCase008": "TestOnlyCallOnChanges",
+  "TestCase009": "TestCallbackAddRemove",
+  "TestCase010": "TestMultipleCallbackRemoval",
+  "TestCase011": "TestRemoveIdempotence",
+  "TestCase012": "TestOnlyCallOnceOnMultipleDepChanges",
+  "TestCase013": "TestNoCallOnDepChangesResultingInNoChange"
+}

@@ -1,0 +1,9 @@
+{
+  "testCase001": "firstGenericVerse",
+  "testCase002": "lastGenericVerse",
+  "testCase003": "verseWithTwoBottles",
+  "testCase004": "verseWithOneBottle",
+  "testCase005": "firstTwoVerses",
+  "testCase006": "lastThreeVerses",
+  "testCase007": "allVerses"
+}

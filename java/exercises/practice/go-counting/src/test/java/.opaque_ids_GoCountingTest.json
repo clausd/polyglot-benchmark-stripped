@@ -1,0 +1,13 @@
+{
+  "testCase001": "blackCorner5x5BoardTest",
+  "testCase002": "whiteCenter5x5BoardTest",
+  "testCase003": "openCorner5x5BoardTest",
+  "testCase004": "stoneNotTerritory5x5Board",
+  "testCase005": "invalidXTooLow5x5Board",
+  "testCase006": "invalidXTooHigh5x5Board",
+  "testCase007": "invalidYTooLow5x5Board",
+  "testCase008": "invalidYTooHigh5x5Board",
+  "testCase009": "oneTerritoryIsWholeBoardTest",
+  "testCase010": "twoTerritoryRectangularBoardTest",
+  "testCase011": "twoRegionRectangularBoardTest"
+}

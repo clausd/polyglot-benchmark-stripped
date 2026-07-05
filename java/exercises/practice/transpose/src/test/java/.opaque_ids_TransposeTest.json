@@ -1,0 +1,14 @@
+{
+  "testCase001": "emptyString",
+  "testCase002": "twoCharactersInARow",
+  "testCase003": "twoCharactersInAColumn",
+  "testCase004": "simple",
+  "testCase005": "singleLine",
+  "testCase006": "firstLineLongerThanSecondLine",
+  "testCase007": "secondLineLongerThanFirstLine",
+  "testCase008": "mixedLineLength",
+  "testCase009": "square",
+  "testCase010": "rectangle",
+  "testCase011": "triangle",
+  "testCase012": "jaggedTriangle"
+}

@@ -1,0 +1,21 @@
+{
+  "test_case_001": "zero",
+  "test_case_002": "one",
+  "test_case_003": "fourteen",
+  "test_case_004": "twenty",
+  "test_case_005": "twenty_two",
+  "test_case_006": "thirty",
+  "test_case_007": "ninety_nine",
+  "test_case_008": "one_hundred",
+  "test_case_009": "one_hundred_twenty_three",
+  "test_case_010": "two_hundred",
+  "test_case_011": "nine_hundred_ninety_nine",
+  "test_case_012": "one_thousand",
+  "test_case_013": "one_thousand_two_hundred_thirty_four",
+  "test_case_014": "one_million",
+  "test_case_015": "one_million_two_thousand_three_hundred_forty_five",
+  "test_case_016": "one_billion",
+  "test_case_017": "a_big_number",
+  "test_case_018": "max_i64",
+  "test_case_019": "max_u64"
+}

@@ -1,0 +1,8 @@
+{
+  "test_case_001": "empty spiral",
+  "test_case_002": "trivial spiral",
+  "test_case_003": "spiral of size 2",
+  "test_case_004": "spiral of size 3",
+  "test_case_005": "spiral of size 4",
+  "test_case_006": "spiral of size 5"
+}

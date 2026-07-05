@@ -1,0 +1,16 @@
+{
+  "test_case_001": "test_input_cells_have_a_value",
+  "test_case_002": "test_an_input_cell_s_value_can_be_set",
+  "test_case_003": "test_compute_cells_calculate_initial_value",
+  "test_case_004": "test_compute_cells_take_inputs_in_the_right_order",
+  "test_case_005": "test_compute_cells_update_value_when_dependencies_are_changed",
+  "test_case_006": "test_compute_cells_can_depend_on_other_compute_cells",
+  "test_case_007": "test_compute_cells_fire_callbacks",
+  "test_case_008": "test_callback_cells_only_fire_on_change",
+  "test_case_009": "test_callbacks_do_not_report_already_reported_values",
+  "test_case_010": "test_callbacks_can_fire_from_multiple_cells",
+  "test_case_011": "test_callbacks_can_be_added_and_removed",
+  "test_case_012": "test_removing_a_callback_multiple_times_doesn_t_interfere_with_other_callbacks",
+  "test_case_013": "test_callbacks_should_only_be_called_once_even_if_multiple_dependencies_change",
+  "test_case_014": "test_callbacks_should_not_be_called_if_dependencies_change_but_output_value_doesn_t_change"
+}

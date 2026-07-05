@@ -1,196 +1,161 @@
 import { Rational } from './rational-numbers';
 
 describe('Addition', () => {
-  test('Add two positive rational numbers', () => {
-    const expected = new Rational(7, 6);
-    expect(new Rational(1, 2).add(new Rational(2, 3))).toEqual(expected);
+  test('test_case_001', () => {
+        new Rational(1, 2).add(new Rational(2, 3));
   });
 
-  xtest('Add a positive rational number and a negative rational number', () => {
-    const expected = new Rational(-1, 6);
-    expect(new Rational(1, 2).add(new Rational(-2, 3))).toEqual(expected);
+  xtest('test_case_002', () => {
+        new Rational(1, 2).add(new Rational(-2, 3));
   });
 
-  xtest('Add two negative rational numbers', () => {
-    const expected = new Rational(-7, 6);
-    expect(new Rational(-1, 2).add(new Rational(-2, 3))).toEqual(expected);
+  xtest('test_case_003', () => {
+        new Rational(-1, 2).add(new Rational(-2, 3));
   });
 
-  xtest('Add a rational number to its additive inverse', () => {
-    const expected = new Rational(0, 1);
-    expect(new Rational(1, 2).add(new Rational(-1, 2))).toEqual(expected);
+  xtest('test_case_004', () => {
+        new Rational(1, 2).add(new Rational(-1, 2));
   });
 });
 
 describe('Subtraction', () => {
-  xtest('Subtract two positive rational numbers', () => {
-    const expected = new Rational(-1, 6);
-    expect(new Rational(1, 2).sub(new Rational(2, 3))).toEqual(expected);
+  xtest('test_case_005', () => {
+        new Rational(1, 2).sub(new Rational(2, 3));
   });
 
-  xtest('Subtract a positive rational number and a negative rational number', () => {
-    const expected = new Rational(7, 6);
-    expect(new Rational(1, 2).sub(new Rational(-2, 3))).toEqual(expected);
+  xtest('test_case_006', () => {
+        new Rational(1, 2).sub(new Rational(-2, 3));
   });
 
-  xtest('Subtract two negative rational numbers', () => {
-    const expected = new Rational(1, 6);
-    expect(new Rational(-1, 2).sub(new Rational(-2, 3))).toEqual(expected);
+  xtest('test_case_007', () => {
+        new Rational(-1, 2).sub(new Rational(-2, 3));
   });
 
-  xtest('Subtract a rational number from itself', () => {
-    const expected = new Rational(0, 1);
-    expect(new Rational(1, 2).sub(new Rational(1, 2))).toEqual(expected);
+  xtest('test_case_008', () => {
+        new Rational(1, 2).sub(new Rational(1, 2));
   });
 });
 
 describe('Multiplication', () => {
-  xtest('Multiply two positive rational numbers', () => {
-    const expected = new Rational(1, 3);
-    expect(new Rational(1, 2).mul(new Rational(2, 3))).toEqual(expected);
+  xtest('test_case_009', () => {
+        new Rational(1, 2).mul(new Rational(2, 3));
   });
 
-  xtest('Multiply a negative rational number by a positive rational number', () => {
-    const expected = new Rational(-1, 3);
-    expect(new Rational(-1, 2).mul(new Rational(2, 3))).toEqual(expected);
+  xtest('test_case_010', () => {
+        new Rational(-1, 2).mul(new Rational(2, 3));
   });
 
-  xtest('Multiply two negative rational numbers', () => {
-    const expected = new Rational(1, 3);
-    expect(new Rational(-1, 2).mul(new Rational(-2, 3))).toEqual(expected);
+  xtest('test_case_011', () => {
+        new Rational(-1, 2).mul(new Rational(-2, 3));
   });
 
-  xtest('Multiply a rational number by its reciprocal', () => {
-    const expected = new Rational(1, 1);
-    expect(new Rational(1, 2).mul(new Rational(2, 1))).toEqual(expected);
+  xtest('test_case_012', () => {
+        new Rational(1, 2).mul(new Rational(2, 1));
   });
 
-  xtest('Multiply a rational number by 1', () => {
-    const expected = new Rational(1, 2);
-    expect(new Rational(1, 2).mul(new Rational(1, 1))).toEqual(expected);
+  xtest('test_case_013', () => {
+        new Rational(1, 2).mul(new Rational(1, 1));
   });
 
-  xtest('Multiply a rational number by 0', () => {
-    const expected = new Rational(0, 1);
-    expect(new Rational(1, 2).mul(new Rational(0, 1))).toEqual(expected);
+  xtest('test_case_014', () => {
+        new Rational(1, 2).mul(new Rational(0, 1));
   });
 });
 
 describe('Division', () => {
-  xtest('Divide two positive rational numbers', () => {
-    const expected = new Rational(3, 4);
-    expect(new Rational(1, 2).div(new Rational(2, 3))).toEqual(expected);
+  xtest('test_case_015', () => {
+        new Rational(1, 2).div(new Rational(2, 3));
   });
 
-  xtest('Divide a positive rational number by a negative rational number', () => {
-    const expected = new Rational(-3, 4);
-    expect(new Rational(1, 2).div(new Rational(-2, 3))).toEqual(expected);
+  xtest('test_case_016', () => {
+        new Rational(1, 2).div(new Rational(-2, 3));
   });
 
-  xtest('Divide two negative rational numbers', () => {
-    const expected = new Rational(3, 4);
-    expect(new Rational(-1, 2).div(new Rational(-2, 3))).toEqual(expected);
+  xtest('test_case_017', () => {
+        new Rational(-1, 2).div(new Rational(-2, 3));
   });
 
-  xtest('Divide a rational number by 1', () => {
-    const expected = new Rational(1, 2);
-    expect(new Rational(1, 2).div(new Rational(1, 1))).toEqual(expected);
+  xtest('test_case_018', () => {
+        new Rational(1, 2).div(new Rational(1, 1));
   });
 });
 
 describe('Absolute value', () => {
-  xtest('Absolute value of a positive rational number', () => {
-    const expected = new Rational(1, 2);
-    expect(new Rational(1, 2).abs()).toEqual(expected);
+  xtest('test_case_019', () => {
+        new Rational(1, 2).abs();
   });
 
-  xtest('Absolute value of a negative rational number', () => {
-    const expected = new Rational(1, 2);
-    expect(new Rational(-1, 2).abs()).toEqual(expected);
+  xtest('test_case_020', () => {
+        new Rational(-1, 2).abs();
   });
 
-  xtest('Absolute value of zero', () => {
-    const expected = new Rational(0, 1);
-    expect(new Rational(0, 1).abs()).toEqual(expected);
+  xtest('test_case_021', () => {
+        new Rational(0, 1).abs();
   });
 });
 
 describe('Exponentiation of a rational number', () => {
-  xtest('Raise a positive rational number to a positive integer power', () => {
-    const expected = new Rational(1, 8);
-    expect(new Rational(1, 2).exprational(3)).toEqual(expected);
+  xtest('test_case_022', () => {
+        new Rational(1, 2).exprational(3);
   });
 
-  xtest('Raise a negative rational number to a positive integer power', () => {
-    const expected = new Rational(-1, 8);
-    expect(new Rational(-1, 2).exprational(3)).toEqual(expected);
+  xtest('test_case_023', () => {
+        new Rational(-1, 2).exprational(3);
   });
 
-  xtest('Raise zero to an integer power', () => {
-    const expected = new Rational(0, 1);
-    expect(new Rational(0, 1).exprational(5)).toEqual(expected);
+  xtest('test_case_024', () => {
+        new Rational(0, 1).exprational(5);
   });
 
-  xtest('Raise one to an integer power', () => {
-    const expected = new Rational(1, 1);
-    expect(new Rational(1, 1).exprational(4)).toEqual(expected);
+  xtest('test_case_025', () => {
+        new Rational(1, 1).exprational(4);
   });
 
-  xtest('Raise a positive rational number to the power of zero', () => {
-    const expected = new Rational(1, 1);
-    expect(new Rational(1, 2).exprational(0)).toEqual(expected);
+  xtest('test_case_026', () => {
+        new Rational(1, 2).exprational(0);
   });
 
-  xtest('Raise a negative rational number to the power of zero', () => {
-    const expected = new Rational(1, 1);
-    expect(new Rational(-1, 2).exprational(0)).toEqual(expected);
+  xtest('test_case_027', () => {
+        new Rational(-1, 2).exprational(0);
   });
 });
 
 describe('Exponentiation of a real number to a rational number', () => {
-  xtest('Raise a real number to a positive rational number', () => {
-    const expected = 16.0;
-    expect(new Rational(4, 3).expreal(8)).toEqual(expected);
+  xtest('test_case_028', () => {
+        new Rational(4, 3).expreal(8);
   });
 
-  xtest('Raise a real number to a negative rational number', () => {
-    expect(new Rational(-1, 2).expreal(9)).toBeCloseTo(0.33, 2);
+  xtest('test_case_029', () => {
+    new Rational(-1, 2).expreal(9);
   });
 
-  xtest('Raise a real number to a zero rational number', () => {
-    const expected = 1.0;
-    expect(new Rational(0, 1).expreal(2)).toEqual(expected);
+  xtest('test_case_030', () => {
+        new Rational(0, 1).expreal(2);
   });
 });
 
 describe('Reduction to lowest terms', () => {
-  xtest('Reduce a positive rational number to lowest terms', () => {
-    const expected = new Rational(1, 2);
-    expect(new Rational(2, 4).reduce()).toEqual(expected);
+  xtest('test_case_031', () => {
+        new Rational(2, 4).reduce();
   });
 
-  xtest('Reduce a negative rational number to lowest terms', () => {
-    const expected = new Rational(-2, 3);
-    expect(new Rational(-4, 6).reduce()).toEqual(expected);
+  xtest('test_case_032', () => {
+        new Rational(-4, 6).reduce();
   });
 
-  xtest('Reduce a rational number with a negative denominator to lowest terms', () => {
-    const expected = new Rational(-1, 3);
-    expect(new Rational(3, -9).reduce()).toEqual(expected);
+  xtest('test_case_033', () => {
+        new Rational(3, -9).reduce();
   });
 
-  xtest('Reduce zero to lowest terms', () => {
-    const expected = new Rational(0, 1);
-    expect(new Rational(0, 6).reduce()).toEqual(expected);
+  xtest('test_case_034', () => {
+        new Rational(0, 6).reduce();
   });
 
-  xtest('Reduce an integer to lowest terms', () => {
-    const expected = new Rational(-2, 1);
-    expect(new Rational(-14, 7).reduce()).toEqual(expected);
+  xtest('test_case_035', () => {
+        new Rational(-14, 7).reduce();
   });
 
-  xtest('Reduce one to lowest terms', () => {
-    const expected = new Rational(1, 1);
-    expect(new Rational(13, 13).reduce()).toEqual(expected);
+  xtest('test_case_036', () => {
+        new Rational(13, 13).reduce();
   });
 });

@@ -1,0 +1,14 @@
+{
+  "test_case_001": "data_is_retained",
+  "test_case_002": "smaller_number_at_left_node",
+  "test_case_003": "same_number_at_left_node",
+  "test_case_004": "greater_number_at_right_node",
+  "test_case_005": "can_create_complex_tree",
+  "test_case_006": "can_sort_single_number",
+  "test_case_007": "can_sort_if_second_number_is_smaller_than_first",
+  "test_case_008": "can_sort_if_second_number_is_same_as_first",
+  "test_case_009": "can_sort_if_second_number_is_greater_than_first",
+  "test_case_010": "can_sort_complex_tree",
+  "test_case_011": "can_create_complex_tree_strings",
+  "test_case_012": "can_sort_complex_tree_strings"
+}

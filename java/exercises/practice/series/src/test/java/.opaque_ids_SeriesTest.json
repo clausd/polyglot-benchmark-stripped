@@ -1,0 +1,13 @@
+{
+  "testCase001": "slicesOfOneFromOne",
+  "testCase002": "slicesOfOneFromTwo",
+  "testCase003": "slicesOfTwo",
+  "testCase004": "slicesOfTwoOverlap",
+  "testCase005": "slicesIncludeDuplicates",
+  "testCase006": "slicesOfLongSeries",
+  "testCase007": "sliceLengthIsToolarge",
+  "testCase008": "sliceLengthIsWayToolarge",
+  "testCase009": "sliceLengthZero",
+  "testCase010": "sliceLengthNegative",
+  "testCase011": "emptySeries"
+}

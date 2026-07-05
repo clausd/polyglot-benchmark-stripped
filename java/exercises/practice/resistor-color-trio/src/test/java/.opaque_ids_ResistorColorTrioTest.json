@@ -1,0 +1,12 @@
+{
+  "testCase001": "testOrangeAndOrangeAndBlack",
+  "testCase002": "testBlueAndGreyAndBrown",
+  "testCase003": "testRedAndBlackAndRed",
+  "testCase004": "testGreenAndBrownAndOrange",
+  "testCase005": "testYellowAndVioletAndYellow",
+  "testCase006": "testBlueAndVioletAndBlue",
+  "testCase007": "testBlackAndBlackAndBlack",
+  "testCase008": "testWhiteAndWhiteAndWhite",
+  "testCase009": "testFirstTwoColorsMakeAnInvalidOctalNumber",
+  "testCase010": "testIgnoreExtraColors"
+}

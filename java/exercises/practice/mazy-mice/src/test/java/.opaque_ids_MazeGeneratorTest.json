@@ -1,0 +1,15 @@
+{
+  "testCase001": "theDimensionsOfTheMazeAreCorrect",
+  "testCase002": "theMazeContainsOnlyValidCharacters",
+  "testCase003": "theMazeHasOnlyOneEntranceOnTheLeftSide",
+  "testCase004": "theMazeHasSingleExitOnTheRightSideOfTheMaze",
+  "testCase005": "aMazeIsDifferentEachTimeItIsGenerated",
+  "testCase006": "twoMazesWithSameSeedShouldBeEqual",
+  "testCase007": "twoMazesWithDifferentSeedsShouldNotBeEqual",
+  "testCase008": "theMazeIsPerfect",
+  "testCase009": "theMazeIsPerfectWithSeed",
+  "testCase010": "shouldThrowExceptionWhenRowsIsLessThanFive",
+  "testCase011": "shouldThrowExceptionWhenColumnsIsLessThanFive",
+  "testCase012": "shouldThrowExceptionWhenRowsIsMoreThenHundred",
+  "testCase013": "shouldThrowExceptionWhenColumnsIsMoreThenHundred"
+}

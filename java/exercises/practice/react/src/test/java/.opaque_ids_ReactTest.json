@@ -1,0 +1,16 @@
+{
+  "testCase001": "testInputCellHasValue",
+  "testCase002": "testInputCellValueCanBeSet",
+  "testCase003": "testComputeCellCalculateInitialValue",
+  "testCase004": "testComputeCellsInTheRightOrder",
+  "testCase005": "testComputeCellsUpdateValueWhenDependenciesAreChanged",
+  "testCase006": "testComputeCellsCanDependOnOtherComputeCells",
+  "testCase007": "testComputeCellsFireCallbacks",
+  "testCase008": "testCallbacksOnlyFireOnChange",
+  "testCase009": "testCallbacksDoNotReportAlreadyReportedValues",
+  "testCase010": "testCallbacksCanFireFromMultipleCells",
+  "testCase011": "testCallbacksCanBeAddedAndRemoved",
+  "testCase012": "testRemovingACallbackMultipleTimesDoesntInterfereWithOtherCallbacks",
+  "testCase013": "testCallbacksShouldOnlyBeCalledOnceEvenIfMultipleDependenciesChange",
+  "testCase014": "testCallbacksShouldNotBeCalledIfDependenciesChangeButOutputValueDoesntChange"
+}

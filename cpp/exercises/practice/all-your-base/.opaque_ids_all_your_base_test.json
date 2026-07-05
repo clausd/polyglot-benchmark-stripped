@@ -1,0 +1,19 @@
+{
+  "test_case_001": "single_bit_one_to_decimal",
+  "test_case_002": "binary_to_single_decimal",
+  "test_case_003": "single_decimal_to_binary",
+  "test_case_004": "binary_to_multiple_decimal",
+  "test_case_005": "decimal_to_binary",
+  "test_case_006": "trinary_to_hexadecimal",
+  "test_case_007": "hexadecimal_to_trinary",
+  "test_case_008": "fifteen_bit_integer",
+  "test_case_009": "empty_list",
+  "test_case_010": "single_zero",
+  "test_case_011": "multiple_zeros",
+  "test_case_012": "leading_zeros",
+  "test_case_013": "first_base_is_one",
+  "test_case_014": "first_base_is_zero",
+  "test_case_015": "invalid_positive_digit",
+  "test_case_016": "second_base_is_one",
+  "test_case_017": "second_base_is_zero"
+}

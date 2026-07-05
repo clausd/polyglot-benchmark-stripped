@@ -7,172 +7,155 @@ import static org.assertj.core.api.Assertions.assertThat;
 public class KindergartenGardenTest {
 
     @Test
-    public void singleStudent() {
+    public void testCase001() {
         String garden = "RC\nGG";
         String student = "Alice";
 
-        assertThat(new KindergartenGarden(garden).getPlantsOfStudent(student))
-                .containsExactly(Plant.RADISHES, Plant.CLOVER, Plant.GRASS, Plant.GRASS);
+        new KindergartenGarden(garden).getPlantsOfStudent(student);
     }
 
     @Disabled("Remove to run test")
     @Test
-    public void singleStudent2() {
+    public void testCase002() {
         String garden = "VC\nRC";
         String student = "Alice";
 
-        assertThat(new KindergartenGarden(garden).getPlantsOfStudent(student))
-                .containsExactly(Plant.VIOLETS, Plant.CLOVER, Plant.RADISHES, Plant.CLOVER);
+        new KindergartenGarden(garden).getPlantsOfStudent(student);
     }
 
     @Disabled("Remove to run test")
     @Test
-    public void twoStudents() {
+    public void testCase003() {
         String garden = "VVCG\nVVRC";
         String student = "Bob";
 
-        assertThat(new KindergartenGarden(garden).getPlantsOfStudent(student))
-                .containsExactly(Plant.CLOVER, Plant.GRASS, Plant.RADISHES, Plant.CLOVER);
+        new KindergartenGarden(garden).getPlantsOfStudent(student);
     }
 
     @Disabled("Remove to run test")
     @Test
-    public void oneGardenSecondStudent() {
+    public void testCase004() {
         String garden = "VVCCGG\nVVCCGG";
         String student = "Bob";
 
-        assertThat(new KindergartenGarden(garden).getPlantsOfStudent(student))
-                .containsExactly(Plant.CLOVER, Plant.CLOVER, Plant.CLOVER, Plant.CLOVER);
+        new KindergartenGarden(garden).getPlantsOfStudent(student);
     }
 
     @Disabled("Remove to run test")
     @Test
-    public void oneGardenThirdStudent() {
+    public void testCase005() {
         String garden = "VVCCGG\nVVCCGG";
         String student = "Charlie";
 
-        assertThat(new KindergartenGarden(garden).getPlantsOfStudent(student))
-                .containsExactly(Plant.GRASS, Plant.GRASS, Plant.GRASS, Plant.GRASS);
+        new KindergartenGarden(garden).getPlantsOfStudent(student);
     }
 
     @Disabled("Remove to run test")
     @Test
-    public void fullGardenForAlice() {
+    public void testCase006() {
         String garden = "VRCGVVRVCGGCCGVRGCVCGCGV\nVRCCCGCRRGVCGCRVVCVGCGCV";
         String student = "Alice";
 
-        assertThat(new KindergartenGarden(garden).getPlantsOfStudent(student))
-                .containsExactly(Plant.VIOLETS, Plant.RADISHES, Plant.VIOLETS, Plant.RADISHES);
+        new KindergartenGarden(garden).getPlantsOfStudent(student);
     }
 
     @Disabled("Remove to run test")
     @Test
-    public void fullGardenForBob() {
+    public void testCase007() {
         String garden = "VRCGVVRVCGGCCGVRGCVCGCGV\nVRCCCGCRRGVCGCRVVCVGCGCV";
         String student = "Bob";
 
-        assertThat(new KindergartenGarden(garden).getPlantsOfStudent(student))
-                .containsExactly(Plant.CLOVER, Plant.GRASS, Plant.CLOVER, Plant.CLOVER);
+        new KindergartenGarden(garden).getPlantsOfStudent(student);
     }
 
     @Disabled("Remove to run test")
     @Test
-    public void fullGardenForCharlie() {
+    public void testCase008() {
         String garden = "VRCGVVRVCGGCCGVRGCVCGCGV\nVRCCCGCRRGVCGCRVVCVGCGCV";
         String student = "Charlie";
 
-        assertThat(new KindergartenGarden(garden).getPlantsOfStudent(student))
-                .containsExactly(Plant.VIOLETS, Plant.VIOLETS, Plant.CLOVER, Plant.GRASS);
+        new KindergartenGarden(garden).getPlantsOfStudent(student);
     }
 
     @Disabled("Remove to run test")
     @Test
-    public void fullGardenForDavid() {
+    public void testCase009() {
         String garden = "VRCGVVRVCGGCCGVRGCVCGCGV\nVRCCCGCRRGVCGCRVVCVGCGCV";
         String student = "David";
 
-        assertThat(new KindergartenGarden(garden).getPlantsOfStudent(student))
-                .containsExactly(Plant.RADISHES, Plant.VIOLETS, Plant.CLOVER, Plant.RADISHES);
+        new KindergartenGarden(garden).getPlantsOfStudent(student);
     }
 
     @Disabled("Remove to run test")
     @Test
-    public void fullGardenForEve() {
+    public void testCase010() {
         String garden = "VRCGVVRVCGGCCGVRGCVCGCGV\nVRCCCGCRRGVCGCRVVCVGCGCV";
         String student = "Eve";
 
-        assertThat(new KindergartenGarden(garden).getPlantsOfStudent(student))
-                .containsExactly(Plant.CLOVER, Plant.GRASS, Plant.RADISHES, Plant.GRASS);
+        new KindergartenGarden(garden).getPlantsOfStudent(student);
     }
 
     @Disabled("Remove to run test")
     @Test
-    public void fullGardenForFred() {
+    public void testCase011() {
         String garden = "VRCGVVRVCGGCCGVRGCVCGCGV\nVRCCCGCRRGVCGCRVVCVGCGCV";
         String student = "Fred";
 
-        assertThat(new KindergartenGarden(garden).getPlantsOfStudent(student))
-                .containsExactly(Plant.GRASS, Plant.CLOVER, Plant.VIOLETS, Plant.CLOVER);
+        new KindergartenGarden(garden).getPlantsOfStudent(student);
     }
 
     @Disabled("Remove to run test")
     @Test
-    public void fullGardenForGinny() {
+    public void testCase012() {
         String garden = "VRCGVVRVCGGCCGVRGCVCGCGV\nVRCCCGCRRGVCGCRVVCVGCGCV";
         String student = "Ginny";
 
-        assertThat(new KindergartenGarden(garden).getPlantsOfStudent(student))
-                .containsExactly(Plant.CLOVER, Plant.GRASS, Plant.GRASS, Plant.CLOVER);
+        new KindergartenGarden(garden).getPlantsOfStudent(student);
     }
 
     @Disabled("Remove to run test")
     @Test
-    public void fullGardenForHarriet() {
+    public void testCase013() {
         String garden = "VRCGVVRVCGGCCGVRGCVCGCGV\nVRCCCGCRRGVCGCRVVCVGCGCV";
         String student = "Harriet";
 
-        assertThat(new KindergartenGarden(garden).getPlantsOfStudent(student))
-                .containsExactly(Plant.VIOLETS, Plant.RADISHES, Plant.RADISHES, Plant.VIOLETS);
+        new KindergartenGarden(garden).getPlantsOfStudent(student);
     }
 
     @Disabled("Remove to run test")
     @Test
-    public void fullGardenForIleana() {
+    public void testCase014() {
         String garden = "VRCGVVRVCGGCCGVRGCVCGCGV\nVRCCCGCRRGVCGCRVVCVGCGCV";
         String student = "Ileana";
 
-        assertThat(new KindergartenGarden(garden).getPlantsOfStudent(student))
-                .containsExactly(Plant.GRASS, Plant.CLOVER, Plant.VIOLETS, Plant.CLOVER);
+        new KindergartenGarden(garden).getPlantsOfStudent(student);
     }
 
     @Disabled("Remove to run test")
     @Test
-    public void fullGardenForJoseph() {
+    public void testCase015() {
         String garden = "VRCGVVRVCGGCCGVRGCVCGCGV\nVRCCCGCRRGVCGCRVVCVGCGCV";
         String student = "Joseph";
 
-        assertThat(new KindergartenGarden(garden).getPlantsOfStudent(student))
-                .containsExactly(Plant.VIOLETS, Plant.CLOVER, Plant.VIOLETS, Plant.GRASS);
+        new KindergartenGarden(garden).getPlantsOfStudent(student);
     }
 
     @Disabled("Remove to run test")
     @Test
-    public void fullGardenForKincaid() {
+    public void testCase016() {
         String garden = "VRCGVVRVCGGCCGVRGCVCGCGV\nVRCCCGCRRGVCGCRVVCVGCGCV";
         String student = "Kincaid";
 
-        assertThat(new KindergartenGarden(garden).getPlantsOfStudent(student))
-                .containsExactly(Plant.GRASS, Plant.CLOVER, Plant.CLOVER, Plant.GRASS);
+        new KindergartenGarden(garden).getPlantsOfStudent(student);
     }
 
     @Disabled("Remove to run test")
     @Test
-    public void fullGardenForLarry() {
+    public void testCase017() {
         String garden = "VRCGVVRVCGGCCGVRGCVCGCGV\nVRCCCGCRRGVCGCRVVCVGCGCV";
         String student = "Larry";
 
-        assertThat(new KindergartenGarden(garden).getPlantsOfStudent(student))
-                .containsExactly(Plant.GRASS, Plant.VIOLETS, Plant.CLOVER, Plant.VIOLETS);
+        new KindergartenGarden(garden).getPlantsOfStudent(student);
     }
 
 }

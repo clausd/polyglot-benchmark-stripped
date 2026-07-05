@@ -1,0 +1,7 @@
+{
+  "test_case_001": "Degenerate case with a single 'A' row",
+  "test_case_002": "Degenerate case with no row containing 3 distinct groups of spaces",
+  "test_case_003": "Smallest non-degenerate case with odd diamond side length",
+  "test_case_004": "Smallest non-degenerate case with even diamond side length",
+  "test_case_005": "Largest possible diamond"
+}

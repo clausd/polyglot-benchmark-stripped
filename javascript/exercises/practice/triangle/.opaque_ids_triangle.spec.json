@@ -1,0 +1,21 @@
+{
+  "test_case_001": "all sides are equal",
+  "test_case_002": "any side is unequal",
+  "test_case_003": "no sides are equal",
+  "test_case_004": "all zero sides is not a triangle",
+  "test_case_005": "sides may be floats",
+  "test_case_006": "last two sides are equal",
+  "test_case_007": "first two sides are equal",
+  "test_case_008": "first and last sides are equal",
+  "test_case_009": "equilateral triangles are also isosceles",
+  "test_case_010": "no sides are equal",
+  "test_case_011": "first triangle inequality violation",
+  "test_case_012": "second triangle inequality violation",
+  "test_case_013": "third triangle inequality violation",
+  "test_case_014": "sides may be floats",
+  "test_case_015": "no sides are equal",
+  "test_case_016": "all sides are equal",
+  "test_case_017": "two sides are equal",
+  "test_case_018": "may not violate triangle inequality",
+  "test_case_019": "sides may be floats"
+}

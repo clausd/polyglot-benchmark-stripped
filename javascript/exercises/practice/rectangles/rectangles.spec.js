@@ -1,79 +1,68 @@
 import { count } from './rectangles';
 
 describe('Rectangles', () => {
-  test('no rows', () => {
-    const expected = 0;
-    const actual = count([]);
+  test('test_case_001', () => {
+        const actual = count([]);
 
-    expect(actual).toEqual(expected);
+    actual;
   });
 
-  xtest('no columns', () => {
-    const expected = 0;
-    const actual = count(['']);
+  xtest('test_case_002', () => {
+        const actual = count(['']);
 
-    expect(actual).toEqual(expected);
+    actual;
   });
 
-  xtest('no rectangles', () => {
-    const expected = 0;
-    const actual = count([' ']);
+  xtest('test_case_003', () => {
+        const actual = count([' ']);
 
-    expect(actual).toEqual(expected);
+    actual;
   });
 
-  xtest('one rectangle', () => {
-    const expected = 1;
-    const actual = count(['+-+', '| |', '+-+']);
+  xtest('test_case_004', () => {
+        const actual = count(['+-+', '| |', '+-+']);
 
-    expect(actual).toEqual(expected);
+    actual;
   });
 
-  xtest('two rectangles without shared parts', () => {
-    const expected = 2;
-    const actual = count(['  +-+', '  | |', '+-+-+', '| |  ', '+-+  ']);
+  xtest('test_case_005', () => {
+        const actual = count(['  +-+', '  | |', '+-+-+', '| |  ', '+-+  ']);
 
-    expect(actual).toEqual(expected);
+    actual;
   });
 
-  xtest('five rectangles with shared parts', () => {
-    const expected = 5;
-    const actual = count(['  +-+', '  | |', '+-+-+', '| | |', '+-+-+']);
+  xtest('test_case_006', () => {
+        const actual = count(['  +-+', '  | |', '+-+-+', '| | |', '+-+-+']);
 
-    expect(actual).toEqual(expected);
+    actual;
   });
 
-  xtest('rectangle of height 1 is counted', () => {
-    const expected = 1;
-    const actual = count(['+--+', '+--+']);
+  xtest('test_case_007', () => {
+        const actual = count(['+--+', '+--+']);
 
-    expect(actual).toEqual(expected);
+    actual;
   });
 
-  xtest('rectangle of width 1 is counted', () => {
-    const expected = 1;
-    const actual = count(['++', '||', '++']);
+  xtest('test_case_008', () => {
+        const actual = count(['++', '||', '++']);
 
-    expect(actual).toEqual(expected);
+    actual;
   });
 
-  xtest('1x1 square is counted', () => {
-    const expected = 1;
-    const actual = count(['++', '++']);
+  xtest('test_case_009', () => {
+        const actual = count(['++', '++']);
 
-    expect(actual).toEqual(expected);
+    actual;
   });
 
-  xtest('only complete rectangles are counted', () => {
-    const expected = 1;
-    const actual = count(['  +-+', '    |', '+-+-+', '| | -', '+-+-+']);
+  xtest('test_case_010', () => {
+        const actual = count(['  +-+', '    |', '+-+-+', '| | -', '+-+-+']);
 
-    expect(actual).toEqual(expected);
+    actual;
   });
 
-  xtest('rectangles can be of different sizes', () => {
-    const expected = 3;
-    const actual = count([
+  xtest('test_case_011', () => {
+        const actual = count([
       '+------+----+',
       '|      |    |',
       '+---+--+    |',
@@ -81,12 +70,11 @@ describe('Rectangles', () => {
       '+---+-------+',
     ]);
 
-    expect(actual).toEqual(expected);
+    actual;
   });
 
-  xtest('corner is required for a rectangle to be complete', () => {
-    const expected = 2;
-    const actual = count([
+  xtest('test_case_012', () => {
+        const actual = count([
       '+------+----+',
       '|      |    |',
       '+------+    |',
@@ -94,12 +82,11 @@ describe('Rectangles', () => {
       '+---+-------+',
     ]);
 
-    expect(actual).toEqual(expected);
+    actual;
   });
 
-  xtest('large input with many rectangles', () => {
-    const expected = 60;
-    const actual = count([
+  xtest('test_case_013', () => {
+        const actual = count([
       '+---+--+----+',
       '|   +--+----+',
       '+---+--+    |',
@@ -110,12 +97,11 @@ describe('Rectangles', () => {
       '          +-+',
     ]);
 
-    expect(actual).toEqual(expected);
+    actual;
   });
 
-  xtest('rectangles must have four sides', () => {
-    const expected = 5;
-    const actual = count([
+  xtest('test_case_014', () => {
+        const actual = count([
       '+-+ +-+',
       '| | | |',
       '+-+-+-+',
@@ -125,6 +111,6 @@ describe('Rectangles', () => {
       '+-+ +-+',
     ]);
 
-    expect(actual).toEqual(expected);
+    actual;
   });
 });

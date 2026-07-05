@@ -1,0 +1,12 @@
+{
+  "test_case_001": "a new school has an empty roster",
+  "test_case_002": "adding a student adds them to the roster for the given grade",
+  "test_case_003": "adding more students to the same grade adds them to the roster",
+  "test_case_004": "adding students to different grades adds them to the roster",
+  "test_case_005": "grade returns the students in that grade in alphabetical order",
+  "test_case_006": "grade returns an empty array if there are no students in that grade",
+  "test_case_007": "the students names in each grade in the roster are sorted",
+  "test_case_008": "roster cannot be modified outside of module",
+  "test_case_009": "roster cannot be modified outside of module using grade()",
+  "test_case_010": "a student can't be in two different grades"
+}

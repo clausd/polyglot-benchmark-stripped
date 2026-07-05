@@ -1,0 +1,15 @@
+{
+  "testCase001": "emptyInput",
+  "testCase002": "treeWithNoNodes",
+  "testCase003": "nodeWithoutTree",
+  "testCase004": "nodeWithoutProperties",
+  "testCase005": "singleNodeTree",
+  "testCase006": "multipleProperties",
+  "testCase007": "propertiesWithoutDelimiter",
+  "testCase008": "allLowercaseProperty",
+  "testCase009": "upperAndLowercaseProperty",
+  "testCase010": "twoNodes",
+  "testCase011": "twoChildTrees",
+  "testCase012": "multiplePropertyValues",
+  "testCase013": "escapedProperty"
+}

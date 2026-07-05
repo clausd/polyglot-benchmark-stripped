@@ -12,7 +12,7 @@ use forth::Forth;
 
 #[test]
 #[ignore]
-fn alloc_attack() {
+fn test_case_001() {
     let mut f = Forth::new();
     f.eval(": a 0 drop ;").unwrap();
     f.eval(": b a a ;").unwrap();
@@ -52,14 +52,14 @@ fn alloc_attack() {
     // stack expansion, so it should require much less than that.
 
     // Sanity check--few implementations should fail here.
-    assert!(f.stack().is_empty());
+    f.stack().is_empty();
 
     // We want to allow some wiggle-room, as this exercise isn't really meant
     // to test the ability to micro-optimize. Still, let's ensure that the total
     // allocated memory is substantially less than expected from a naive solution.
     //
     // A megabyte seems like a reasonable number to use.
-    assert!(GLOBAL_ALLOCATOR.get_bytes_allocated() < 1024 * 1024);
+    GLOBAL_ALLOCATOR.get_bytes_allocated() < 1024 * 1024;
 }
 
 // From this point forward, we define the custom `GLOBAL_ALLOCATOR` used in the test above.

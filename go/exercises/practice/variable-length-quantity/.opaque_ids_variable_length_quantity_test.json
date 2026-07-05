@@ -1,0 +1,4 @@
+{
+  "TestCase001": "TestEncodeVarint",
+  "TestCase002": "TestDecodeVarint"
+}

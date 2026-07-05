@@ -1,0 +1,12 @@
+{
+  "test_case_001": "puzzle_with_three_letters",
+  "test_case_002": "solution_must_have_unique_value_for_each_letter",
+  "test_case_003": "leading_zero_solution_is_invalid",
+  "test_case_004": "puzzle_with_two_digits_final_carry",
+  "test_case_005": "puzzle_with_four_letters",
+  "test_case_006": "puzzle_with_six_letters",
+  "test_case_007": "puzzle_with_seven_letters",
+  "test_case_008": "puzzle_with_eight_letters",
+  "test_case_009": "puzzle_with_ten_letters",
+  "test_case_010": "puzzle_with_ten_letters_and_199_addends"
+}

@@ -1,0 +1,6 @@
+{
+  "test_case_001": "test_has_name",
+  "test_case_002": "test_name_sticks",
+  "test_case_003": "test_different_robots_have_different_names",
+  "test_case_004": "test_reset_name"
+}

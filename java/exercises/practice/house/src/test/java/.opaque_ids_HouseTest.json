@@ -1,0 +1,16 @@
+{
+  "testCase001": "verseOne",
+  "testCase002": "verseTwo",
+  "testCase003": "verseThree",
+  "testCase004": "verseFour",
+  "testCase005": "verseFive",
+  "testCase006": "verseSix",
+  "testCase007": "verseSeven",
+  "testCase008": "verseEight",
+  "testCase009": "verseNine",
+  "testCase010": "verse10",
+  "testCase011": "verse11",
+  "testCase012": "verse12",
+  "testCase013": "multipleVerses",
+  "testCase014": "wholeRhyme"
+}

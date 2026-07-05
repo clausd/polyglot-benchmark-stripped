@@ -1,0 +1,16 @@
+{
+  "TestCase001": "TestEmptyListHasSizeZero",
+  "TestCase002": "TestSingletonListHasSizeOne",
+  "TestCase003": "TestNonEmptyListHasCorrectSize",
+  "TestCase004": "TestListHasCorrectSizeAfterPop",
+  "TestCase005": "TestListHasCorrectSizeAfterPush",
+  "TestCase006": "TestEmptyListToEmptyArray",
+  "TestCase007": "TestNonEmptyListToArray",
+  "TestCase008": "TestPopFromEmptyList",
+  "TestCase009": "TestPopFromNonEmptyList",
+  "TestCase010": "TestPushToEmptyList",
+  "TestCase011": "TestPushToNonEmptyList",
+  "TestCase012": "TestPushAndPop",
+  "TestCase013": "TestReverseEmptyList",
+  "TestCase014": "TestReverseNonEmptyList"
+}

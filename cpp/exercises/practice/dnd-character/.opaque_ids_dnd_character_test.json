@@ -1,0 +1,20 @@
+{
+  "test_case_001": "ability modifier for score 3 is -4",
+  "test_case_002": "ability modifier for score 4 is -3",
+  "test_case_003": "ability modifier for score 5 is -3",
+  "test_case_004": "ability modifier for score 6 is -2",
+  "test_case_005": "ability modifier for score 7 is -2",
+  "test_case_006": "ability modifier for score 8 is -1",
+  "test_case_007": "ability modifier for score 9 is -1",
+  "test_case_008": "ability modifier for score 10 is 0",
+  "test_case_009": "ability modifier for score 11 is 0",
+  "test_case_010": "ability modifier for score 12 is +1",
+  "test_case_011": "ability modifier for score 13 is +1",
+  "test_case_012": "ability modifier for score 14 is +2",
+  "test_case_013": "ability modifier for score 15 is +2",
+  "test_case_014": "ability modifier for score 16 is +3",
+  "test_case_015": "ability modifier for score 17 is +3",
+  "test_case_016": "ability modifier for score 18 is +4",
+  "test_case_017": "random ability is within range",
+  "test_case_018": "random character is valid"
+}

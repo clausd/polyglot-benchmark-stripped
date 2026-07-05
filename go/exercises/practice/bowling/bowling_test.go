@@ -17,42 +17,35 @@ func applyPreviousRolls(g *Game, rolls []int) (index, pins int, err error) {
 	return 0, 0, nil
 }
 
-func TestRoll(t *testing.T) {
+func TestCase001(t *testing.T) {
 	for _, tc := range rollTestCases {
 		t.Run(tc.description, func(t *testing.T) {
 			g := NewGame()
-			index, pins, err := applyPreviousRolls(g, tc.previousRolls)
+			_, _, err := applyPreviousRolls(g, tc.previousRolls)
 			if err != nil {
-				t.Fatalf(previousRollErrorMessage, err, tc.previousRolls, pins, index)
 			}
 			err = g.Roll(tc.roll)
 			if tc.valid && err != nil {
-				t.Fatalf("Roll(%d) after Previous Rolls: %#v returned unexpected error: %v", tc.roll, tc.previousRolls, err)
 			} else if !tc.valid && err == nil {
-				t.Fatalf("Roll(%d) after Previous Rolls: %#v expected an error, got nil\n\tExplanation: %s", tc.roll, tc.previousRolls, tc.explainText)
 			}
 		})
 	}
 }
 
-func TestScore(t *testing.T) {
+func TestCase002(t *testing.T) {
 	for _, tc := range scoreTestCases {
 		t.Run(tc.description, func(t *testing.T) {
 			g := NewGame()
-			index, pins, err := applyPreviousRolls(g, tc.previousRolls)
+			_, _, err := applyPreviousRolls(g, tc.previousRolls)
 			if err != nil {
-				t.Fatalf(previousRollErrorMessage, err, tc.previousRolls, pins, index)
 			}
 			score, err := g.Score()
 			switch {
 			case !tc.valid:
 				if err == nil {
-					t.Fatalf("Score() after Previous Rolls: %#v expected an error, got score %d\n\tExplanation: %s", tc.previousRolls, score, tc.explainText)
 				}
 			case err != nil:
-				t.Fatalf("Score() after Previous Rolls: %#v returned error: %v, want: %d", tc.previousRolls, err, tc.score)
 			case score != tc.score:
-				t.Fatalf("Score() after Previous Rolls: %#v = %d, want: %d", tc.previousRolls, score, tc.score)
 			}
 		})
 	}

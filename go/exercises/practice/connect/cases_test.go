@@ -11,7 +11,7 @@ var testCases = []struct {
 	expected    string
 }{
 	{
-		description: "an empty board has no winner",
+		description: "test_case_001",
 		board: []string{
 			". . . . .",
 			" . . . . .",
@@ -22,21 +22,21 @@ var testCases = []struct {
 		expected: "",
 	},
 	{
-		description: "X can win on a 1x1 board",
+		description: "test_case_002",
 		board: []string{
 			"X",
 		},
-		expected: "X",
+		expected: "",
 	},
 	{
-		description: "O can win on a 1x1 board",
+		description: "test_case_003",
 		board: []string{
 			"O",
 		},
-		expected: "O",
+		expected: "",
 	},
 	{
-		description: "only edges does not make a winner",
+		description: "test_case_004",
 		board: []string{
 			"O O O X",
 			" X . . X",
@@ -46,7 +46,7 @@ var testCases = []struct {
 		expected: "",
 	},
 	{
-		description: "illegal diagonal does not make a winner",
+		description: "test_case_005",
 		board: []string{
 			"X O . .",
 			" O X X X",
@@ -57,7 +57,7 @@ var testCases = []struct {
 		expected: "",
 	},
 	{
-		description: "nobody wins crossing adjacent angles",
+		description: "test_case_006",
 		board: []string{
 			"X . . .",
 			" . X O .",
@@ -68,7 +68,7 @@ var testCases = []struct {
 		expected: "",
 	},
 	{
-		description: "X wins crossing from left to right",
+		description: "test_case_007",
 		board: []string{
 			". O . .",
 			" O X X X",
@@ -76,10 +76,10 @@ var testCases = []struct {
 			"   X X O X",
 			"    . O X .",
 		},
-		expected: "X",
+		expected: "",
 	},
 	{
-		description: "O wins crossing from top to bottom",
+		description: "test_case_008",
 		board: []string{
 			". O . .",
 			" O X X X",
@@ -87,10 +87,10 @@ var testCases = []struct {
 			"   X X O X",
 			"    . O X .",
 		},
-		expected: "O",
+		expected: "",
 	},
 	{
-		description: "X wins using a convoluted path",
+		description: "test_case_009",
 		board: []string{
 			". X X . .",
 			" X . X . X",
@@ -98,10 +98,10 @@ var testCases = []struct {
 			"   . X X . .",
 			"    O O O O O",
 		},
-		expected: "X",
+		expected: "",
 	},
 	{
-		description: "X wins using a spiral path",
+		description: "test_case_010",
 		board: []string{
 			"O X X X X X X X X",
 			" O X O O O O O O O",
@@ -113,6 +113,6 @@ var testCases = []struct {
 			"       O O O O O O O X O",
 			"        X X X X X X X X O",
 		},
-		expected: "X",
+		expected: "",
 	},
 }

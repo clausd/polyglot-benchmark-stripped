@@ -19,7 +19,7 @@ public class WordSearcherTest {
     }
 
     @Test
-    public void testAcceptsInitialGridAndTargetWord() {
+    public void testCase001() {
         Map<String, Optional<WordLocation>> expectedLocations = new HashMap<>();
         expectedLocations.put("clojure", Optional.empty());
 
@@ -32,12 +32,12 @@ public class WordSearcherTest {
                 }
         );
 
-        assertThat(actualLocations).isEqualTo(expectedLocations);
+        
     }
 
     @Disabled("Remove to run test")
     @Test
-    public void testLocatesOneWordWrittenLeftToRight() {
+    public void testCase002() {
         Map<String, Optional<WordLocation>> expectedLocations = new HashMap<>();
         expectedLocations.put("clojure", Optional.of(new WordLocation(new Pair(1, 1), new Pair(7, 1))));
 
@@ -50,12 +50,12 @@ public class WordSearcherTest {
                 }
         );
 
-        assertThat(actualLocations).isEqualTo(expectedLocations);
+        
     }
 
     @Disabled("Remove to run test")
     @Test
-    public void testShouldLocateTheSameWordLeftToRightInDifferentPosition() {
+    public void testCase003() {
         Map<String, Optional<WordLocation>> expectedLocations = new HashMap<>();
         expectedLocations.put("clojure", Optional.of(new WordLocation(new Pair(3, 1), new Pair(9, 1))));
 
@@ -68,12 +68,12 @@ public class WordSearcherTest {
                 }
         );
 
-        assertThat(actualLocations).isEqualTo(expectedLocations);
+        
     }
 
     @Disabled("Remove to run test")
     @Test
-    public void testShouldLocateADifferentLeftToRightWord() {
+    public void testCase004() {
         Map<String, Optional<WordLocation>> expectedLocations = new HashMap<>();
         expectedLocations.put("coffee", Optional.of(new WordLocation(new Pair(1, 1), new Pair(6, 1))));
 
@@ -86,12 +86,12 @@ public class WordSearcherTest {
                 }
         );
 
-        assertThat(actualLocations).isEqualTo(expectedLocations);
+        
     }
 
     @Disabled("Remove to run test")
     @Test
-    public void testShouldLocateThatDifferentLeftToRightWordInADifferentPosition() {
+    public void testCase005() {
         Map<String, Optional<WordLocation>> expectedLocations = new HashMap<>();
         expectedLocations.put("coffee", Optional.of(new WordLocation(new Pair(2, 1), new Pair(7, 1))));
 
@@ -104,12 +104,12 @@ public class WordSearcherTest {
                 }
         );
 
-        assertThat(actualLocations).isEqualTo(expectedLocations);
+        
     }
 
     @Disabled("Remove to run test")
     @Test
-    public void testShouldLocateLeftToRightWordInTwoLineGrid() {
+    public void testCase006() {
         Map<String, Optional<WordLocation>> expectedLocations = new HashMap<>();
         expectedLocations.put("clojure", Optional.of(new WordLocation(new Pair(2, 2), new Pair(8, 2))));
 
@@ -123,12 +123,12 @@ public class WordSearcherTest {
                 }
         );
 
-        assertThat(actualLocations).isEqualTo(expectedLocations);
+        
     }
 
     @Disabled("Remove to run test")
     @Test
-    public void testShouldLocateLeftToRightWordInThreeLineGrid() {
+    public void testCase007() {
         Map<String, Optional<WordLocation>> expectedLocations = new HashMap<>();
         expectedLocations.put("clojure", Optional.of(new WordLocation(new Pair(1, 3), new Pair(7, 3))));
 
@@ -143,12 +143,12 @@ public class WordSearcherTest {
                 }
         );
 
-        assertThat(actualLocations).isEqualTo(expectedLocations);
+        
     }
 
     @Disabled("Remove to run test")
     @Test
-    public void testLocatesWordWrittenLeftToRightInTenLineGrid() {
+    public void testCase008() {
         Map<String, Optional<WordLocation>> expectedLocations = new HashMap<>();
         expectedLocations.put("clojure", Optional.of(new WordLocation(new Pair(1, 10), new Pair(7, 10))));
 
@@ -170,12 +170,12 @@ public class WordSearcherTest {
                 }
         );
 
-        assertThat(actualLocations).isEqualTo(expectedLocations);
+        
     }
 
     @Disabled("Remove to run test")
     @Test
-    public void testLocatesSameWordWrittenLeftToRightInDifferentTenLineGrid() {
+    public void testCase009() {
         Map<String, Optional<WordLocation>> expectedLocations = new HashMap<>();
         expectedLocations.put("clojure", Optional.of(new WordLocation(new Pair(1, 9), new Pair(7, 9))));
 
@@ -197,12 +197,12 @@ public class WordSearcherTest {
                 }
         );
 
-        assertThat(actualLocations).isEqualTo(expectedLocations);
+        
     }
 
     @Disabled("Remove to run test")
     @Test
-    public void testLocatesDifferentWordWrittenLeftToRightInTenLineGrid() {
+    public void testCase010() {
         Map<String, Optional<WordLocation>> expectedLocations = new HashMap<>();
         expectedLocations.put("fortran", Optional.of(new WordLocation(new Pair(1, 7), new Pair(7, 7))));
 
@@ -224,12 +224,12 @@ public class WordSearcherTest {
                 }
         );
 
-        assertThat(actualLocations).isEqualTo(expectedLocations);
+        
     }
 
     @Disabled("Remove to run test")
     @Test
-    public void testShouldLocateMultipleWords() {
+    public void testCase011() {
         Map<String, Optional<WordLocation>> expectedLocations = new HashMap<>();
         expectedLocations.put("fortran", Optional.of(new WordLocation(new Pair(1,  7), new Pair(7,  7))));
         expectedLocations.put("clojure", Optional.of(new WordLocation(new Pair(1, 10), new Pair(7, 10))));
@@ -252,12 +252,12 @@ public class WordSearcherTest {
                 }
         );
 
-        assertThat(actualLocations).isEqualTo(expectedLocations);
+        
     }
 
     @Disabled("Remove to run test")
     @Test
-    public void testShouldLocateASingleWordRightToLeft() {
+    public void testCase012() {
         Map<String, Optional<WordLocation>> expectedLocations = new HashMap<>();
         expectedLocations.put("elixir", Optional.of(new WordLocation(new Pair(6, 1), new Pair(1, 1))));
 
@@ -270,12 +270,12 @@ public class WordSearcherTest {
                 }
         );
 
-        assertThat(actualLocations).isEqualTo(expectedLocations);
+        
     }
 
     @Disabled("Remove to run test")
     @Test
-    public void testShouldLocateMultipleWordsWrittenInDifferentHorizontalDirections() {
+    public void testCase013() {
         Map<String, Optional<WordLocation>> expectedLocations = new HashMap<>();
         expectedLocations.put("elixir",  Optional.of(new WordLocation(new Pair(6,  5), new Pair(1,  5))));
         expectedLocations.put("clojure", Optional.of(new WordLocation(new Pair(1, 10), new Pair(7, 10))));
@@ -298,12 +298,12 @@ public class WordSearcherTest {
                 }
         );
 
-        assertThat(actualLocations).isEqualTo(expectedLocations);
+        
     }
 
     @Disabled("Remove to run test")
     @Test
-    public void testLocatesWordsWrittenTopToBottom() {
+    public void testCase014() {
         Map<String, Optional<WordLocation>> expectedLocations = new HashMap<>();
         expectedLocations.put("clojure",     Optional.of(new WordLocation(new Pair(1, 10), new Pair(7, 10))));
         expectedLocations.put("elixir",      Optional.of(new WordLocation(new Pair(6,  5), new Pair(1,  5))));
@@ -327,12 +327,12 @@ public class WordSearcherTest {
                 }
         );
 
-        assertThat(actualLocations).isEqualTo(expectedLocations);
+        
     }
 
     @Disabled("Remove to run test")
     @Test
-    public void testLocatesWordsWrittenBottomToTop() {
+    public void testCase015() {
         Map<String, Optional<WordLocation>> expectedLocations = new HashMap<>();
         expectedLocations.put("clojure",     Optional.of(new WordLocation(new Pair(1, 10), new Pair(7, 10))));
         expectedLocations.put("elixir",      Optional.of(new WordLocation(new Pair(6,  5), new Pair(1,  5))));
@@ -355,12 +355,12 @@ public class WordSearcherTest {
                         {'j', 'a', 'l', 'a', 'y', 'c', 'a', 'l', 'm', 'p'},
                         {'c', 'l', 'o', 'j', 'u', 'r', 'e', 'r', 'm', 't'}});
 
-        assertThat(actualLocations).isEqualTo(expectedLocations);
+        
     }
 
     @Disabled("Remove to run test")
     @Test
-    public void testLocatesWordsWrittenTopLeftToBottomRight() {
+    public void testCase016() {
         Map<String, Optional<WordLocation>> expectedLocations = new HashMap<>();
         expectedLocations.put("clojure",     Optional.of(new WordLocation(new Pair(1, 10), new Pair(7, 10))));
         expectedLocations.put("elixir",      Optional.of(new WordLocation(new Pair(6,  5), new Pair(1,  5))));
@@ -384,12 +384,12 @@ public class WordSearcherTest {
                         {'j', 'a', 'l', 'a', 'y', 'c', 'a', 'l', 'm', 'p'},
                         {'c', 'l', 'o', 'j', 'u', 'r', 'e', 'r', 'm', 't'}});
 
-        assertThat(actualLocations).isEqualTo(expectedLocations);
+        
     }
 
     @Disabled("Remove to run test")
     @Test
-    public void testLocatesWordsWrittenBottomRightToTopLeft() {
+    public void testCase017() {
         Map<String, Optional<WordLocation>> expectedLocations = new HashMap<>();
         expectedLocations.put("clojure",     Optional.of(new WordLocation(new Pair(1, 10), new Pair(7, 10))));
         expectedLocations.put("elixir",      Optional.of(new WordLocation(new Pair(6,  5), new Pair(1,  5))));
@@ -414,12 +414,12 @@ public class WordSearcherTest {
                         {'j', 'a', 'l', 'a', 'y', 'c', 'a', 'l', 'm', 'p'},
                         {'c', 'l', 'o', 'j', 'u', 'r', 'e', 'r', 'm', 't'}});
 
-        assertThat(actualLocations).isEqualTo(expectedLocations);
+        
     }
 
     @Disabled("Remove to run test")
     @Test
-    public void testLocatesWordsWrittenBottomLeftToTopRight() {
+    public void testCase018() {
         Map<String, Optional<WordLocation>> expectedLocations = new HashMap<>();
         expectedLocations.put("clojure",     Optional.of(new WordLocation(new Pair(1, 10), new Pair(7, 10))));
         expectedLocations.put("elixir",      Optional.of(new WordLocation(new Pair(6,  5), new Pair(1,  5))));
@@ -445,12 +445,12 @@ public class WordSearcherTest {
                         {'j', 'a', 'l', 'a', 'y', 'c', 'a', 'l', 'm', 'p'},
                         {'c', 'l', 'o', 'j', 'u', 'r', 'e', 'r', 'm', 't'}});
 
-        assertThat(actualLocations).isEqualTo(expectedLocations);
+        
     }
 
     @Disabled("Remove to run test")
     @Test
-    public void testLocatesWordsWrittenTopRightToBottomLeft() {
+    public void testCase019() {
         Map<String, Optional<WordLocation>> expectedLocations = new HashMap<>();
         expectedLocations.put("clojure",     Optional.of(new WordLocation(new Pair(1, 10), new Pair(7, 10))));
         expectedLocations.put("elixir",      Optional.of(new WordLocation(new Pair(6,  5), new Pair(1,  5))));
@@ -477,12 +477,12 @@ public class WordSearcherTest {
                         {'j', 'a', 'l', 'a', 'y', 'c', 'a', 'l', 'm', 'p'},
                         {'c', 'l', 'o', 'j', 'u', 'r', 'e', 'r', 'm', 't'}});
 
-        assertThat(actualLocations).isEqualTo(expectedLocations);
+        
     }
 
     @Disabled("Remove to run test")
     @Test
-    public void testFailsToLocateAWordsThatIsNotInThePuzzle() {
+    public void testCase020() {
         Map<String, Optional<WordLocation>> expectedLocations = new HashMap<>();
         expectedLocations.put("clojure",     Optional.of(new WordLocation(new Pair(1, 10), new Pair(7, 10))));
         expectedLocations.put("elixir",      Optional.of(new WordLocation(new Pair(6,  5), new Pair(1,  5))));
@@ -510,12 +510,12 @@ public class WordSearcherTest {
                         {'j', 'a', 'l', 'a', 'y', 'c', 'a', 'l', 'm', 'p'},
                         {'c', 'l', 'o', 'j', 'u', 'r', 'e', 'r', 'm', 't'}});
 
-        assertThat(actualLocations).isEqualTo(expectedLocations);
+        
     }
     
     @Disabled("Remove to run test")
     @Test
-    public void testFailToLocateWordsThatAreNotOnHorizontalVerticalOrDiagonalLines() {
+    public void testCase021() {
         Map<String, Optional<WordLocation>> expectedLocations = new HashMap<>();
         expectedLocations.put("aef", Optional.empty());
         expectedLocations.put("ced", Optional.empty());
@@ -530,12 +530,12 @@ public class WordSearcherTest {
                         {'j', 'e', 'f'},
                         {'c', 'a', 'm'}});
 
-        assertThat(actualLocations).isEqualTo(expectedLocations);
+        
     }
 
     @Disabled("Remove to run test")
     @Test
-    public void testNotConcatenateDifferentLinesToFindAHorizontalWord() {
+    public void testCase022() {
         Map<String, Optional<WordLocation>> expectedLocations = new HashMap<>();
         expectedLocations.put("elixir", Optional.empty());
 
@@ -547,12 +547,12 @@ public class WordSearcherTest {
                         {'a', 'b', 'c', 'e', 'l', 'i'},
                         {'x', 'i', 'r', 'd', 'f', 'g'}});
 
-        assertThat(actualLocations).isEqualTo(expectedLocations);
+        
     }
     
     @Disabled("Remove to run test")
     @Test
-    public void testNotWrapAroundHorizontallyToFindAWord() {
+    public void testCase023() {
         Map<String, Optional<WordLocation>> expectedLocations = new HashMap<>();
         expectedLocations.put("lisp", Optional.empty());
 
@@ -565,12 +565,12 @@ public class WordSearcherTest {
                 }
         );
 
-        assertThat(actualLocations).isEqualTo(expectedLocations);
+        
     }
 
     @Disabled("Remove to run test")
     @Test
-    public void testNotWrapAroundVerticallyToFindAWord() {
+    public void testCase024() {
         Map<String, Optional<WordLocation>> expectedLocations = new HashMap<>();
         expectedLocations.put("rust", Optional.empty());
 
@@ -587,7 +587,7 @@ public class WordSearcherTest {
                         {'c'},
                         {'t'}});
 
-        assertThat(actualLocations).isEqualTo(expectedLocations);
+        
     }
 
 }

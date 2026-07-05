@@ -1,0 +1,8 @@
+{
+  "testCase001": "emptyTree",
+  "testCase002": "treeWithOneItem",
+  "testCase003": "treeWithManyItems",
+  "testCase004": "rejectTraversalsOfDifferentLengths",
+  "testCase005": "rejectInconsistentTraversalsOfSameLength",
+  "testCase006": "rejectTraversalsWithRepeatedItems"
+}

@@ -1,0 +1,5 @@
+{
+  "TestCase001": "TestErrorsNotNil",
+  "TestCase002": "TestCodon",
+  "TestCase003": "TestProtein"
+}

@@ -1,0 +1,20 @@
+{
+  "test_case_001": "Only a single book",
+  "test_case_002": "Two of the same book",
+  "test_case_003": "Empty basket",
+  "test_case_004": "Two different books",
+  "test_case_005": "Three different books",
+  "test_case_006": "Four different books",
+  "test_case_007": "Five different books",
+  "test_case_008": "Two groups of four is cheaper than group of five plus group of three",
+  "test_case_009": "Two groups of four is cheaper than groups of five and three",
+  "test_case_010": "Group of four plus group of two is cheaper than two groups of three",
+  "test_case_011": "Two each of first four books and one copy each of rest",
+  "test_case_012": "Two copies of each book",
+  "test_case_013": "Three copies of first book and two each of remaining",
+  "test_case_014": "Three each of first two books and two each of remaining books",
+  "test_case_015": "Four groups of four are cheaper than two groups each of five and three",
+  "test_case_016": "Check that groups of four are created properly even when there are more groups of three than groups of five",
+  "test_case_017": "One group of one and four is cheaper than one group of two and three",
+  "test_case_018": "One group of one and two plus three groups of four is cheaper than one group of each size"
+}

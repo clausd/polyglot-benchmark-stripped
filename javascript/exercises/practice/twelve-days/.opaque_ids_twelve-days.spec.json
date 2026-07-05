@@ -1,0 +1,17 @@
+{
+  "test_case_001": "test verse first day a partridge in a pear tree",
+  "test_case_002": "test verse second day two turtle doves",
+  "test_case_003": "test verse third day three french hens",
+  "test_case_004": "test verse fourth day four calling birds",
+  "test_case_005": "test verse fifth day five gold rings",
+  "test_case_006": "test verse sixth day six geese-a-laying",
+  "test_case_007": "test verse seventh day seven swans-a-swimming",
+  "test_case_008": "test verse eighth day eight maids-a-milking",
+  "test_case_009": "test verse ninth day nine ladies dancing",
+  "test_case_010": "test verse tenth day ten lords-a-leaping",
+  "test_case_011": "test verse eleventh day eleven pipers piping",
+  "test_case_012": "test verse twelfth day twelve drummers drumming",
+  "test_case_013": "test lyrics recites first three verses of the song",
+  "test_case_014": "test lyrics recites three verses from the middle of the song",
+  "test_case_015": "test lyrics recites the whole song"
+}

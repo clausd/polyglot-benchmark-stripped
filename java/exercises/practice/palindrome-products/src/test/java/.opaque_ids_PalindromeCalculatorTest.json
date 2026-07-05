@@ -1,0 +1,14 @@
+{
+  "testCase001": "smallestPalindromeFromSingleDigitFactors",
+  "testCase002": "largestPalindromeFromSingleDigitFactors",
+  "testCase003": "largestPalindromeFromDoubleDigitFactors",
+  "testCase004": "smallestPalindromeFromDoubleDigitFactors",
+  "testCase005": "largestPalindromeFromTripleDigitFactors",
+  "testCase006": "smallestPalindromeFromTripleDigitFactors",
+  "testCase007": "smallestPalindromeFromQuadDigitFactors",
+  "testCase008": "largestPalindromeFromQuadDigitFactors",
+  "testCase009": "emtpyResultSmallestNoPalindromeInRange",
+  "testCase010": "emptyResultLargestNoPalindromeInRange",
+  "testCase011": "errorSmallestMinIsMoreThanMax",
+  "testCase012": "errorLargestMinIsMoreThanMax"
+}

@@ -1,0 +1,18 @@
+{
+  "test_case_001": "no multiples within limit",
+  "test_case_002": "one factor has multiples within limit",
+  "test_case_003": "more than one multiple within limit",
+  "test_case_004": "more than one factor with multiples within limit",
+  "test_case_005": "each multiple is only counted once",
+  "test_case_006": "a much larger limit",
+  "test_case_007": "three factors",
+  "test_case_008": "factors not relatively prime",
+  "test_case_009": "some pairs of factors relatively prime and some not",
+  "test_case_010": "one factor is a multiple of another",
+  "test_case_011": "much larger factors",
+  "test_case_012": "all numbers are multiples of 1",
+  "test_case_013": "no factors means an empty sum",
+  "test_case_014": "the only multiple of 0 is 0",
+  "test_case_015": "the factor 0 does not affect the sum of multiples of other factors",
+  "test_case_016": "solutions using include-exclude must extend to cardinality greater than 3"
+}

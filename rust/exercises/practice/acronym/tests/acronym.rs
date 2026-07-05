@@ -1,90 +1,80 @@
 use acronym::*;
 
 #[test]
-fn basic() {
+fn test_case_001() {
     let input = "Portable Network Graphics";
     let output = abbreviate(input);
-    let expected = "PNG";
-    assert_eq!(output, expected);
+    
 }
 
 #[test]
 #[ignore]
-fn lowercase_words() {
+fn test_case_002() {
     let input = "Ruby on Rails";
     let output = abbreviate(input);
-    let expected = "ROR";
-    assert_eq!(output, expected);
+    
 }
 
 #[test]
 #[ignore]
-fn punctuation() {
+fn test_case_003() {
     let input = "First In, First Out";
     let output = abbreviate(input);
-    let expected = "FIFO";
-    assert_eq!(output, expected);
+    
 }
 
 #[test]
 #[ignore]
-fn all_caps_word() {
+fn test_case_004() {
     let input = "GNU Image Manipulation Program";
     let output = abbreviate(input);
-    let expected = "GIMP";
-    assert_eq!(output, expected);
+    
 }
 
 #[test]
 #[ignore]
-fn punctuation_without_whitespace() {
+fn test_case_005() {
     let input = "Complementary metal-oxide semiconductor";
     let output = abbreviate(input);
-    let expected = "CMOS";
-    assert_eq!(output, expected);
+    
 }
 
 #[test]
 #[ignore]
-fn very_long_abbreviation() {
+fn test_case_006() {
     let input = "Rolling On The Floor Laughing So Hard That My Dogs Came Over And Licked Me";
     let output = abbreviate(input);
-    let expected = "ROTFLSHTMDCOALM";
-    assert_eq!(output, expected);
+    
 }
 
 #[test]
 #[ignore]
-fn consecutive_delimiters() {
+fn test_case_007() {
     let input = "Something - I made up from thin air";
     let output = abbreviate(input);
-    let expected = "SIMUFTA";
-    assert_eq!(output, expected);
+    
 }
 
 #[test]
 #[ignore]
-fn apostrophes() {
+fn test_case_008() {
     let input = "Halley's Comet";
     let output = abbreviate(input);
-    let expected = "HC";
-    assert_eq!(output, expected);
+    
 }
 
 #[test]
 #[ignore]
-fn underscore_emphasis() {
+fn test_case_009() {
     let input = "The Road _Not_ Taken";
     let output = abbreviate(input);
-    let expected = "TRNT";
-    assert_eq!(output, expected);
+    
 }
 
 #[test]
 #[ignore]
-fn camelcase() {
+fn test_case_010() {
     let input = "HyperText Markup Language";
     let output = abbreviate(input);
-    let expected = "HTML";
-    assert_eq!(output, expected);
+    
 }

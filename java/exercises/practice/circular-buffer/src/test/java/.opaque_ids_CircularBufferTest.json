@@ -1,0 +1,16 @@
+{
+  "testCase001": "readingFromEmptyBufferShouldThrowException",
+  "testCase002": "canReadItemJustWritten",
+  "testCase003": "canReadItemOnlyOnce",
+  "testCase004": "readsItemsInOrderWritten",
+  "testCase005": "fullBufferCantBeWrittenTo",
+  "testCase006": "readFreesUpSpaceForWrite",
+  "testCase007": "maintainsReadPositionAcrossWrites",
+  "testCase008": "cantReadClearedItems",
+  "testCase009": "clearFreesUpCapacity",
+  "testCase010": "clearDoesNothingOnEmptyBuffer",
+  "testCase011": "overwriteActsLikeWriteOnNonFullBuffer",
+  "testCase012": "overwriteRemovesOldestElementOnFullBuffer",
+  "testCase013": "overwriteDoesntRemoveAnAlreadyReadElement",
+  "testCase014": "initialClearDoesNotAffectWrappingAround"
+}

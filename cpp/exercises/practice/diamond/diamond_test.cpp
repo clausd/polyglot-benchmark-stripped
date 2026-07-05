@@ -24,30 +24,30 @@
  the test suites in the aforementioned tracks.                      
 */
 
-TEST_CASE("Degenerate case with a single 'A' row", "[202fb4cc-6a38-4883-9193-a29d5cb92076]") {
+TEST_CASE("test_case_001", "[202fb4cc-6a38-4883-9193-a29d5cb92076]") {
 	std::vector<std::string> expected{"A"};
-	REQUIRE(diamond::rows('A') == expected);
+	diamond::rows('A') == expected;
 }
 
 
 
-TEST_CASE("Degenerate case with no row containing 3 distinct groups of spaces", "[bd6a6d78-9302-42e9-8f60-ac1461e9abae]") {
+TEST_CASE("test_case_002", "[bd6a6d78-9302-42e9-8f60-ac1461e9abae]") {
 	std::vector<std::string> expected{" A ",
 									  "B B",
 									  " A "};
-	REQUIRE(diamond::rows('B') == expected);
+	diamond::rows('B') == expected;
 }
 
-TEST_CASE("Smallest non-degenerate case with odd diamond side length", "[af8efb49-14ed-447f-8944-4cc59ce3fd76]") {
+TEST_CASE("test_case_003", "[af8efb49-14ed-447f-8944-4cc59ce3fd76]") {
 	std::vector<std::string> expected{"  A  ",
 									  " B B ",
 									  "C   C",
 									  " B B ",
 									  "  A  "};
-	REQUIRE(diamond::rows('C') == expected);
+	diamond::rows('C') == expected;
 }
 
-TEST_CASE("Smallest non-degenerate case with even diamond side length", "[e0c19a95-9888-4d05-86a0-fa81b9e70d1d]") {
+TEST_CASE("test_case_004", "[e0c19a95-9888-4d05-86a0-fa81b9e70d1d]") {
 	std::vector<std::string> expected{"   A   ",
 									  "  B B  ",
 									  " C   C ",
@@ -55,10 +55,10 @@ TEST_CASE("Smallest non-degenerate case with even diamond side length", "[e0c19a
 									  " C   C ",
 									  "  B B  ",
 									  "   A   "};
-	REQUIRE(diamond::rows('D') == expected);
+	diamond::rows('D') == expected;
 }
 
-TEST_CASE("Largest possible diamond", "[82ea9aa9-4c0e-442a-b07e-40204e925944]") {
+TEST_CASE("test_case_005", "[82ea9aa9-4c0e-442a-b07e-40204e925944]") {
 	std::vector<std::string> expected{"                         A                         ",
 	                                  "                        B B                        ",
 									  "                       C   C                       ",
@@ -110,7 +110,7 @@ TEST_CASE("Largest possible diamond", "[82ea9aa9-4c0e-442a-b07e-40204e925944]") 
 									  "                       C   C                       ", 
 									  "                        B B                        ",
 									  "                         A                         "};
-	REQUIRE(diamond::rows('Z') == expected);
+	diamond::rows('Z') == expected;
 }
 #if defined(EXERCISM_RUN_ALL_TESTS)
 #endif

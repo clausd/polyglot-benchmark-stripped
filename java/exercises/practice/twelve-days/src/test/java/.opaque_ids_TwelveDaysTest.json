@@ -1,0 +1,17 @@
+{
+  "testCase001": "testVerseOne",
+  "testCase002": "testVerseTwo",
+  "testCase003": "testVerseThree",
+  "testCase004": "testVerseFour",
+  "testCase005": "testVerseFive",
+  "testCase006": "testVerseSix",
+  "testCase007": "testVerseSeven",
+  "testCase008": "testVerseEight",
+  "testCase009": "testVerseNine",
+  "testCase010": "testVerseTen",
+  "testCase011": "testVerseEleven",
+  "testCase012": "testVerseTwelve",
+  "testCase013": "testFirstThreeVerses",
+  "testCase014": "testFourthToSixthVerses",
+  "testCase015": "testSingWholeSong"
+}

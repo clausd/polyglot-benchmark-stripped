@@ -1,0 +1,17 @@
+{
+  "testCase001": "testCreateQueenWithAValidPosition",
+  "testCase002": "testCreateQueenMustHavePositiveRow",
+  "testCase003": "testCreateQueenMustHaveRowOnBoard",
+  "testCase004": "testCreateQueenMustHavePositiveColumn",
+  "testCase005": "testCreateQueenMustHaveColumnOnBoard",
+  "testCase006": "testQueensCannotAttack",
+  "testCase007": "testQueensCanAttackOnTheSameRow",
+  "testCase008": "testQueensCanAttackOnTheSameColumn",
+  "testCase009": "testQueensCanAttackOnFirstDiagonal",
+  "testCase010": "testQueensCanAttackOnSecondDiagonal",
+  "testCase011": "testQueensCanAttackOnThirdDiagonal",
+  "testCase012": "testQueensCanAttackOnFourthDiagonal",
+  "testCase013": "testQueenCannotAttackIfFallingDiagonalsAreOnlyTheSameWhenReflectedAcrossTheLongestFallingDiagonal",
+  "testCase014": "testNullPositionsNotAllowed",
+  "testCase015": "testQueensMustNotOccupyTheSameSquare"
+}

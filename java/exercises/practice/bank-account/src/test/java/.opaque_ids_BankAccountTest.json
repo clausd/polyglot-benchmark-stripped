@@ -1,0 +1,19 @@
+{
+  "testCase001": "newlyOpenedAccountHasEmptyBalance",
+  "testCase002": "singleDeposit",
+  "testCase003": "multipleDeposits",
+  "testCase004": "withdrawOnce",
+  "testCase005": "withdrawTwice",
+  "testCase006": "canDoMultipleOperationsSequentially",
+  "testCase007": "cannotCheckBalanceOfClosedAccount",
+  "testCase008": "cannotDepositIntoClosedAccount",
+  "testCase009": "cannotDepositIntoUnopenedAccount",
+  "testCase010": "cannotWithdrawFromClosedAccount",
+  "testCase011": "cannotCloseAnAccountThatWasNotOpened",
+  "testCase012": "cannotOpenAnAlreadyOpenedAccount",
+  "testCase013": "reopenedAccountDoesNotRetainBalance",
+  "testCase014": "cannotWithdrawMoreThanWasDeposited",
+  "testCase015": "cannotWithdrawNegativeAmount",
+  "testCase016": "cannotDepositNegativeAmount",
+  "testCase017": "canHandleConcurrentTransactions"
+}

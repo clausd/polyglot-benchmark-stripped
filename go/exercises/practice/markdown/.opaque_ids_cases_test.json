@@ -1,0 +1,19 @@
+{
+  "test_case_001": "parses normal text as a paragraph",
+  "test_case_002": "parsing italics",
+  "test_case_003": "parsing bold text",
+  "test_case_004": "mixed normal, italics and bold text",
+  "test_case_005": "with h1 header level",
+  "test_case_006": "with h2 header level",
+  "test_case_007": "with h3 header level",
+  "test_case_008": "with h4 header level",
+  "test_case_009": "with h5 header level",
+  "test_case_010": "with h6 header level",
+  "test_case_011": "h7 header level is a paragraph",
+  "test_case_012": "unordered lists",
+  "test_case_013": "With a little bit of everything",
+  "test_case_014": "with markdown symbols in the header text that should not be interpreted",
+  "test_case_015": "with markdown symbols in the list item text that should not be interpreted",
+  "test_case_016": "with markdown symbols in the paragraph text that should not be interpreted",
+  "test_case_017": "unordered lists close properly with preceding and following lines"
+}

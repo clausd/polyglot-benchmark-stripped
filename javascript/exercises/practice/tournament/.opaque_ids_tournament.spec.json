@@ -1,0 +1,14 @@
+{
+  "test_case_001": "just the header if no input",
+  "test_case_002": "a win is three points, a loss is zero points",
+  "test_case_003": "a win can also be expressed as a loss",
+  "test_case_004": "a different team can win",
+  "test_case_005": "a draw is one point each",
+  "test_case_006": "there can be more than one match",
+  "test_case_007": "there can be more than one winner",
+  "test_case_008": "there can be more than two teams",
+  "test_case_009": "typical input",
+  "test_case_010": "incomplete competition (not all pairs have played)",
+  "test_case_011": "ties broken alphabetically",
+  "test_case_012": "ensure points sorted numerically"
+}

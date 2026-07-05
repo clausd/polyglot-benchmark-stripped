@@ -1,0 +1,19 @@
+{
+  "test_case_001": "Newly opened account has zero balance",
+  "test_case_002": "Single deposit",
+  "test_case_003": "Multiple deposits",
+  "test_case_004": "Withdraw once",
+  "test_case_005": "Withdraw twice",
+  "test_case_006": "Can do multiple operations sequentially",
+  "test_case_007": "annot check balance of closed account",
+  "test_case_008": "Cannot deposit into closed account",
+  "test_case_009": "Cannot deposit into unopened account",
+  "test_case_010": "Cannot withdraw from closed account",
+  "test_case_011": "Cannot close an account that was not opened",
+  "test_case_012": "Cannot open an already opened account",
+  "test_case_013": "Reopened account does not retain balance",
+  "test_case_014": "Cannot withdraw more than deposited",
+  "test_case_015": "Cannot withdraw negative",
+  "test_case_016": "Cannot deposit negative",
+  "test_case_017": "Can handle concurrent transactions"
+}

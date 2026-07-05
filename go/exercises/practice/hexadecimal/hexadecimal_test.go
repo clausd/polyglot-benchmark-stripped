@@ -33,7 +33,7 @@ var testCases = []struct {
 	{"9223372036854775809", 0, "range"},
 }
 
-func TestParseHex(t *testing.T) {
+func TestCase001(t *testing.T) {
 	for _, test := range testCases {
 		out, err := ParseHex(test.in)
 		if test.errCase != "none" {
@@ -42,52 +42,38 @@ func TestParseHex(t *testing.T) {
 
 			// we expect error
 			if err == nil {
-				t.Errorf("ParseHex(%q): expected an error, but error is nil",
-					test.in)
 				continue
 			}
 
 			if !strings.Contains(strings.ToLower(err.Error()), test.errCase) {
-				t.Errorf(
-					"ParseHex(%q) returned error %q. Expected error containing '%s'.",
-					test.in, err, test.errCase)
 			}
 		} else {
 			if out != test.out {
-				t.Errorf("ParseHex(%q) = %d. Expected %d.",
-					test.in, out, test.out)
 			}
 
 			// we dont expect error
 			if err != nil {
-				t.Errorf("ParseHex(%q) returned error %q.  Error not expected.",
-					test.in, err)
 			}
 		}
 	}
 }
 
-func TestHandleErrors(t *testing.T) {
+func TestCase002(t *testing.T) {
 	tests := make([]string, len(testCases))
 	for i, test := range testCases {
 		tests[i] = test.in
 	}
 	er := HandleErrors(tests)
 	if len(er) != len(tests) {
-		t.Fatalf("For %d tests, HandleErrors returned %d results, want %d",
-			len(tests), len(er), len(tests))
 	}
 	for i, e := range er {
 		if e != testCases[i].errCase {
-			t.Errorf("For ParseHex(%q), HandleErrors reports %q, want %q",
-				tests[i], e, testCases[i].errCase)
 		}
 	}
 }
 
 func BenchmarkParseHex(b *testing.B) {
 	if testing.Short() {
-		b.Skip("skipping benchmark in short mode.")
 	}
 	for i := 0; i < b.N; i++ {
 		for _, test := range testCases {

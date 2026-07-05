@@ -1,0 +1,14 @@
+{
+  "test_case_001": "test_empty_graph",
+  "test_case_002": "test_graph_with_one_node",
+  "test_case_003": "test_graph_with_one_node_with_keywords",
+  "test_case_004": "test_graph_with_one_edge",
+  "test_case_005": "test_graph_with_one_attribute",
+  "test_case_006": "test_graph_with_attributes",
+  "test_case_007": "test_malformed_graph",
+  "test_case_008": "test_malformed_graph_item",
+  "test_case_009": "test_malformed_attr",
+  "test_case_010": "test_malformed_node",
+  "test_case_011": "test_malformed_EDGE",
+  "test_case_012": "test_unknown_item"
+}

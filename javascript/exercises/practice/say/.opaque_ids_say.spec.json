@@ -1,0 +1,18 @@
+{
+  "test_case_001": "zero",
+  "test_case_002": "one",
+  "test_case_003": "fourteen",
+  "test_case_004": "twenty",
+  "test_case_005": "twenty-two",
+  "test_case_006": "one hundred",
+  "test_case_007": "one hundred twenty-three",
+  "test_case_008": "one thousand",
+  "test_case_009": "one thousand two hundred thirty-four",
+  "test_case_010": "one million",
+  "test_case_011": "one million two",
+  "test_case_012": "one million two thousand three hundred forty-five",
+  "test_case_013": "one billion",
+  "test_case_014": "a really big number",
+  "test_case_015": "raises an error below zero",
+  "test_case_016": "raises an error above 999,999,999,999"
+}

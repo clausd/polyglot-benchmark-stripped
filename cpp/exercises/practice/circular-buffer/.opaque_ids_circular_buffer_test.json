@@ -1,0 +1,18 @@
+{
+  "test_case_001": "reading_empty_buffer_should_fail",
+  "test_case_002": "can_read_an_item_just_written",
+  "test_case_003": "each_item_may_only_be_read_once",
+  "test_case_004": "items_are_read_in_the_order_they_are_written",
+  "test_case_005": "full_buffer_cant_be_written",
+  "test_case_006": "a_read_frees_up_capacity_for_another_write",
+  "test_case_007": "read_position_is_maintained_even_across_multiple_writes",
+  "test_case_008": "items_cleared_out_of_buffer_cant_be_read",
+  "test_case_009": "clear_frees_up_capacity_for_another_write",
+  "test_case_010": "clear_does_nothing_on_empty_buffer",
+  "test_case_011": "overwrite_acts_like_write_on_non_full_buffer",
+  "test_case_012": "overwrite_replaces_the_oldest_item_on_full_buffer",
+  "test_case_013": "overwrite_replaces_the_oldest_item_remaining_in_buffer_following_a_read",
+  "test_case_014": "full_buffer_cant_be_written_after_overwrite",
+  "test_case_015": "check_correctness_with_string_type",
+  "test_case_016": "initial_clear_does_not_affect_wrapping_around"
+}

@@ -1,0 +1,19 @@
+{
+  "testCase001": "testReaderRecognizesSingle0",
+  "testCase002": "testReaderRecognizesSingle1",
+  "testCase003": "testReaderReturnsQuestionMarkForUnreadableButCorrectlySizedInput",
+  "testCase004": "testReaderThrowsExceptionWhenNumberOfInputLinesIsNotAMultipleOf4",
+  "testCase005": "testReaderThrowsExceptionWhenNumberOfInputColumnsIsNotAMultipleOf3",
+  "testCase006": "testReaderRecognizesBinarySequence110101100",
+  "testCase007": "testReaderReplacesUnreadableDigitsWithQuestionMarksWithinSequence",
+  "testCase008": "testReaderRecognizesSingle2",
+  "testCase009": "testReaderRecognizesSingle3",
+  "testCase010": "testReaderRecognizesSingle4",
+  "testCase011": "testReaderRecognizesSingle5",
+  "testCase012": "testReaderRecognizesSingle6",
+  "testCase013": "testReaderRecognizesSingle7",
+  "testCase014": "testReaderRecognizesSingle8",
+  "testCase015": "testReaderRecognizesSingle9",
+  "testCase016": "testReaderRecognizesSequence1234567890",
+  "testCase017": "testReaderRecognizesAndCorrectlyFormatsMultiRowInput"
+}

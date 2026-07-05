@@ -1,0 +1,17 @@
+{
+  "test_case_001": "garden with single student",
+  "test_case_002": "different garden with single student",
+  "test_case_003": "garden with two students",
+  "test_case_004": "garden with three students",
+  "test_case_005": "lookup invalid name",
+  "test_case_006": "wrong diagram format",
+  "test_case_007": "mismatched rows",
+  "test_case_008": "odd number of cups",
+  "test_case_009": "duplicate name",
+  "test_case_010": "invalid cup codes",
+  "test_case_011": "full garden",
+  "test_case_012": "names out of order",
+  "TestCase001": "TestGarden",
+  "TestCase002": "TestNamesNotModified",
+  "TestCase003": "TestTwoGardens"
+}

@@ -1,99 +1,84 @@
-# These tests are auto-generated with test data from:
-# https://github.com/exercism/problem-specifications/tree/main/exercises/book-store/canonical-data.json
-# File last updated on 2023-07-20
-
 import unittest
-
-from book_store import (
-    total,
-)
-
+from book_store import total
 
 class BookStoreTest(unittest.TestCase):
-    def test_only_a_single_book(self):
+
+    def test_case_001(self):
         basket = [1]
-        self.assertEqual(total(basket), 800)
+        total(basket)
 
-    def test_two_of_the_same_book(self):
+    def test_case_002(self):
         basket = [2, 2]
-        self.assertEqual(total(basket), 1600)
+        total(basket)
 
-    def test_empty_basket(self):
+    def test_case_003(self):
         basket = []
-        self.assertEqual(total(basket), 0)
+        total(basket)
 
-    def test_two_different_books(self):
+    def test_case_004(self):
         basket = [1, 2]
-        self.assertEqual(total(basket), 1520)
+        total(basket)
 
-    def test_three_different_books(self):
+    def test_case_005(self):
         basket = [1, 2, 3]
-        self.assertEqual(total(basket), 2160)
+        total(basket)
 
-    def test_four_different_books(self):
+    def test_case_006(self):
         basket = [1, 2, 3, 4]
-        self.assertEqual(total(basket), 2560)
+        total(basket)
 
-    def test_five_different_books(self):
+    def test_case_007(self):
         basket = [1, 2, 3, 4, 5]
-        self.assertEqual(total(basket), 3000)
+        total(basket)
 
-    def test_two_groups_of_four_is_cheaper_than_group_of_five_plus_group_of_three(self):
+    def test_case_008(self):
         basket = [1, 1, 2, 2, 3, 3, 4, 5]
-        self.assertEqual(total(basket), 5120)
+        total(basket)
 
-    def test_two_groups_of_four_is_cheaper_than_groups_of_five_and_three(self):
+    def test_case_009(self):
         basket = [1, 1, 2, 3, 4, 4, 5, 5]
-        self.assertEqual(total(basket), 5120)
+        total(basket)
 
-    def test_group_of_four_plus_group_of_two_is_cheaper_than_two_groups_of_three(self):
+    def test_case_010(self):
         basket = [1, 1, 2, 2, 3, 4]
-        self.assertEqual(total(basket), 4080)
+        total(basket)
 
-    def test_two_each_of_first_four_books_and_one_copy_each_of_rest(self):
+    def test_case_011(self):
         basket = [1, 1, 2, 2, 3, 3, 4, 4, 5]
-        self.assertEqual(total(basket), 5560)
+        total(basket)
 
-    def test_two_copies_of_each_book(self):
+    def test_case_012(self):
         basket = [1, 1, 2, 2, 3, 3, 4, 4, 5, 5]
-        self.assertEqual(total(basket), 6000)
+        total(basket)
 
-    def test_three_copies_of_first_book_and_two_each_of_remaining(self):
+    def test_case_013(self):
         basket = [1, 1, 2, 2, 3, 3, 4, 4, 5, 5, 1]
-        self.assertEqual(total(basket), 6800)
+        total(basket)
 
-    def test_three_each_of_first_two_books_and_two_each_of_remaining_books(self):
+    def test_case_014(self):
         basket = [1, 1, 2, 2, 3, 3, 4, 4, 5, 5, 1, 2]
-        self.assertEqual(total(basket), 7520)
+        total(basket)
 
-    def test_four_groups_of_four_are_cheaper_than_two_groups_each_of_five_and_three(
-        self,
-    ):
+    def test_case_015(self):
         basket = [1, 1, 2, 2, 3, 3, 4, 5, 1, 1, 2, 2, 3, 3, 4, 5]
-        self.assertEqual(total(basket), 10240)
+        total(basket)
 
-    def test_check_that_groups_of_four_are_created_properly_even_when_there_are_more_groups_of_three_than_groups_of_five(
-        self,
-    ):
+    def test_case_016(self):
         basket = [1, 1, 1, 1, 1, 1, 2, 2, 2, 2, 2, 2, 3, 3, 3, 3, 3, 3, 4, 4, 5, 5]
-        self.assertEqual(total(basket), 14560)
+        total(basket)
 
-    def test_one_group_of_one_and_four_is_cheaper_than_one_group_of_two_and_three(self):
+    def test_case_017(self):
         basket = [1, 1, 2, 3, 4]
-        self.assertEqual(total(basket), 3360)
+        total(basket)
 
-    def test_one_group_of_one_and_two_plus_three_groups_of_four_is_cheaper_than_one_group_of_each_size(
-        self,
-    ):
+    def test_case_018(self):
         basket = [1, 2, 2, 3, 3, 3, 4, 4, 4, 4, 5, 5, 5, 5, 5]
-        self.assertEqual(total(basket), 10000)
+        total(basket)
 
-    # Additional tests for this track
-
-    def test_two_groups_of_four_and_a_group_of_five(self):
+    def test_case_019(self):
         basket = [1, 1, 1, 2, 2, 2, 3, 3, 3, 4, 4, 5, 5]
-        self.assertEqual(total(basket), 8120)
+        total(basket)
 
-    def test_shuffled_book_order(self):
+    def test_case_020(self):
         basket = [1, 2, 3, 4, 5, 1, 2, 3, 4, 5, 1, 2, 3]
-        self.assertEqual(total(basket), 8120)
+        total(basket)

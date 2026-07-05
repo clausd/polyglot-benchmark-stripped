@@ -1,0 +1,10 @@
+{
+  "test_case_001": "test_zero_pieces",
+  "test_case_002": "test_one_piece",
+  "test_case_003": "test_two_pieces",
+  "test_case_004": "test_three_pieces",
+  "test_case_005": "test_full_proverb",
+  "test_case_006": "test_four_pieces_modernized",
+  "test_case_007": "test_an_optional_qualifier_can_be_added",
+  "test_case_008": "test_an_optional_qualifier_in_the_final_consequences"
+}

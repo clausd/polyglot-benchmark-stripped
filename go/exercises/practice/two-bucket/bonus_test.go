@@ -7,7 +7,7 @@ import "testing"
 
 var noSolutionCases = []bucketTestCase{
 	{
-		description:   "No solution case 1",
+		description:   "test_case_001",
 		bucketOne:     2,
 		bucketTwo:     4,
 		goal:          1,
@@ -18,7 +18,7 @@ var noSolutionCases = []bucketTestCase{
 		expectedError: "no solution",
 	},
 	{
-		description:   "No solution case 2",
+		description:   "test_case_002",
 		bucketOne:     3,
 		bucketTwo:     6,
 		goal:          1,
@@ -30,7 +30,7 @@ var noSolutionCases = []bucketTestCase{
 	},
 }
 
-func TestSolve_bonus(t *testing.T) {
+func TestCase001(t *testing.T) {
 	for _, tc := range noSolutionCases {
 		runTestCase(t, tc)
 	}

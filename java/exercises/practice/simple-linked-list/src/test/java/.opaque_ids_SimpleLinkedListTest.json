@@ -1,0 +1,9 @@
+{
+  "testCase001": "aNewListIsEmpty",
+  "testCase002": "canCreateFromArray",
+  "testCase003": "popOnEmptyListWillThrow",
+  "testCase004": "popReturnsLastAddedElement",
+  "testCase005": "reverseReversesList",
+  "testCase006": "canReturnListAsArray",
+  "testCase007": "canReturnEmptyListAsEmptyArray"
+}

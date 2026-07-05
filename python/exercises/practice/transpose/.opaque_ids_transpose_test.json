@@ -1,0 +1,14 @@
+{
+  "test_case_001": "test_empty_string",
+  "test_case_002": "test_two_characters_in_a_row",
+  "test_case_003": "test_two_characters_in_a_column",
+  "test_case_004": "test_simple",
+  "test_case_005": "test_single_line",
+  "test_case_006": "test_first_line_longer_than_second_line",
+  "test_case_007": "test_second_line_longer_than_first_line",
+  "test_case_008": "test_mixed_line_length",
+  "test_case_009": "test_square",
+  "test_case_010": "test_rectangle",
+  "test_case_011": "test_triangle",
+  "test_case_012": "test_jagged_triangle"
+}

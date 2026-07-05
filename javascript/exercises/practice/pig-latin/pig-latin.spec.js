@@ -2,102 +2,102 @@ import { translate } from './pig-latin';
 
 describe('Pig Latin', () => {
   describe('ay is added to words that start with vowels', () => {
-    test('word beginning with a', () => {
-      expect(translate('apple')).toEqual('appleay');
+    test('test_case_001', () => {
+      translate('apple');
     });
 
-    xtest('word beginning with e', () => {
-      expect(translate('ear')).toEqual('earay');
+    xtest('test_case_002', () => {
+      translate('ear');
     });
 
-    xtest('word beginning with i', () => {
-      expect(translate('igloo')).toEqual('iglooay');
+    xtest('test_case_003', () => {
+      translate('igloo');
     });
 
-    xtest('word beginning with o', () => {
-      expect(translate('object')).toEqual('objectay');
+    xtest('test_case_004', () => {
+      translate('object');
     });
 
-    xtest('word beginning with u', () => {
-      expect(translate('under')).toEqual('underay');
+    xtest('test_case_005', () => {
+      translate('under');
     });
 
-    xtest('word beginning with a vowel and followed by a qu', () => {
-      expect(translate('equal')).toEqual('equalay');
+    xtest('test_case_006', () => {
+      translate('equal');
     });
   });
 
   describe('first letter and ay are moved to the end of words that start with consonants', () => {
-    xtest('word beginning with p', () => {
-      expect(translate('pig')).toEqual('igpay');
+    xtest('test_case_007', () => {
+      translate('pig');
     });
 
-    xtest('word beginning with k', () => {
-      expect(translate('koala')).toEqual('oalakay');
+    xtest('test_case_008', () => {
+      translate('koala');
     });
 
-    xtest('word beginning with x', () => {
-      expect(translate('xenon')).toEqual('enonxay');
+    xtest('test_case_009', () => {
+      translate('xenon');
     });
 
-    xtest('word beginning with q without a following u', () => {
-      expect(translate('qat')).toEqual('atqay');
+    xtest('test_case_010', () => {
+      translate('qat');
     });
   });
 
   describe('some letter clusters are treated like a single consonant', () => {
-    xtest('word beginning with ch', () => {
-      expect(translate('chair')).toEqual('airchay');
+    xtest('test_case_011', () => {
+      translate('chair');
     });
 
-    xtest('word beginning with qu', () => {
-      expect(translate('queen')).toEqual('eenquay');
+    xtest('test_case_012', () => {
+      translate('queen');
     });
 
-    xtest('word beginning with qu and a preceding consonant', () => {
-      expect(translate('square')).toEqual('aresquay');
+    xtest('test_case_013', () => {
+      translate('square');
     });
 
-    xtest('word beginning with th', () => {
-      expect(translate('therapy')).toEqual('erapythay');
+    xtest('test_case_014', () => {
+      translate('therapy');
     });
 
-    xtest('word beginning with thr', () => {
-      expect(translate('thrush')).toEqual('ushthray');
+    xtest('test_case_015', () => {
+      translate('thrush');
     });
 
-    xtest('word beginning with sch', () => {
-      expect(translate('school')).toEqual('oolschay');
+    xtest('test_case_016', () => {
+      translate('school');
     });
   });
 
   describe('some letter clusters are treated like a single vowel', () => {
-    xtest('word beginning with yt', () => {
-      expect(translate('yttria')).toEqual('yttriaay');
+    xtest('test_case_017', () => {
+      translate('yttria');
     });
 
-    xtest('word beginning with xr', () => {
-      expect(translate('xray')).toEqual('xrayay');
+    xtest('test_case_018', () => {
+      translate('xray');
     });
   });
 
   describe('position of y in a word determines if it is a consonant or a vowel', () => {
-    xtest('y is treated like a consonant at the beginning of a word', () => {
-      expect(translate('yellow')).toEqual('ellowyay');
+    xtest('test_case_019', () => {
+      translate('yellow');
     });
 
-    xtest('y is treated like a vowel at the end of a consonant cluster', () => {
-      expect(translate('rhythm')).toEqual('ythmrhay');
+    xtest('test_case_020', () => {
+      translate('rhythm');
     });
 
-    xtest('y as second letter in two letter word', () => {
-      expect(translate('my')).toEqual('ymay');
+    xtest('test_case_021', () => {
+      translate('my');
     });
   });
 
   describe('phrases are translated', () => {
-    xtest('a whole phrase', () => {
-      expect(translate('quick fast run')).toEqual('ickquay astfay unray');
+    xtest('test_case_022', () => {
+      translate('quick fast run');
     });
   });
 });

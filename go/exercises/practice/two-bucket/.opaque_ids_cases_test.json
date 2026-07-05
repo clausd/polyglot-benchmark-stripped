@@ -1,0 +1,11 @@
+{
+  "test_case_001": "Measure using bucket one of size 3 and bucket two of size 5 - start with bucket one",
+  "test_case_002": "Measure using bucket one of size 3 and bucket two of size 5 - start with bucket two",
+  "test_case_003": "Measure using bucket one of size 7 and bucket two of size 11 - start with bucket one",
+  "test_case_004": "Measure using bucket one of size 7 and bucket two of size 11 - start with bucket two",
+  "test_case_005": "Measure one step using bucket one of size 1 and bucket two of size 3 - start with bucket two",
+  "test_case_006": "Measure using bucket one of size 2 and bucket two of size 3 - start with bucket one and end with bucket two",
+  "test_case_007": "Not possible to reach the goal",
+  "test_case_008": "With the same buckets but a different goal, then it is possible",
+  "test_case_009": "Goal larger than both buckets is impossible"
+}

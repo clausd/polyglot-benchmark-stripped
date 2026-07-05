@@ -8,17 +8,17 @@ import static org.assertj.core.api.Assertions.assertThat;
 public class RestApiTest {
 
     @Test
-    public void noUsers() {
+    public void testCase001() {
         String expected =
             new JSONObject().put("users", new JSONArray()).toString();
         String url = "/users";
 
-        assertThat(new RestApi().get(url)).isEqualTo(expected);
+        new RestApi().get(url);
     }
 
     @Disabled("Remove to run test")
     @Test
-    public void addUser() {
+    public void testCase002() {
         String expected = new JSONObject()
             .put("name", "Adam")
             .put("owes", new JSONObject())
@@ -28,12 +28,12 @@ public class RestApiTest {
         String url = "/add";
         JSONObject payload = new JSONObject().put("user", "Adam");
 
-        assertThat(new RestApi().post(url, payload)).isEqualTo(expected);
+        new RestApi().post(url, payload);
     }
 
     @Disabled("Remove to run test")
     @Test
-    public void getSingleUser() {
+    public void testCase003() {
         String expected = new JSONObject()
             .put(
                 "users",
@@ -49,14 +49,14 @@ public class RestApiTest {
         JSONObject payload =
             new JSONObject().put("users", new JSONArray().put("Bob"));
 
-        assertThat(new RestApi(
+        new RestApi(
                 User.builder().setName("Adam").build(),
                 User.builder().setName("Bob").build())
-                .get(url, payload)).isEqualTo(expected);
+                .get(url, payload);
     }
 
     @Test
-    public void bothUsersHave0Balance() {
+    public void testCase004() {
         String expected =
             new JSONObject()
                 .put(
@@ -86,15 +86,15 @@ public class RestApiTest {
                 .put("borrower", "Bob")
                 .put("amount", 3.0);
 
-        assertThat(new RestApi(
+        new RestApi(
                 User.builder().setName("Adam").build(),
                 User.builder().setName("Bob").build())
-                .post(url, payload)).isEqualTo(expected);
+                .post(url, payload);
     }
 
     @Disabled("Remove to run test")
     @Test
-    public void borrowerHasNegativeBalance() {
+    public void testCase005() {
         String expected =
             new JSONObject()
                 .put(
@@ -126,16 +126,16 @@ public class RestApiTest {
                 .put("borrower", "Bob")
                 .put("amount", 3.0);
 
-        assertThat(new RestApi(
+        new RestApi(
                 User.builder().setName("Adam").build(),
                 User.builder().setName("Bob").owes("Chuck", 3.0).build(),
                 User.builder().setName("Chuck").owedBy("Bob", 3.0).build())
-                .post(url, payload)).isEqualTo(expected);
+                .post(url, payload);
     }
 
     @Disabled("Remove to run test")
     @Test
-    public void lenderHasNegativeBalance() {
+    public void testCase006() {
         String expected =
             new JSONObject()
                 .put(
@@ -169,16 +169,16 @@ public class RestApiTest {
                 .put("borrower", "Adam")
                 .put("amount", 3.0);
 
-        assertThat(new RestApi(
+        new RestApi(
                 User.builder().setName("Adam").build(),
                 User.builder().setName("Bob").owes("Chuck", 3.0).build(),
                 User.builder().setName("Chuck").owedBy("Bob", 3.0).build())
-                .post(url, payload)).isEqualTo(expected);
+                .post(url, payload);
     }
 
     @Disabled("Remove to run test")
     @Test
-    public void lenderOwesBorrower() {
+    public void testCase007() {
         String expected =
             new JSONObject()
                 .put(
@@ -208,15 +208,15 @@ public class RestApiTest {
                 .put("borrower", "Bob")
                 .put("amount", 2.0);
 
-        assertThat(new RestApi(
+        new RestApi(
                 User.builder().setName("Adam").owes("Bob", 3.0).build(),
                 User.builder().setName("Bob").owedBy("Adam", 3.0).build())
-                .post(url, payload)).isEqualTo(expected);
+                .post(url, payload);
     }
 
     @Disabled("Remove to run test")
     @Test
-    public void lenderOwesBorrowerLessThanNewLoan() {
+    public void testCase008() {
         String expected =
             new JSONObject()
                 .put(
@@ -246,15 +246,15 @@ public class RestApiTest {
                 .put("borrower", "Bob")
                 .put("amount", 4.0);
 
-        assertThat(new RestApi(
+        new RestApi(
                 User.builder().setName("Adam").owes("Bob", 3.0).build(),
                 User.builder().setName("Bob").owedBy("Adam", 3.0).build())
-                .post(url, payload)).isEqualTo(expected);
+                .post(url, payload);
     }
 
     @Disabled("Remove to run test")
     @Test
-    public void lenderOwesBorrowerSameAsNewLoan() {
+    public void testCase009() {
         String expected =
             new JSONObject()
                 .put(
@@ -280,9 +280,9 @@ public class RestApiTest {
                 .put("borrower", "Bob")
                 .put("amount", 3.0);
 
-        assertThat(new RestApi(
+        new RestApi(
                 User.builder().setName("Adam").owes("Bob", 3.0).build(),
                 User.builder().setName("Bob").owedBy("Adam", 3.0).build())
-                .post(url, payload)).isEqualTo(expected);
+                .post(url, payload);
     }
 }

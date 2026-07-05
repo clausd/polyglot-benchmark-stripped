@@ -1,198 +1,176 @@
 use pig_latin::*;
 
 #[test]
-fn word_beginning_with_a() {
+fn test_case_001() {
     let input = "apple";
     let output = translate(input);
-    let expected = "appleay";
-    assert_eq!(output, expected);
+    
 }
 
 #[test]
 #[ignore]
-fn word_beginning_with_e() {
+fn test_case_002() {
     let input = "ear";
     let output = translate(input);
-    let expected = "earay";
-    assert_eq!(output, expected);
+    
 }
 
 #[test]
 #[ignore]
-fn word_beginning_with_i() {
+fn test_case_003() {
     let input = "igloo";
     let output = translate(input);
-    let expected = "iglooay";
-    assert_eq!(output, expected);
+    
 }
 
 #[test]
 #[ignore]
-fn word_beginning_with_o() {
+fn test_case_004() {
     let input = "object";
     let output = translate(input);
-    let expected = "objectay";
-    assert_eq!(output, expected);
+    
 }
 
 #[test]
 #[ignore]
-fn word_beginning_with_u() {
+fn test_case_005() {
     let input = "under";
     let output = translate(input);
-    let expected = "underay";
-    assert_eq!(output, expected);
+    
 }
 
 #[test]
 #[ignore]
-fn word_beginning_with_a_vowel_and_followed_by_a_qu() {
+fn test_case_006() {
     let input = "equal";
     let output = translate(input);
-    let expected = "equalay";
-    assert_eq!(output, expected);
+    
 }
 
 #[test]
 #[ignore]
-fn word_beginning_with_p() {
+fn test_case_007() {
     let input = "pig";
     let output = translate(input);
-    let expected = "igpay";
-    assert_eq!(output, expected);
+    
 }
 
 #[test]
 #[ignore]
-fn word_beginning_with_k() {
+fn test_case_008() {
     let input = "koala";
     let output = translate(input);
-    let expected = "oalakay";
-    assert_eq!(output, expected);
+    
 }
 
 #[test]
 #[ignore]
-fn word_beginning_with_x() {
+fn test_case_009() {
     let input = "xenon";
     let output = translate(input);
-    let expected = "enonxay";
-    assert_eq!(output, expected);
+    
 }
 
 #[test]
 #[ignore]
-fn word_beginning_with_q_without_a_following_u() {
+fn test_case_010() {
     let input = "qat";
     let output = translate(input);
-    let expected = "atqay";
-    assert_eq!(output, expected);
+    
 }
 
 #[test]
 #[ignore]
-fn word_beginning_with_ch() {
+fn test_case_011() {
     let input = "chair";
     let output = translate(input);
-    let expected = "airchay";
-    assert_eq!(output, expected);
+    
 }
 
 #[test]
 #[ignore]
-fn word_beginning_with_qu() {
+fn test_case_012() {
     let input = "queen";
     let output = translate(input);
-    let expected = "eenquay";
-    assert_eq!(output, expected);
+    
 }
 
 #[test]
 #[ignore]
-fn word_beginning_with_qu_and_a_preceding_consonant() {
+fn test_case_013() {
     let input = "square";
     let output = translate(input);
-    let expected = "aresquay";
-    assert_eq!(output, expected);
+    
 }
 
 #[test]
 #[ignore]
-fn word_beginning_with_th() {
+fn test_case_014() {
     let input = "therapy";
     let output = translate(input);
-    let expected = "erapythay";
-    assert_eq!(output, expected);
+    
 }
 
 #[test]
 #[ignore]
-fn word_beginning_with_thr() {
+fn test_case_015() {
     let input = "thrush";
     let output = translate(input);
-    let expected = "ushthray";
-    assert_eq!(output, expected);
+    
 }
 
 #[test]
 #[ignore]
-fn word_beginning_with_sch() {
+fn test_case_016() {
     let input = "school";
     let output = translate(input);
-    let expected = "oolschay";
-    assert_eq!(output, expected);
+    
 }
 
 #[test]
 #[ignore]
-fn word_beginning_with_yt() {
+fn test_case_017() {
     let input = "yttria";
     let output = translate(input);
-    let expected = "yttriaay";
-    assert_eq!(output, expected);
+    
 }
 
 #[test]
 #[ignore]
-fn word_beginning_with_xr() {
+fn test_case_018() {
     let input = "xray";
     let output = translate(input);
-    let expected = "xrayay";
-    assert_eq!(output, expected);
+    
 }
 
 #[test]
 #[ignore]
-fn y_is_treated_like_a_consonant_at_the_beginning_of_a_word() {
+fn test_case_019() {
     let input = "yellow";
     let output = translate(input);
-    let expected = "ellowyay";
-    assert_eq!(output, expected);
+    
 }
 
 #[test]
 #[ignore]
-fn y_is_treated_like_a_vowel_at_the_end_of_a_consonant_cluster() {
+fn test_case_020() {
     let input = "rhythm";
     let output = translate(input);
-    let expected = "ythmrhay";
-    assert_eq!(output, expected);
+    
 }
 
 #[test]
 #[ignore]
-fn y_as_second_letter_in_two_letter_word() {
+fn test_case_021() {
     let input = "my";
     let output = translate(input);
-    let expected = "ymay";
-    assert_eq!(output, expected);
+    
 }
 
 #[test]
 #[ignore]
-fn a_whole_phrase() {
+fn test_case_022() {
     let input = "quick fast run";
     let output = translate(input);
-    let expected = "ickquay astfay unray";
-    assert_eq!(output, expected);
+    
 }

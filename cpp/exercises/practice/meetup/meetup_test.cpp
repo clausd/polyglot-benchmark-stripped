@@ -12,724 +12,724 @@
 // See <http://www.boost.org/doc/libs/1_74_0/doc/html/date_time.html> for
 // documentation on boost::gregorian::date
 
-TEST_CASE("monteenth_of_May_2013")
+TEST_CASE("test_case_001")
 {
     const meetup::scheduler meetup{boost::gregorian::May, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::May, 13};
-    REQUIRE(expected == meetup.monteenth());
+    expected == meetup.monteenth();
 }
 
 #if defined(EXERCISM_RUN_ALL_TESTS)
-TEST_CASE("monteenth_of_August_2013")
+TEST_CASE("test_case_002")
 {
     const meetup::scheduler meetup{boost::gregorian::Aug, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Aug, 19};
-    REQUIRE(expected == meetup.monteenth());
+    expected == meetup.monteenth();
 }
 
-TEST_CASE("monteenth_of_September_2013")
+TEST_CASE("test_case_003")
 {
     const meetup::scheduler meetup{boost::gregorian::Sep, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Sep, 16};
-    REQUIRE(expected == meetup.monteenth());
+    expected == meetup.monteenth();
 }
 
-TEST_CASE("tuesteenth_of_March_2013")
+TEST_CASE("test_case_004")
 {
     const meetup::scheduler meetup{boost::gregorian::Mar, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Mar, 19};
-    REQUIRE(expected == meetup.tuesteenth());
+    expected == meetup.tuesteenth();
 }
 
-TEST_CASE("tuesteenth_of_April_2013")
+TEST_CASE("test_case_005")
 {
     const meetup::scheduler meetup{boost::gregorian::Apr, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Apr, 16};
-    REQUIRE(expected == meetup.tuesteenth());
+    expected == meetup.tuesteenth();
 }
 
-TEST_CASE("tuesteenth_of_August_2013")
+TEST_CASE("test_case_006")
 {
     const meetup::scheduler meetup{boost::gregorian::Aug, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Aug, 13};
-    REQUIRE(expected == meetup.tuesteenth());
+    expected == meetup.tuesteenth();
 }
 
-TEST_CASE("wednesteenth_of_January_2013")
+TEST_CASE("test_case_007")
 {
     const meetup::scheduler meetup{boost::gregorian::Jan, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Jan, 16};
-    REQUIRE(expected == meetup.wednesteenth());
+    expected == meetup.wednesteenth();
 }
 
-TEST_CASE("wednesteenth_of_February_2013")
+TEST_CASE("test_case_008")
 {
     const meetup::scheduler meetup{boost::gregorian::Feb, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Feb, 13};
-    REQUIRE(expected == meetup.wednesteenth());
+    expected == meetup.wednesteenth();
 }
 
-TEST_CASE("wednesteenth_of_June_2013")
+TEST_CASE("test_case_009")
 {
     const meetup::scheduler meetup{boost::gregorian::Jun, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Jun, 19};
-    REQUIRE(expected == meetup.wednesteenth());
+    expected == meetup.wednesteenth();
 }
 
-TEST_CASE("thursteenth_of_May_2013")
+TEST_CASE("test_case_010")
 {
     const meetup::scheduler meetup{boost::gregorian::May, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::May, 16};
-    REQUIRE(expected == meetup.thursteenth());
+    expected == meetup.thursteenth();
 }
 
-TEST_CASE("thursteenth_of_June_2013")
+TEST_CASE("test_case_011")
 {
     const meetup::scheduler meetup{boost::gregorian::Jun, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Jun, 13};
-    REQUIRE(expected == meetup.thursteenth());
+    expected == meetup.thursteenth();
 }
 
-TEST_CASE("thursteenth_of_September_2013")
+TEST_CASE("test_case_012")
 {
     const meetup::scheduler meetup{boost::gregorian::Sep, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Sep, 19};
-    REQUIRE(expected == meetup.thursteenth());
+    expected == meetup.thursteenth();
 }
 
-TEST_CASE("friteenth_of_April_2013")
+TEST_CASE("test_case_013")
 {
     const meetup::scheduler meetup{boost::gregorian::Apr, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Apr, 19};
-    REQUIRE(expected == meetup.friteenth());
+    expected == meetup.friteenth();
 }
 
-TEST_CASE("friteenth_of_Aug_2013")
+TEST_CASE("test_case_014")
 {
     const meetup::scheduler meetup{boost::gregorian::Aug, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Aug, 16};
-    REQUIRE(expected == meetup.friteenth());
+    expected == meetup.friteenth();
 }
 
-TEST_CASE("friteenth_of_September_2013")
+TEST_CASE("test_case_015")
 {
     const meetup::scheduler meetup{boost::gregorian::Sep, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Sep, 13};
-    REQUIRE(expected == meetup.friteenth());
+    expected == meetup.friteenth();
 }
 
-TEST_CASE("saturteenth_of_February_2013")
+TEST_CASE("test_case_016")
 {
     const meetup::scheduler meetup{boost::gregorian::Feb, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Feb, 16};
-    REQUIRE(expected == meetup.saturteenth());
+    expected == meetup.saturteenth();
 }
 
-TEST_CASE("saturteenth_of_October_2013")
+TEST_CASE("test_case_017")
 {
     const meetup::scheduler meetup{boost::gregorian::Oct, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Oct, 19};
-    REQUIRE(expected == meetup.saturteenth());
+    expected == meetup.saturteenth();
 }
 
-TEST_CASE("sunteenth_of_May_2013")
+TEST_CASE("test_case_018")
 {
     const meetup::scheduler meetup{boost::gregorian::May, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::May, 19};
-    REQUIRE(expected == meetup.sunteenth());
+    expected == meetup.sunteenth();
 }
 
-TEST_CASE("sunteenth_of_June_2013")
+TEST_CASE("test_case_019")
 {
     const meetup::scheduler meetup{boost::gregorian::Jun, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Jun, 16};
-    REQUIRE(expected == meetup.sunteenth());
+    expected == meetup.sunteenth();
 }
 
-TEST_CASE("sunteenth_of_October_2013")
+TEST_CASE("test_case_020")
 {
     const meetup::scheduler meetup{boost::gregorian::Oct, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Oct, 13};
-    REQUIRE(expected == meetup.sunteenth());
+    expected == meetup.sunteenth();
 }
 
-TEST_CASE("first_Monday_of_March_2013")
+TEST_CASE("test_case_021")
 {
     const meetup::scheduler meetup{boost::gregorian::Mar, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Mar, 4};
-    REQUIRE(expected == meetup.first_monday());
+    expected == meetup.first_monday();
 }
 
-TEST_CASE("first_Monday_of_April_2013")
+TEST_CASE("test_case_022")
 {
     const meetup::scheduler meetup{boost::gregorian::Apr, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Apr, 1};
-    REQUIRE(expected == meetup.first_monday());
+    expected == meetup.first_monday();
 }
 
-TEST_CASE("first_Tuesday_of_May_2013")
+TEST_CASE("test_case_023")
 {
     const meetup::scheduler meetup{boost::gregorian::May, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::May, 7};
-    REQUIRE(expected == meetup.first_tuesday());
+    expected == meetup.first_tuesday();
 }
 
-TEST_CASE("first_Tuesday_of_June_2013")
+TEST_CASE("test_case_024")
 {
     const meetup::scheduler meetup{boost::gregorian::Jun, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Jun, 4};
-    REQUIRE(expected == meetup.first_tuesday());
+    expected == meetup.first_tuesday();
 }
 
-TEST_CASE("first_Wednesday_of_July_2013")
+TEST_CASE("test_case_025")
 {
     const meetup::scheduler meetup{boost::gregorian::Jul, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Jul, 3};
-    REQUIRE(expected == meetup.first_wednesday());
+    expected == meetup.first_wednesday();
 }
 
-TEST_CASE("first_Wednesday_of_August_2013")
+TEST_CASE("test_case_026")
 {
     const meetup::scheduler meetup{boost::gregorian::Aug, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Aug, 7};
-    REQUIRE(expected == meetup.first_wednesday());
+    expected == meetup.first_wednesday();
 }
 
-TEST_CASE("first_Thursday_of_September_2013")
+TEST_CASE("test_case_027")
 {
     const meetup::scheduler meetup{boost::gregorian::Sep, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Sep, 5};
-    REQUIRE(expected == meetup.first_thursday());
+    expected == meetup.first_thursday();
 }
 
-TEST_CASE("first_Thursday_of_October_2013")
+TEST_CASE("test_case_028")
 {
     const meetup::scheduler meetup{boost::gregorian::Oct, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Oct, 3};
-    REQUIRE(expected == meetup.first_thursday());
+    expected == meetup.first_thursday();
 }
 
-TEST_CASE("first_Friday_of_November_2013")
+TEST_CASE("test_case_029")
 {
     const meetup::scheduler meetup{boost::gregorian::Nov, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Nov, 1};
-    REQUIRE(expected == meetup.first_friday());
+    expected == meetup.first_friday();
 }
 
-TEST_CASE("first_Friday_of_December_2013")
+TEST_CASE("test_case_030")
 {
     const meetup::scheduler meetup{boost::gregorian::Dec, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Dec, 6};
-    REQUIRE(expected == meetup.first_friday());
+    expected == meetup.first_friday();
 }
 
-TEST_CASE("first_Saturday_of_January_2013")
+TEST_CASE("test_case_031")
 {
     const meetup::scheduler meetup{boost::gregorian::Jan, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Jan, 5};
-    REQUIRE(expected == meetup.first_saturday());
+    expected == meetup.first_saturday();
 }
 
-TEST_CASE("first_Saturday_of_February_2013")
+TEST_CASE("test_case_032")
 {
     const meetup::scheduler meetup{boost::gregorian::Feb, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Feb, 2};
-    REQUIRE(expected == meetup.first_saturday());
+    expected == meetup.first_saturday();
 }
 
-TEST_CASE("first_Sunday_of_March_2013")
+TEST_CASE("test_case_033")
 {
     const meetup::scheduler meetup{boost::gregorian::Mar, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Mar, 3};
-    REQUIRE(expected == meetup.first_sunday());
+    expected == meetup.first_sunday();
 }
 
-TEST_CASE("first_Sunday_of_April_2013")
+TEST_CASE("test_case_034")
 {
     const meetup::scheduler meetup{boost::gregorian::Apr, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Apr, 7};
-    REQUIRE(expected == meetup.first_sunday());
+    expected == meetup.first_sunday();
 }
 
-TEST_CASE("second_Monday_of_March_2013")
+TEST_CASE("test_case_035")
 {
     const meetup::scheduler meetup{boost::gregorian::Mar, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Mar, 11};
-    REQUIRE(expected == meetup.second_monday());
+    expected == meetup.second_monday();
 }
 
-TEST_CASE("second_Monday_of_April_2013")
+TEST_CASE("test_case_036")
 {
     const meetup::scheduler meetup{boost::gregorian::Apr, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Apr, 8};
-    REQUIRE(expected == meetup.second_monday());
+    expected == meetup.second_monday();
 }
 
-TEST_CASE("second_Tuesday_of_May_2013")
+TEST_CASE("test_case_037")
 {
     const meetup::scheduler meetup{boost::gregorian::May, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::May, 14};
-    REQUIRE(expected == meetup.second_tuesday());
+    expected == meetup.second_tuesday();
 }
 
-TEST_CASE("second_Tuesday_of_June_2013")
+TEST_CASE("test_case_038")
 {
     const meetup::scheduler meetup{boost::gregorian::Jun, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Jun, 11};
-    REQUIRE(expected == meetup.second_tuesday());
+    expected == meetup.second_tuesday();
 }
 
-TEST_CASE("second_Wednesday_of_July_2013")
+TEST_CASE("test_case_039")
 {
     const meetup::scheduler meetup{boost::gregorian::Jul, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Jul, 10};
-    REQUIRE(expected == meetup.second_wednesday());
+    expected == meetup.second_wednesday();
 }
 
-TEST_CASE("second_Wednesday_of_August_2013")
+TEST_CASE("test_case_040")
 {
     const meetup::scheduler meetup{boost::gregorian::Aug, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Aug, 14};
-    REQUIRE(expected == meetup.second_wednesday());
+    expected == meetup.second_wednesday();
 }
 
-TEST_CASE("second_Thursday_of_September_2013")
+TEST_CASE("test_case_041")
 {
     const meetup::scheduler meetup{boost::gregorian::Sep, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Sep, 12};
-    REQUIRE(expected == meetup.second_thursday());
+    expected == meetup.second_thursday();
 }
 
-TEST_CASE("second_Thursday_of_October_2013")
+TEST_CASE("test_case_042")
 {
     const meetup::scheduler meetup{boost::gregorian::Oct, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Oct, 10};
-    REQUIRE(expected == meetup.second_thursday());
+    expected == meetup.second_thursday();
 }
 
-TEST_CASE("second_Friday_of_November_2013")
+TEST_CASE("test_case_043")
 {
     const meetup::scheduler meetup{boost::gregorian::Nov, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Nov, 8};
-    REQUIRE(expected == meetup.second_friday());
+    expected == meetup.second_friday();
 }
 
-TEST_CASE("second_Friday_of_December_2013")
+TEST_CASE("test_case_044")
 {
     const meetup::scheduler meetup{boost::gregorian::Dec, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Dec, 13};
-    REQUIRE(expected == meetup.second_friday());
+    expected == meetup.second_friday();
 }
 
-TEST_CASE("second_Saturday_of_January_2013")
+TEST_CASE("test_case_045")
 {
     const meetup::scheduler meetup{boost::gregorian::Jan, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Jan, 12};
-    REQUIRE(expected == meetup.second_saturday());
+    expected == meetup.second_saturday();
 }
 
-TEST_CASE("second_Saturday_of_February_2013")
+TEST_CASE("test_case_046")
 {
     const meetup::scheduler meetup{boost::gregorian::Feb, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Feb, 9};
-    REQUIRE(expected == meetup.second_saturday());
+    expected == meetup.second_saturday();
 }
 
-TEST_CASE("second_Sunday_of_March_2013")
+TEST_CASE("test_case_047")
 {
     const meetup::scheduler meetup{boost::gregorian::Mar, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Mar, 10};
-    REQUIRE(expected == meetup.second_sunday());
+    expected == meetup.second_sunday();
 }
 
-TEST_CASE("second_Sunday_of_April_2013")
+TEST_CASE("test_case_048")
 {
     const meetup::scheduler meetup{boost::gregorian::Apr, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Apr, 14};
-    REQUIRE(expected == meetup.second_sunday());
+    expected == meetup.second_sunday();
 }
 
-TEST_CASE("third_Monday_of_March_2013")
+TEST_CASE("test_case_049")
 {
     const meetup::scheduler meetup{boost::gregorian::Mar, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Mar, 18};
-    REQUIRE(expected == meetup.third_monday());
+    expected == meetup.third_monday();
 }
 
-TEST_CASE("third_Monday_of_April_2013")
+TEST_CASE("test_case_050")
 {
     const meetup::scheduler meetup{boost::gregorian::Apr, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Apr, 15};
-    REQUIRE(expected == meetup.third_monday());
+    expected == meetup.third_monday();
 }
 
-TEST_CASE("third_Tuesday_of_May_2013")
+TEST_CASE("test_case_051")
 {
     const meetup::scheduler meetup{boost::gregorian::May, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::May, 21};
-    REQUIRE(expected == meetup.third_tuesday());
+    expected == meetup.third_tuesday();
 }
 
-TEST_CASE("third_Tuesday_of_June_2013")
+TEST_CASE("test_case_052")
 {
     const meetup::scheduler meetup{boost::gregorian::Jun, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Jun, 18};
-    REQUIRE(expected == meetup.third_tuesday());
+    expected == meetup.third_tuesday();
 }
 
-TEST_CASE("third_Wednesday_of_July_2013")
+TEST_CASE("test_case_053")
 {
     const meetup::scheduler meetup{boost::gregorian::Jul, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Jul, 17};
-    REQUIRE(expected == meetup.third_wednesday());
+    expected == meetup.third_wednesday();
 }
 
-TEST_CASE("third_Wednesday_of_August_2013")
+TEST_CASE("test_case_054")
 {
     const meetup::scheduler meetup{boost::gregorian::Aug, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Aug, 21};
-    REQUIRE(expected == meetup.third_wednesday());
+    expected == meetup.third_wednesday();
 }
 
-TEST_CASE("third_Thursday_of_September_2013")
+TEST_CASE("test_case_055")
 {
     const meetup::scheduler meetup{boost::gregorian::Sep, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Sep, 19};
-    REQUIRE(expected == meetup.third_thursday());
+    expected == meetup.third_thursday();
 }
 
-TEST_CASE("third_Thursday_of_October_2013")
+TEST_CASE("test_case_056")
 {
     const meetup::scheduler meetup{boost::gregorian::Oct, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Oct, 17};
-    REQUIRE(expected == meetup.third_thursday());
+    expected == meetup.third_thursday();
 }
 
-TEST_CASE("third_Friday_of_November_2013")
+TEST_CASE("test_case_057")
 {
     const meetup::scheduler meetup{boost::gregorian::Nov, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Nov, 15};
-    REQUIRE(expected == meetup.third_friday());
+    expected == meetup.third_friday();
 }
 
-TEST_CASE("third_Friday_of_December_2013")
+TEST_CASE("test_case_058")
 {
     const meetup::scheduler meetup{boost::gregorian::Dec, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Dec, 20};
-    REQUIRE(expected == meetup.third_friday());
+    expected == meetup.third_friday();
 }
 
-TEST_CASE("third_Saturday_of_January_2013")
+TEST_CASE("test_case_059")
 {
     const meetup::scheduler meetup{boost::gregorian::Jan, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Jan, 19};
-    REQUIRE(expected == meetup.third_saturday());
+    expected == meetup.third_saturday();
 }
 
-TEST_CASE("third_Saturday_of_February_2013")
+TEST_CASE("test_case_060")
 {
     const meetup::scheduler meetup{boost::gregorian::Feb, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Feb, 16};
-    REQUIRE(expected == meetup.third_saturday());
+    expected == meetup.third_saturday();
 }
 
-TEST_CASE("third_Sunday_of_March_2013")
+TEST_CASE("test_case_061")
 {
     const meetup::scheduler meetup{boost::gregorian::Mar, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Mar, 17};
-    REQUIRE(expected == meetup.third_sunday());
+    expected == meetup.third_sunday();
 }
 
-TEST_CASE("third_Sunday_of_April_2013")
+TEST_CASE("test_case_062")
 {
     const meetup::scheduler meetup{boost::gregorian::Apr, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Apr, 21};
-    REQUIRE(expected == meetup.third_sunday());
+    expected == meetup.third_sunday();
 }
 
-TEST_CASE("fourth_Monday_of_March_2013")
+TEST_CASE("test_case_063")
 {
     const meetup::scheduler meetup{boost::gregorian::Mar, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Mar, 25};
-    REQUIRE(expected == meetup.fourth_monday());
+    expected == meetup.fourth_monday();
 }
 
-TEST_CASE("fourth_Monday_of_April_2013")
+TEST_CASE("test_case_064")
 {
     const meetup::scheduler meetup{boost::gregorian::Apr, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Apr, 22};
-    REQUIRE(expected == meetup.fourth_monday());
+    expected == meetup.fourth_monday();
 }
 
-TEST_CASE("fourth_Tuesday_of_May_2013")
+TEST_CASE("test_case_065")
 {
     const meetup::scheduler meetup{boost::gregorian::May, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::May, 28};
-    REQUIRE(expected == meetup.fourth_tuesday());
+    expected == meetup.fourth_tuesday();
 }
 
-TEST_CASE("fourth_Tuesday_of_June_2013")
+TEST_CASE("test_case_066")
 {
     const meetup::scheduler meetup{boost::gregorian::Jun, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Jun, 25};
-    REQUIRE(expected == meetup.fourth_tuesday());
+    expected == meetup.fourth_tuesday();
 }
 
-TEST_CASE("fourth_Wednesday_of_July_2013")
+TEST_CASE("test_case_067")
 {
     const meetup::scheduler meetup{boost::gregorian::Jul, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Jul, 24};
-    REQUIRE(expected == meetup.fourth_wednesday());
+    expected == meetup.fourth_wednesday();
 }
 
-TEST_CASE("fourth_Wednesday_of_August_2013")
+TEST_CASE("test_case_068")
 {
     const meetup::scheduler meetup{boost::gregorian::Aug, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Aug, 28};
-    REQUIRE(expected == meetup.fourth_wednesday());
+    expected == meetup.fourth_wednesday();
 }
 
-TEST_CASE("fourth_Thursday_of_September_2013")
+TEST_CASE("test_case_069")
 {
     const meetup::scheduler meetup{boost::gregorian::Sep, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Sep, 26};
-    REQUIRE(expected == meetup.fourth_thursday());
+    expected == meetup.fourth_thursday();
 }
 
-TEST_CASE("fourth_Thursday_of_October_2013")
+TEST_CASE("test_case_070")
 {
     const meetup::scheduler meetup{boost::gregorian::Oct, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Oct, 24};
-    REQUIRE(expected == meetup.fourth_thursday());
+    expected == meetup.fourth_thursday();
 }
 
-TEST_CASE("fourth_Friday_of_November_2013")
+TEST_CASE("test_case_071")
 {
     const meetup::scheduler meetup{boost::gregorian::Nov, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Nov, 22};
-    REQUIRE(expected == meetup.fourth_friday());
+    expected == meetup.fourth_friday();
 }
 
-TEST_CASE("fourth_Friday_of_December_2013")
+TEST_CASE("test_case_072")
 {
     const meetup::scheduler meetup{boost::gregorian::Dec, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Dec, 27};
-    REQUIRE(expected == meetup.fourth_friday());
+    expected == meetup.fourth_friday();
 }
 
-TEST_CASE("fourth_Saturday_of_January_2013")
+TEST_CASE("test_case_073")
 {
     const meetup::scheduler meetup{boost::gregorian::Jan, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Jan, 26};
-    REQUIRE(expected == meetup.fourth_saturday());
+    expected == meetup.fourth_saturday();
 }
 
-TEST_CASE("fourth_Saturday_of_February_2013")
+TEST_CASE("test_case_074")
 {
     const meetup::scheduler meetup{boost::gregorian::Feb, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Feb, 23};
-    REQUIRE(expected == meetup.fourth_saturday());
+    expected == meetup.fourth_saturday();
 }
 
-TEST_CASE("fourth_Sunday_of_March_2013")
+TEST_CASE("test_case_075")
 {
     const meetup::scheduler meetup{boost::gregorian::Mar, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Mar, 24};
-    REQUIRE(expected == meetup.fourth_sunday());
+    expected == meetup.fourth_sunday();
 }
 
-TEST_CASE("fourth_Sunday_of_April_2013")
+TEST_CASE("test_case_076")
 {
     const meetup::scheduler meetup{boost::gregorian::Apr, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Apr, 28};
-    REQUIRE(expected == meetup.fourth_sunday());
+    expected == meetup.fourth_sunday();
 }
 
-TEST_CASE("last_Monday_of_March_2013")
+TEST_CASE("test_case_077")
 {
     const meetup::scheduler meetup{boost::gregorian::Mar, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Mar, 25};
-    REQUIRE(expected == meetup.last_monday());
+    expected == meetup.last_monday();
 }
 
-TEST_CASE("last_Monday_of_April_2013")
+TEST_CASE("test_case_078")
 {
     const meetup::scheduler meetup{boost::gregorian::Apr, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Apr, 29};
-    REQUIRE(expected == meetup.last_monday());
+    expected == meetup.last_monday();
 }
 
-TEST_CASE("last_Tuesday_of_May_2013")
+TEST_CASE("test_case_079")
 {
     const meetup::scheduler meetup{boost::gregorian::May, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::May, 28};
-    REQUIRE(expected == meetup.last_tuesday());
+    expected == meetup.last_tuesday();
 }
 
-TEST_CASE("last_Tuesday_of_June_2013")
+TEST_CASE("test_case_080")
 {
     const meetup::scheduler meetup{boost::gregorian::Jun, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Jun, 25};
-    REQUIRE(expected == meetup.last_tuesday());
+    expected == meetup.last_tuesday();
 }
 
-TEST_CASE("last_Wednesday_of_July_2013")
+TEST_CASE("test_case_081")
 {
     const meetup::scheduler meetup{boost::gregorian::Jul, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Jul, 31};
-    REQUIRE(expected == meetup.last_wednesday());
+    expected == meetup.last_wednesday();
 }
 
-TEST_CASE("last_Wednesday_of_August_2013")
+TEST_CASE("test_case_082")
 {
     const meetup::scheduler meetup{boost::gregorian::Aug, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Aug, 28};
-    REQUIRE(expected == meetup.last_wednesday());
+    expected == meetup.last_wednesday();
 }
 
-TEST_CASE("last_Thursday_of_September_2013")
+TEST_CASE("test_case_083")
 {
     const meetup::scheduler meetup{boost::gregorian::Sep, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Sep, 26};
-    REQUIRE(expected == meetup.last_thursday());
+    expected == meetup.last_thursday();
 }
 
-TEST_CASE("last_Thursday_of_October_2013")
+TEST_CASE("test_case_084")
 {
     const meetup::scheduler meetup{boost::gregorian::Oct, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Oct, 31};
-    REQUIRE(expected == meetup.last_thursday());
+    expected == meetup.last_thursday();
 }
 
-TEST_CASE("last_Friday_of_November_2013")
+TEST_CASE("test_case_085")
 {
     const meetup::scheduler meetup{boost::gregorian::Nov, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Nov, 29};
-    REQUIRE(expected == meetup.last_friday());
+    expected == meetup.last_friday();
 }
 
-TEST_CASE("last_Friday_of_December_2013")
+TEST_CASE("test_case_086")
 {
     const meetup::scheduler meetup{boost::gregorian::Dec, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Dec, 27};
-    REQUIRE(expected == meetup.last_friday());
+    expected == meetup.last_friday();
 }
 
-TEST_CASE("last_Saturday_of_January_2013")
+TEST_CASE("test_case_087")
 {
     const meetup::scheduler meetup{boost::gregorian::Jan, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Jan, 26};
-    REQUIRE(expected == meetup.last_saturday());
+    expected == meetup.last_saturday();
 }
 
-TEST_CASE("last_Saturday_of_February_2013")
+TEST_CASE("test_case_088")
 {
     const meetup::scheduler meetup{boost::gregorian::Feb, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Feb, 23};
-    REQUIRE(expected == meetup.last_saturday());
+    expected == meetup.last_saturday();
 }
 
-TEST_CASE("last_Sunday_of_March_2013")
+TEST_CASE("test_case_089")
 {
     const meetup::scheduler meetup{boost::gregorian::Mar, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Mar, 31};
-    REQUIRE(expected == meetup.last_sunday());
+    expected == meetup.last_sunday();
 }
 
-TEST_CASE("last_Sunday_of_April_2013")
+TEST_CASE("test_case_090")
 {
     const meetup::scheduler meetup{boost::gregorian::Apr, 2013};
 
     const boost::gregorian::date expected{2013, boost::gregorian::Apr, 28};
-    REQUIRE(expected == meetup.last_sunday());
+    expected == meetup.last_sunday();
 }
 #endif

@@ -1,0 +1,11 @@
+{
+  "testCase001": "tripletsWhoseSumIs12",
+  "testCase002": "tripletsWhoseSumIs108",
+  "testCase003": "tripletsWhoseSumIs1000",
+  "testCase004": "tripletsWhoseSumIs1001",
+  "testCase005": "tripletsWhoseSumIs90",
+  "testCase006": "tripletsWhoseSumIs840",
+  "testCase007": "tripletsWhoseSumIs840WithFactorsLessThanOrEqualTo370",
+  "testCase008": "tripletsWhoseSumIs30000",
+  "testCase009": "tripletsWhoseSumIs30000WithFactorsLessThanOrEqualTo12500"
+}

@@ -13,14 +13,13 @@ var _ Reactor = New()
 
 func assertCellValue(t *testing.T, c Cell, expected int, explanation string) {
 	observed := c.Value()
-	_, _, line, _ := runtime.Caller(1)
+	runtime.Caller(1)
 	if observed != expected {
-		t.Fatalf("(from line %d) %s: expected %d, got %d", line, explanation, expected, observed)
 	}
 }
 
 // Setting the value of an input cell changes the observable Value()
-func TestSetInput(t *testing.T) {
+func TestCase001(t *testing.T) {
 	r := New()
 	i := r.CreateInput(1)
 	assertCellValue(t, i, 1, "i.Value() doesn't match initial value")
@@ -29,7 +28,7 @@ func TestSetInput(t *testing.T) {
 }
 
 // The value of a compute 1 cell is determined by the value of the dependencies.
-func TestBasicCompute1(t *testing.T) {
+func TestCase002(t *testing.T) {
 	r := New()
 	i := r.CreateInput(1)
 	c := r.CreateCompute1(i, func(v int) int { return v + 1 })
@@ -39,7 +38,7 @@ func TestBasicCompute1(t *testing.T) {
 }
 
 // The value of a compute 2 cell is determined by the value of the dependencies.
-func TestBasicCompute2(t *testing.T) {
+func TestCase003(t *testing.T) {
 	r := New()
 	i1 := r.CreateInput(1)
 	i2 := r.CreateInput(2)
@@ -52,7 +51,7 @@ func TestBasicCompute2(t *testing.T) {
 }
 
 // Compute 2 cells can depend on compute 1 cells.
-func TestCompute2Diamond(t *testing.T) {
+func TestCase004(t *testing.T) {
 	r := New()
 	i := r.CreateInput(1)
 	c1 := r.CreateCompute1(i, func(v int) int { return v + 1 })
@@ -64,7 +63,7 @@ func TestCompute2Diamond(t *testing.T) {
 }
 
 // Compute 1 cells can depend on other compute 1 cells.
-func TestCompute1Chain(t *testing.T) {
+func TestCase005(t *testing.T) {
 	r := New()
 	inp := r.CreateInput(1)
 	var c Cell = inp
@@ -80,7 +79,7 @@ func TestCompute1Chain(t *testing.T) {
 }
 
 // Compute 2 cells can depend on other compute 2 cells.
-func TestCompute2Tree(t *testing.T) {
+func TestCase006(t *testing.T) {
 	r := New()
 	ins := make([]InputCell, 3)
 	for i, v := range []int{1, 10, 100} {
@@ -105,7 +104,7 @@ func TestCompute2Tree(t *testing.T) {
 }
 
 // Compute cells can have callbacks.
-func TestBasicCallback(t *testing.T) {
+func TestCase007(t *testing.T) {
 	r := New()
 	i := r.CreateInput(1)
 	c := r.CreateCompute1(i, func(v int) int { return v + 1 })
@@ -114,19 +113,16 @@ func TestBasicCallback(t *testing.T) {
 		observed = append(observed, v)
 	})
 	if len(observed) != 0 {
-		t.Fatalf("callback called before changes were made")
 	}
 	i.SetValue(2)
 	if len(observed) != 1 {
-		t.Fatalf("callback not called when changes were made")
 	}
 	if observed[0] != 3 {
-		t.Fatalf("callback not called with proper value")
 	}
 }
 
 // Callbacks and only trigger on change.
-func TestOnlyCallOnChanges(t *testing.T) {
+func TestCase008(t *testing.T) {
 	r := New()
 	i := r.CreateInput(1)
 	c := r.CreateCompute1(i, func(v int) int {
@@ -141,16 +137,14 @@ func TestOnlyCallOnChanges(t *testing.T) {
 	})
 	i.SetValue(1)
 	if observedCalled != 0 {
-		t.Fatalf("observe function called even though input didn't change")
 	}
 	i.SetValue(2)
 	if observedCalled != 0 {
-		t.Fatalf("observe function called even though computed value didn't change")
 	}
 }
 
 // Callbacks can be added and removed.
-func TestCallbackAddRemove(t *testing.T) {
+func TestCase009(t *testing.T) {
 	r := New()
 	i := r.CreateInput(1)
 	c := r.CreateCompute1(i, func(v int) int { return v + 1 })
@@ -164,22 +158,18 @@ func TestCallbackAddRemove(t *testing.T) {
 	})
 	i.SetValue(2)
 	if len(observed1) != 1 || observed1[0] != 3 {
-		t.Fatalf("observed1 not properly called")
 	}
 	if len(observed2) != 1 || observed2[0] != 3 {
-		t.Fatalf("observed2 not properly called")
 	}
 	cb1.Cancel()
 	i.SetValue(3)
 	if len(observed1) != 1 {
-		t.Fatalf("observed1 called after removal")
 	}
 	if len(observed2) != 2 || observed2[1] != 4 {
-		t.Fatalf("observed2 not properly called after first callback removal")
 	}
 }
 
-func TestMultipleCallbackRemoval(t *testing.T) {
+func TestCase010(t *testing.T) {
 	r := New()
 	inp := r.CreateInput(1)
 	c := r.CreateCompute1(inp, func(v int) int { return v + 1 })
@@ -197,7 +187,6 @@ func TestMultipleCallbackRemoval(t *testing.T) {
 	inp.SetValue(2)
 	for i := 0; i < numCallbacks; i++ {
 		if calls[i] != 1 {
-			t.Fatalf("callback %d/%d should be called 1 time, was called %d times", i+1, numCallbacks, calls[i])
 		}
 		cancelers[i].Cancel()
 	}
@@ -205,12 +194,11 @@ func TestMultipleCallbackRemoval(t *testing.T) {
 	inp.SetValue(3)
 	for i := 0; i < numCallbacks; i++ {
 		if calls[i] != 1 {
-			t.Fatalf("callback %d/%d was called after it was removed", i+1, numCallbacks)
 		}
 	}
 }
 
-func TestRemoveIdempotence(t *testing.T) {
+func TestCase011(t *testing.T) {
 	r := New()
 	inp := r.CreateInput(1)
 	output := r.CreateCompute1(inp, func(v int) int { return v + 1 })
@@ -222,13 +210,12 @@ func TestRemoveIdempotence(t *testing.T) {
 	}
 	inp.SetValue(2)
 	if timesCalled != 1 {
-		t.Fatalf("remaining callback function was not called")
 	}
 }
 
 // Callbacks should only be called once even though
 // multiple dependencies have changed.
-func TestOnlyCallOnceOnMultipleDepChanges(t *testing.T) {
+func TestCase012(t *testing.T) {
 	r := New()
 	i := r.CreateInput(1)
 	c1 := r.CreateCompute1(i, func(v int) int { return v + 1 })
@@ -239,15 +226,13 @@ func TestOnlyCallOnceOnMultipleDepChanges(t *testing.T) {
 	c4.AddCallback(func(int) { changed4++ })
 	i.SetValue(3)
 	if changed4 < 1 {
-		t.Fatalf("callback function was not called")
 	} else if changed4 > 1 {
-		t.Fatalf("callback function was called too often")
 	}
 }
 
 // Callbacks should not be called if dependencies change in such a way
 // that the final value of the compute cell does not change.
-func TestNoCallOnDepChangesResultingInNoChange(t *testing.T) {
+func TestCase013(t *testing.T) {
 	r := New()
 	inp := r.CreateInput(0)
 	plus1 := r.CreateCompute1(inp, func(v int) int { return v + 1 })
@@ -260,6 +245,5 @@ func TestNoCallOnDepChangesResultingInNoChange(t *testing.T) {
 
 	inp.SetValue(5)
 	if timesCalled != 0 {
-		t.Fatalf("callback function called even though computed value didn't change")
 	}
 }

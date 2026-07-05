@@ -1,0 +1,13 @@
+{
+  "test_case_001": "Black corner territory on 5x5 board",
+  "test_case_002": "White center territory on 5x5 board",
+  "test_case_003": "Open corner territory on 5x5 board",
+  "test_case_004": "A stone and not a territory on 5x5 board",
+  "test_case_005": "Invalid because X is too low for 5x5 board",
+  "test_case_006": "Invalid because X is too high for 5x5 board",
+  "test_case_007": "Invalid because Y is too low for 5x5 board",
+  "test_case_008": "Invalid because Y is too high for 5x5 board",
+  "test_case_009": "One territory is the whole board",
+  "test_case_010": "Two territory rectangular board",
+  "test_case_011": "Two region rectangular board"
+}

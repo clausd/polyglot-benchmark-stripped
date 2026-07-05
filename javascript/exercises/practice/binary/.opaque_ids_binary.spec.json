@@ -1,0 +1,12 @@
+{
+  "test_case_001": "0 is decimal 0",
+  "test_case_002": "1 is decimal 1",
+  "test_case_003": "10 is decimal 2",
+  "test_case_004": "11 is decimal 3",
+  "test_case_005": "100 is decimal 4",
+  "test_case_006": "1001 is decimal 9",
+  "test_case_007": "11010 is decimal 26",
+  "test_case_008": "10001101000 is decimal 1128",
+  "test_case_009": "ignores leading zeros",
+  "test_case_010": "invalid inputs are null"
+}

@@ -1,0 +1,15 @@
+{
+  "testCase001": "testChangeFor1Cent",
+  "testCase002": "testChangeThatCanBeGivenInASingleCoin",
+  "testCase003": "testChangeThatMustBeGivenInMultipleCoins",
+  "testCase004": "testLilliputianCurrency",
+  "testCase005": "testLowerElbonianCurrency",
+  "testCase006": "testLargeAmountOfChange",
+  "testCase007": "testPossibleChangeWithoutUnitCoinAvailable",
+  "testCase008": "testAnotherPossibleChangeWithoutUnitCoinAvailable",
+  "testCase009": "testAGreedyApproachIsNotOptimal",
+  "testCase010": "testZeroChange",
+  "testCase011": "testChangeLessThanSmallestCoinInCurrencyCannotBeRepresented",
+  "testCase012": "testChangeLargerThanAllCoinsInCurrencyThatCannotBeRepresented",
+  "testCase013": "testNegativeChangeIsRejected"
+}

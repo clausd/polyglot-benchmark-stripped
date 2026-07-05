@@ -1,0 +1,13 @@
+{
+  "test_case_001": "empty ledger",
+  "test_case_002": "one entry",
+  "test_case_003": "credit and debit",
+  "test_case_004": "final order tie breaker is change",
+  "test_case_005": "overlong description is truncated",
+  "test_case_006": "euros",
+  "test_case_007": "Dutch locale",
+  "test_case_008": "Dutch locale and euros",
+  "test_case_009": "Dutch negative number with 3 digits before decimal point",
+  "test_case_010": "American negative number with 3 digits before decimal point",
+  "test_case_011": "multiple entries on same date ordered by description"
+}

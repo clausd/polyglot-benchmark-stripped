@@ -1,0 +1,15 @@
+{
+  "test_case_001": "1",
+  "test_case_002": "2",
+  "test_case_003": "3",
+  "test_case_004": "4",
+  "test_case_005": "5",
+  "test_case_006": "6",
+  "test_case_007": "7",
+  "test_case_008": "8",
+  "test_case_009": "9",
+  "test_case_010": "Cage with sum 45 contains all digits 1:9",
+  "test_case_011": "Cage with only 1 possible combination",
+  "test_case_012": "Cage with several combinations",
+  "test_case_013": "Cage with several combinations that is restricted"
+}

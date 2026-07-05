@@ -1,0 +1,11 @@
+{
+  "TestCase001": "TestOneStep3",
+  "TestCase002": "TestNoName",
+  "TestCase003": "TestSameName",
+  "TestCase004": "TestSamePosition",
+  "TestCase005": "TestOutsideRoom",
+  "TestCase006": "TestBadCommand",
+  "TestCase007": "TestBadRobot",
+  "TestCase008": "TestThree",
+  "TestCase009": "TestBattle"
+}

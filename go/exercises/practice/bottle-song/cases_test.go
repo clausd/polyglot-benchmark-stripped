@@ -17,7 +17,7 @@ var testCases = []struct {
 }{
 
 	{
-		description: "first generic verse",
+		description: "test_case_001",
 		input: bottleSongInput{
 			startBottles: 10,
 			takeDown:     1,
@@ -25,7 +25,7 @@ var testCases = []struct {
 		expected: []string{"Ten green bottles hanging on the wall,", "Ten green bottles hanging on the wall,", "And if one green bottle should accidentally fall,", "There'll be nine green bottles hanging on the wall."},
 	},
 	{
-		description: "last generic verse",
+		description: "test_case_002",
 		input: bottleSongInput{
 			startBottles: 3,
 			takeDown:     1,
@@ -33,7 +33,7 @@ var testCases = []struct {
 		expected: []string{"Three green bottles hanging on the wall,", "Three green bottles hanging on the wall,", "And if one green bottle should accidentally fall,", "There'll be two green bottles hanging on the wall."},
 	},
 	{
-		description: "verse with 2 bottles",
+		description: "test_case_003",
 		input: bottleSongInput{
 			startBottles: 2,
 			takeDown:     1,
@@ -41,7 +41,7 @@ var testCases = []struct {
 		expected: []string{"Two green bottles hanging on the wall,", "Two green bottles hanging on the wall,", "And if one green bottle should accidentally fall,", "There'll be one green bottle hanging on the wall."},
 	},
 	{
-		description: "verse with 1 bottle",
+		description: "test_case_004",
 		input: bottleSongInput{
 			startBottles: 1,
 			takeDown:     1,
@@ -49,7 +49,7 @@ var testCases = []struct {
 		expected: []string{"One green bottle hanging on the wall,", "One green bottle hanging on the wall,", "And if one green bottle should accidentally fall,", "There'll be no green bottles hanging on the wall."},
 	},
 	{
-		description: "first two verses",
+		description: "test_case_005",
 		input: bottleSongInput{
 			startBottles: 10,
 			takeDown:     2,
@@ -57,7 +57,7 @@ var testCases = []struct {
 		expected: []string{"Ten green bottles hanging on the wall,", "Ten green bottles hanging on the wall,", "And if one green bottle should accidentally fall,", "There'll be nine green bottles hanging on the wall.", "", "Nine green bottles hanging on the wall,", "Nine green bottles hanging on the wall,", "And if one green bottle should accidentally fall,", "There'll be eight green bottles hanging on the wall."},
 	},
 	{
-		description: "last three verses",
+		description: "test_case_006",
 		input: bottleSongInput{
 			startBottles: 3,
 			takeDown:     3,
@@ -65,7 +65,7 @@ var testCases = []struct {
 		expected: []string{"Three green bottles hanging on the wall,", "Three green bottles hanging on the wall,", "And if one green bottle should accidentally fall,", "There'll be two green bottles hanging on the wall.", "", "Two green bottles hanging on the wall,", "Two green bottles hanging on the wall,", "And if one green bottle should accidentally fall,", "There'll be one green bottle hanging on the wall.", "", "One green bottle hanging on the wall,", "One green bottle hanging on the wall,", "And if one green bottle should accidentally fall,", "There'll be no green bottles hanging on the wall."},
 	},
 	{
-		description: "all verses",
+		description: "test_case_007",
 		input: bottleSongInput{
 			startBottles: 10,
 			takeDown:     10,

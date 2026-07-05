@@ -1,0 +1,11 @@
+{
+  "test_case_001": "test_no_users",
+  "test_case_002": "test_add_user",
+  "test_case_003": "test_get_single_user",
+  "test_case_004": "test_both_users_have_0_balance",
+  "test_case_005": "test_borrower_has_negative_balance",
+  "test_case_006": "test_lender_has_negative_balance",
+  "test_case_007": "test_lender_owes_borrower",
+  "test_case_008": "test_lender_owes_borrower_less_than_new_loan",
+  "test_case_009": "test_lender_owes_borrower_same_as_new_loan"
+}

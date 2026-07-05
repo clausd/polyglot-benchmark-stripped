@@ -1,0 +1,8 @@
+{
+  "test_case_001": "empty plaintext results in an empty ciphertext",
+  "test_case_002": "normalization results in empty plaintext",
+  "test_case_003": "Lowercase",
+  "test_case_004": "Remove spaces",
+  "test_case_005": "Remove punctuation",
+  "test_case_006": "9 character plaintext results in 3 chunks of 3 characters"
+}

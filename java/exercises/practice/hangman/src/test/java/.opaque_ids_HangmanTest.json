@@ -1,0 +1,11 @@
+{
+  "testCase001": "initialization",
+  "testCase002": "firstGuess",
+  "testCase003": "firstMiss",
+  "testCase004": "gameInProgress",
+  "testCase005": "wonGame",
+  "testCase006": "lostGame",
+  "testCase007": "consecutiveGames",
+  "testCase008": "cannotPlayAGuessTwice",
+  "testCase009": "cannotPlayAMissTwice"
+}

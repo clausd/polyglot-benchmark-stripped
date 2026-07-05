@@ -1,0 +1,20 @@
+{
+  "testCase001": "cleansTheNumber",
+  "testCase002": "cleansNumbersWithDots",
+  "testCase003": "cleansNumbersWithMultipleSpaces",
+  "testCase004": "invalidWhen9Digits",
+  "testCase005": "invalidWhen11DigitsDoesNotStartWith1",
+  "testCase006": "validWhen11DigitsAndStartingWith1",
+  "testCase007": "validWhen11DigitsAndStartingWith1EvenWithPunctuation",
+  "testCase008": "invalidWhenMoreThan11Digits",
+  "testCase009": "invalidWithLetters",
+  "testCase010": "invalidWithPunctuations",
+  "testCase011": "invalidIfAreaCodeStartsWith0",
+  "testCase012": "invalidIfAreaCodeStartsWith1",
+  "testCase013": "invalidIfExchangeCodeStartsWith0",
+  "testCase014": "invalidIfExchangeCodeStartsWith1",
+  "testCase015": "invalidIfAreaCodeStartsWith0OnValid11DigitNumber",
+  "testCase016": "invalidIfAreaCodeStartsWith1OnValid11DigitNumber",
+  "testCase017": "invalidIfExchangeCodeStartsWith0OnValid11DigitNumber",
+  "testCase018": "invalidIfExchangeCodeStartsWith1OnValid11DigitNumber"
+}

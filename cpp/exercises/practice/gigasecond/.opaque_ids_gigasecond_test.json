@@ -1,0 +1,7 @@
+{
+  "test_case_001": "date only specification of time",
+  "test_case_002": "second test for date only specification of time",
+  "test_case_003": "third test for date only specification of time",
+  "test_case_004": "full time specified",
+  "test_case_005": "full time with day roll-over"
+}

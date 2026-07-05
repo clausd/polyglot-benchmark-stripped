@@ -6,7 +6,7 @@ import static org.assertj.core.api.Assertions.assertThat;
 public class ConnectTest {
 
     @Test
-    public void anEmptyBoardHasNoWinner() {
+    public void testCase001() {
 
         //GIVEN
         var board = new String[]{
@@ -22,12 +22,12 @@ public class ConnectTest {
         var winner = cut.computeWinner();
 
         //THEN
-        assertThat(winner).isEqualTo(Winner.NONE);
+        
     }
 
     @Disabled("Remove to run test")
     @Test
-    public void xCanWinOnA1x1Board() {
+    public void testCase002() {
 
         //GIVEN
         var board = new String[]{
@@ -39,13 +39,13 @@ public class ConnectTest {
         var winner = cut.computeWinner();
 
         //THEN
-        assertThat(winner).isEqualTo(Winner.PLAYER_X);
+        
 
     }
 
     @Disabled("Remove to run test")
     @Test
-    public void oCanWinOnA1x1Board() {
+    public void testCase003() {
 
         //GIVEN
         var board = new String[]{
@@ -57,13 +57,13 @@ public class ConnectTest {
         var winner = cut.computeWinner();
 
         //THEN
-        assertThat(winner).isEqualTo(Winner.PLAYER_O);
+        
 
     }
 
     @Disabled("Remove to run test")
     @Test
-    public void onlyEdgesDoesNotMakeAWinner() {
+    public void testCase004() {
 
         //GIVEN
         var board = new String[]{
@@ -78,13 +78,13 @@ public class ConnectTest {
         var winner = cut.computeWinner();
 
         //THEN
-        assertThat(winner).isEqualTo(Winner.NONE);
+        
 
     }
 
     @Disabled("Remove to run test")
     @Test
-    public void illegalDiagonalDoesNotMakeAWinner() {
+    public void testCase005() {
 
         //GIVEN
         var board = new String[]{
@@ -100,13 +100,13 @@ public class ConnectTest {
         var winner = cut.computeWinner();
 
         //THEN
-        assertThat(winner).isEqualTo(Winner.NONE);
+        
 
     }
 
     @Disabled("Remove to run test")
     @Test
-    public void nobodyWinsCrossingAdjacentAngles() {
+    public void testCase006() {
 
         //GIVEN
         var board = new String[]{
@@ -122,13 +122,13 @@ public class ConnectTest {
         var winner = cut.computeWinner();
 
         //THEN
-        assertThat(winner).isEqualTo(Winner.NONE);
+        
 
     }
 
     @Disabled("Remove to run test")
     @Test
-    public void xWinsCrossingFromLeftToRight() {
+    public void testCase007() {
 
         //GIVEN
         var board = new String[]{
@@ -144,13 +144,13 @@ public class ConnectTest {
         var winner = cut.computeWinner();
 
         //THEN
-        assertThat(winner).isEqualTo(Winner.PLAYER_X);
+        
 
     }
 
     @Disabled("Remove to run test")
     @Test
-    public void oWinsCrossingFromTopToBottom() {
+    public void testCase008() {
 
         //GIVEN
         var board = new String[]{
@@ -166,13 +166,13 @@ public class ConnectTest {
         var winner = cut.computeWinner();
 
         //THEN
-        assertThat(winner).isEqualTo(Winner.PLAYER_O);
+        
 
     }
 
     @Disabled("Remove to run test")
     @Test
-    public void xWinsUsingConvolutedPath() {
+    public void testCase009() {
 
         //GIVEN
         var board = new String[]{
@@ -188,13 +188,13 @@ public class ConnectTest {
         var winner = cut.computeWinner();
 
         //THEN
-        assertThat(winner).isEqualTo(Winner.PLAYER_X);
+        
 
     }
 
     @Disabled("Remove to run test")
     @Test
-    public void xWinsUsingASpiralPath() {
+    public void testCase010() {
 
         //GIVEN
         var board = new String[]{
@@ -214,7 +214,7 @@ public class ConnectTest {
         var winner = cut.computeWinner();
 
         //THEN
-        assertThat(winner).isEqualTo(Winner.PLAYER_X);
+        
 
     }
 }

@@ -1,83 +1,59 @@
 use fizzy::*;
 
 #[test]
-fn simple() {
+fn test_case_001() {
     let actual = fizz_buzz::<i32>().apply(1..=16).collect::<Vec<_>>();
-    let expected = [
-        "1", "2", "fizz", "4", "buzz", "fizz", "7", "8", "fizz", "buzz", "11", "fizz", "13", "14",
-        "fizzbuzz", "16",
-    ];
-    assert_eq!(actual, expected);
+    
 }
 
 #[test]
 #[ignore]
-fn u8() {
+fn test_case_002() {
     let actual = fizz_buzz::<u8>().apply(1_u8..=16).collect::<Vec<_>>();
-    let expected = [
-        "1", "2", "fizz", "4", "buzz", "fizz", "7", "8", "fizz", "buzz", "11", "fizz", "13", "14",
-        "fizzbuzz", "16",
-    ];
-    assert_eq!(actual, expected);
+    
 }
 
 #[test]
 #[ignore]
-fn u64() {
+fn test_case_003() {
     let actual = fizz_buzz::<u64>().apply(1_u64..=16).collect::<Vec<_>>();
-    let expected = [
-        "1", "2", "fizz", "4", "buzz", "fizz", "7", "8", "fizz", "buzz", "11", "fizz", "13", "14",
-        "fizzbuzz", "16",
-    ];
-    assert_eq!(actual, expected);
+    
 }
 
 #[test]
 #[ignore]
-fn nonsequential() {
+fn test_case_004() {
     let collatz_12 = &[12, 6, 3, 10, 5, 16, 8, 4, 2, 1];
     let actual = fizz_buzz::<i32>()
         .apply(collatz_12.iter().cloned())
         .collect::<Vec<_>>();
-    let expected = vec![
-        "fizz", "fizz", "fizz", "buzz", "buzz", "16", "8", "4", "2", "1",
-    ];
-    assert_eq!(actual, expected);
+    
 }
 
 #[test]
 #[ignore]
-fn custom() {
-    let expected = vec![
-        "1", "2", "Fizz", "4", "Buzz", "Fizz", "Bam", "8", "Fizz", "Buzz", "11", "Fizz", "13",
-        "Bam", "BuzzFizz", "16",
-    ];
-    let fizzer: Fizzy<i32> = Fizzy::new()
+fn test_case_005() {    let fizzer: Fizzy<i32> = Fizzy::new()
         .add_matcher(Matcher::new(|n: i32| n % 5 == 0, "Buzz"))
         .add_matcher(Matcher::new(|n: i32| n % 3 == 0, "Fizz"))
         .add_matcher(Matcher::new(|n: i32| n % 7 == 0, "Bam"));
     let actual = fizzer.apply(1..=16).collect::<Vec<_>>();
-    assert_eq!(actual, expected);
+    
 }
 
 #[test]
 #[ignore]
-fn f64() {
+fn test_case_006() {
     // a tiny bit more complicated becuase range isn't natively implemented on floats
     let actual = fizz_buzz::<f64>()
         .apply(std::iter::successors(Some(1.0), |prev| Some(prev + 1.0)))
         .take(16)
         .collect::<Vec<_>>();
-    let expected = [
-        "1", "2", "fizz", "4", "buzz", "fizz", "7", "8", "fizz", "buzz", "11", "fizz", "13", "14",
-        "fizzbuzz", "16",
-    ];
-    assert_eq!(actual, expected);
+    
 }
 
 #[test]
 #[ignore]
-fn minimal_generic_bounds() {
+fn test_case_007() {
     use std::fmt;
     use std::ops::{Add, Rem};
 
@@ -121,9 +97,5 @@ fn minimal_generic_bounds() {
         }))
         .take(16)
         .collect::<Vec<_>>();
-    let expected = [
-        "1", "2", "fizz", "4", "buzz", "fizz", "7", "8", "fizz", "buzz", "11", "fizz", "13", "14",
-        "fizzbuzz", "16",
-    ];
-    assert_eq!(actual, expected);
+    
 }

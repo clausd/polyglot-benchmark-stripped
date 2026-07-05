@@ -1,0 +1,9 @@
+{
+  "test_case_001": "simple",
+  "test_case_002": "u8",
+  "test_case_003": "u64",
+  "test_case_004": "nonsequential",
+  "test_case_005": "custom",
+  "test_case_006": "f64",
+  "test_case_007": "minimal_generic_bounds"
+}

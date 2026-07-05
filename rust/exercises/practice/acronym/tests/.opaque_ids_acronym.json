@@ -1,0 +1,12 @@
+{
+  "test_case_001": "basic",
+  "test_case_002": "lowercase_words",
+  "test_case_003": "punctuation",
+  "test_case_004": "all_caps_word",
+  "test_case_005": "punctuation_without_whitespace",
+  "test_case_006": "very_long_abbreviation",
+  "test_case_007": "consecutive_delimiters",
+  "test_case_008": "apostrophes",
+  "test_case_009": "underscore_emphasis",
+  "test_case_010": "camelcase"
+}

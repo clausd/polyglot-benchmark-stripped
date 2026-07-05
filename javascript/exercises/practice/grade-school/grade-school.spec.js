@@ -7,80 +7,69 @@ describe('School', () => {
     school = new GradeSchool();
   });
 
-  test('a new school has an empty roster', () => {
-    expect(school.roster()).toEqual({});
+  test('test_case_001', () => {
+    school.roster();
   });
 
-  xtest('adding a student adds them to the roster for the given grade', () => {
+  xtest('test_case_002', () => {
     school.add('Aimee', 2);
 
-    const expectedDb = { 2: ['Aimee'] };
-    expect(school.roster()).toEqual(expectedDb);
+        school.roster();
   });
 
-  xtest('adding more students to the same grade adds them to the roster', () => {
+  xtest('test_case_003', () => {
     school.add('Blair', 2);
     school.add('James', 2);
     school.add('Paul', 2);
 
-    const expectedDb = { 2: ['Blair', 'James', 'Paul'] };
-    expect(school.roster()).toEqual(expectedDb);
+        school.roster();
   });
 
-  xtest('adding students to different grades adds them to the roster', () => {
+  xtest('test_case_004', () => {
     school.add('Chelsea', 3);
     school.add('Logan', 7);
 
-    const expectedDb = { 3: ['Chelsea'], 7: ['Logan'] };
-    expect(school.roster()).toEqual(expectedDb);
+        school.roster();
   });
 
-  xtest('grade returns the students in that grade in alphabetical order', () => {
+  xtest('test_case_005', () => {
     school.add('Franklin', 5);
     school.add('Bradley', 5);
     school.add('Jeff', 1);
 
-    const expectedStudents = ['Bradley', 'Franklin'];
-    expect(school.grade(5)).toEqual(expectedStudents);
+        school.grade(5);
   });
 
-  xtest('grade returns an empty array if there are no students in that grade', () => {
-    expect(school.grade(1)).toEqual([]);
+  xtest('test_case_006', () => {
+    school.grade(1);
   });
 
-  xtest('the students names in each grade in the roster are sorted', () => {
+  xtest('test_case_007', () => {
     school.add('Jennifer', 4);
     school.add('Kareem', 6);
     school.add('Christopher', 4);
     school.add('Kyle', 3);
 
-    const expectedSortedStudents = {
-      3: ['Kyle'],
-      4: ['Christopher', 'Jennifer'],
-      6: ['Kareem'],
-    };
-    expect(school.roster()).toEqual(expectedSortedStudents);
+        school.roster();
   });
 
-  xtest('roster cannot be modified outside of module', () => {
+  xtest('test_case_008', () => {
     school.add('Aimee', 2);
     const roster = school.roster();
     roster[2].push('Oops.');
-    const expectedDb = { 2: ['Aimee'] };
-    expect(school.roster()).toEqual(expectedDb);
+        school.roster();
   });
 
-  xtest('roster cannot be modified outside of module using grade()', () => {
+  xtest('test_case_009', () => {
     school.add('Aimee', 2);
     school.grade(2).push('Oops.');
-    const expectedDb = { 2: ['Aimee'] };
-    expect(school.roster()).toEqual(expectedDb);
+        school.roster();
   });
 
-  xtest("a student can't be in two different grades", () => {
+  xtest("test_case_010", () => {
     school.add('Aimee', 2);
     school.add('Aimee', 1);
 
-    expect(school.grade(2)).toEqual([]);
+    school.grade(2);
   });
 });

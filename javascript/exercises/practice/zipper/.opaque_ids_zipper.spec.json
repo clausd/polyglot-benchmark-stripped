@@ -1,0 +1,21 @@
+{
+  "test_case_001": "data is retained",
+  "test_case_002": "left, right and value",
+  "test_case_003": "dead end",
+  "test_case_004": "tree from deep focus",
+  "test_case_005": "traversing up from top",
+  "test_case_006": "left, right and up",
+  "test_case_007": "setValue",
+  "test_case_008": "setValue after traversing up",
+  "test_case_009": "setLeft with leaf",
+  "test_case_010": "setRight with null",
+  "test_case_011": "setRight with subtree",
+  "test_case_012": "setValue on deep focus",
+  "test_case_013": "left returns a new Zipper",
+  "test_case_014": "right returns a new Zipper",
+  "test_case_015": "setValue returns a new Zipper",
+  "test_case_016": "setRight returns a new Zipper",
+  "test_case_017": "setLeft returns a new Zipper",
+  "test_case_018": "up returns a new Zipper",
+  "test_case_019": "should return same zipper from different paths"
+}

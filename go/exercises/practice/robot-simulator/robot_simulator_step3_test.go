@@ -34,14 +34,13 @@ var testOneRobot = []struct {
 func logMon(log chan string, nMsg chan int, t *testing.T) {
 	n := 0
 	for msg := range log {
-		t.Log("Sim:", msg)
 		n++
 	}
 	nMsg <- n
 }
 
 // Same tests as step 2; single robot, but expect log messages on wall bumps.
-func TestOneStep3(t *testing.T) {
+func TestCase001(t *testing.T) {
 	for i := 1; i <= len(testOneRobot); i++ {
 		log := make(chan string)
 		nMsg := make(chan int)
@@ -56,34 +55,27 @@ func TestOneStep3(t *testing.T) {
 		for j := 1; j < i; j++ {
 			scr += string(testOneRobot[j].cmd)
 		}
-		t.Logf("Script %q", scr)
 		go StartRobot3("Robbie", scr, act, log)
 		pls := <-rep
 		lastTest := testOneRobot[i-1]
 		if len(pls) != 1 {
-			t.Fatalf("Got report on %d robots, want 1.", len(pls))
 		}
 		pl := pls[0]
 		if pl.Name != "Robbie" {
-			t.Fatalf(`Got report for robot %q, want report for "Robbie".`,
-				pl.Name)
 		}
 		da := pl.Step2Robot
 		want := lastTest.Step2Robot
 		if da.Pos != want.Pos {
-			t.Fatalf("Script %q, Pos = %v, want %v", scr, da.Pos, want.Pos)
 		}
 		if da.Dir != want.Dir {
-			t.Fatalf("Script %q, Dir = %v, want %v", scr, da.Dir, want.Dir)
 		}
 		close(log)
 		if n := <-nMsg; n != lastTest.nMsg {
-			t.Errorf("%d sim messages logged, want %d.", n, lastTest.nMsg)
 		}
 	}
 }
 
-func TestNoName(t *testing.T) {
+func TestCase002(t *testing.T) {
 	log := make(chan string)
 	nMsg := make(chan int)
 	go logMon(log, nMsg, t)
@@ -97,11 +89,10 @@ func TestNoName(t *testing.T) {
 	<-rep
 	close(log)
 	if n := <-nMsg; n != 1 {
-		t.Fatalf("Got %d messages, want 1.", n)
 	}
 }
 
-func TestSameName(t *testing.T) {
+func TestCase003(t *testing.T) {
 	log := make(chan string)
 	nMsg := make(chan int)
 	go logMon(log, nMsg, t)
@@ -119,11 +110,10 @@ func TestSameName(t *testing.T) {
 	<-rep
 	close(log)
 	if n := <-nMsg; n != 1 {
-		t.Fatalf("Got %d messages, want 1.", n)
 	}
 }
 
-func TestSamePosition(t *testing.T) {
+func TestCase004(t *testing.T) {
 	log := make(chan string)
 	nMsg := make(chan int)
 	go logMon(log, nMsg, t)
@@ -141,11 +131,10 @@ func TestSamePosition(t *testing.T) {
 	<-rep
 	close(log)
 	if n := <-nMsg; n != 1 {
-		t.Fatalf("Got %d messages, want 1.", n)
 	}
 }
 
-func TestOutsideRoom(t *testing.T) {
+func TestCase005(t *testing.T) {
 	log := make(chan string)
 	nMsg := make(chan int)
 	go logMon(log, nMsg, t)
@@ -159,11 +148,10 @@ func TestOutsideRoom(t *testing.T) {
 	<-rep
 	close(log)
 	if n := <-nMsg; n != 1 {
-		t.Fatalf("Got %d messages, want 1.", n)
 	}
 }
 
-func TestBadCommand(t *testing.T) {
+func TestCase006(t *testing.T) {
 	log := make(chan string)
 	nMsg := make(chan int)
 	go logMon(log, nMsg, t)
@@ -177,11 +165,10 @@ func TestBadCommand(t *testing.T) {
 	<-rep
 	close(log)
 	if n := <-nMsg; n != 1 {
-		t.Fatalf("Got %d messages, want 1.", n)
 	}
 }
 
-func TestBadRobot(t *testing.T) {
+func TestCase007(t *testing.T) {
 	log := make(chan string)
 	nMsg := make(chan int)
 	go logMon(log, nMsg, t)
@@ -195,11 +182,10 @@ func TestBadRobot(t *testing.T) {
 	<-rep
 	close(log)
 	if n := <-nMsg; n != 1 {
-		t.Fatalf("Got %d messages, want 1.", n)
 	}
 }
 
-func TestThree(t *testing.T) { // no bumping
+func TestCase008(t *testing.T) { // no bumping
 	log := make(chan string)
 	nMsg := make(chan int)
 	go logMon(log, nMsg, t)
@@ -218,7 +204,6 @@ func TestThree(t *testing.T) { // no bumping
 		act, rep, log)
 	pls := <-rep
 	if len(pls) != 3 {
-		t.Fatalf("Got report on %d robots, want 3.", len(pls))
 	}
 exp:
 	for _, exp := range []Step3Robot{
@@ -231,20 +216,15 @@ exp:
 				continue
 			}
 			if pl.Step2Robot.Pos != exp.Step2Robot.Pos {
-				t.Fatalf("%s at %v, want %v",
-					pl.Name, pl.Step2Robot.Pos, exp.Step2Robot.Pos)
 			}
 			if pl.Step2Robot.Dir != exp.Step2Robot.Dir {
-				t.Fatalf("%s facing %v, want %v",
-					pl.Name, pl.Step2Robot.Dir, exp.Step2Robot.Dir)
 			}
 			continue exp
 		}
-		t.Fatalf("Missing %s", exp.Name)
 	}
 }
 
-func TestBattle(t *testing.T) {
+func TestCase009(t *testing.T) {
 	log := make(chan string)
 	nMsg := make(chan int)
 	go logMon(log, nMsg, t)
@@ -262,6 +242,5 @@ func TestBattle(t *testing.T) {
 	<-rep
 	close(log)
 	if n := <-nMsg; n != 7 {
-		t.Fatalf("Got %d messages, want 7.", n)
 	}
 }

@@ -1,0 +1,7 @@
+{
+  "TestCase001": "TestNoErrors",
+  "TestCase002": "TestKeepTryOpenOnTransient",
+  "TestCase003": "TestFailOpenOnNonTransient",
+  "TestCase004": "TestCallDefrobAndCloseOnFrobError",
+  "TestCase005": "TestCallCloseOnNonFrobError"
+}

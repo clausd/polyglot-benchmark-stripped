@@ -1,0 +1,19 @@
+{
+  "test_case_001": "only a single book",
+  "test_case_002": "two of the same book",
+  "test_case_003": "empty basket",
+  "test_case_004": "two different books",
+  "test_case_005": "three different books",
+  "test_case_006": "four different books",
+  "test_case_007": "five different books",
+  "test_case_008": "two groups of four is cheaper than group of five plus group of three",
+  "test_case_009": "two groups of four is cheaper than groups of five and three",
+  "test_case_010": "group of four plus group of two is cheaper than two groups of three",
+  "test_case_011": "two each of first 4 books and 1 copy each of rest",
+  "test_case_012": "two copies of each book",
+  "test_case_013": "three copies of first book and 2 each of remaining",
+  "test_case_014": "three each of first 2 books and 2 each of remaining books",
+  "test_case_015": "four groups of four are cheaper than two groups each of five and three",
+  "test_case_016": "two groups of four and a group of five",
+  "test_case_017": "shuffled book order"
+}

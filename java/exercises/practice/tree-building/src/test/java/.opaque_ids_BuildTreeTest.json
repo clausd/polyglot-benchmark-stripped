@@ -1,0 +1,13 @@
+{
+  "testCase001": "testEmptyList",
+  "testCase002": "testOneRecord",
+  "testCase003": "testThreeRecordsInOrder",
+  "testCase004": "testThreeRecordsInReverseOrder",
+  "testCase005": "testRecordsWithMoreThanTwoChildren",
+  "testCase006": "testBinaryTree",
+  "testCase007": "testUnbalancedTree",
+  "testCase008": "testRootNodeHasParent",
+  "testCase009": "testNoRootNode",
+  "testCase010": "testNonContinuousRecords",
+  "testCase011": "testCycleIndirectly"
+}

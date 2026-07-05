@@ -1,0 +1,15 @@
+{
+  "test_case_001": "accepts input",
+  "test_case_002": "allows input cell value to be set",
+  "test_case_003": "allows setting compute cells",
+  "test_case_004": "compute cell takes inputs in correct order",
+  "test_case_005": "compute cells update value when inputs are changed",
+  "test_case_006": "compute cells can depend on other compute cells",
+  "test_case_007": "compute cells fire callbacks",
+  "test_case_008": "callbacks fire only when output values change",
+  "test_case_009": "static callbacks fire even if their own value has not changed",
+  "test_case_010": "callbacks can be added and removed",
+  "test_case_011": "removing a callback multiple times doesn't interfere with other callbacks",
+  "test_case_012": "callbacks should only be called once, even if multiple dependencies change",
+  "test_case_013": "callbacks should not be called if dependencies change but output value doesn't change"
+}

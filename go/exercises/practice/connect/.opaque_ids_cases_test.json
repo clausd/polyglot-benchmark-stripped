@@ -1,0 +1,12 @@
+{
+  "test_case_001": "an empty board has no winner",
+  "test_case_002": "X can win on a 1x1 board",
+  "test_case_003": "O can win on a 1x1 board",
+  "test_case_004": "only edges does not make a winner",
+  "test_case_005": "illegal diagonal does not make a winner",
+  "test_case_006": "nobody wins crossing adjacent angles",
+  "test_case_007": "X wins crossing from left to right",
+  "test_case_008": "O wins crossing from top to bottom",
+  "test_case_009": "X wins using a convoluted path",
+  "test_case_010": "X wins using a spiral path"
+}

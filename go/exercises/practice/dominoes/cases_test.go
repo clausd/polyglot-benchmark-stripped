@@ -11,37 +11,37 @@ var testCases = []struct {
 	valid       bool // true => can chain, false => cannot chain
 }{
 	{
-		description: "empty input = empty output",
+		description: "test_case_001",
 		dominoes:    []Domino{},
 		valid:       true,
 	},
 	{
-		description: "singleton input = singleton output",
+		description: "test_case_002",
 		dominoes:    []Domino{{1, 1}},
 		valid:       true,
 	},
 	{
-		description: "singleton that can't be chained",
+		description: "test_case_003",
 		dominoes:    []Domino{{1, 2}},
 		valid:       false,
 	},
 	{
-		description: "three elements",
+		description: "test_case_004",
 		dominoes:    []Domino{{1, 2}, {3, 1}, {2, 3}},
 		valid:       true,
 	},
 	{
-		description: "can reverse dominoes",
+		description: "test_case_005",
 		dominoes:    []Domino{{1, 2}, {1, 3}, {2, 3}},
 		valid:       true,
 	},
 	{
-		description: "can't be chained",
+		description: "test_case_006",
 		dominoes:    []Domino{{1, 2}, {4, 1}, {2, 3}},
 		valid:       false,
 	},
 	{
-		description: "disconnected - simple",
+		description: "test_case_007",
 		// This meets the requirement of being possibly-Euclidean.
 		// All vertices have even degree.
 		// Nevertheless, there is no chain here, as there's no way to get from 1 to 2.
@@ -51,17 +51,17 @@ var testCases = []struct {
 		valid:    false,
 	},
 	{
-		description: "disconnected - double loop",
+		description: "test_case_008",
 		dominoes:    []Domino{{1, 2}, {2, 1}, {3, 4}, {4, 3}},
 		valid:       false,
 	},
 	{
-		description: "disconnected - single isolated",
+		description: "test_case_009",
 		dominoes:    []Domino{{1, 2}, {2, 3}, {3, 1}, {4, 4}},
 		valid:       false,
 	},
 	{
-		description: "need backtrack",
+		description: "test_case_010",
 		// Some solutions may make a chain out of (1, 2), (2, 3), (3, 1)
 		// then decide that since there are no more dominoes containing a 1,
 		// there is no chain possible.
@@ -71,12 +71,12 @@ var testCases = []struct {
 		valid:    true,
 	},
 	{
-		description: "separate loops",
+		description: "test_case_011",
 		dominoes:    []Domino{{1, 2}, {2, 3}, {3, 1}, {1, 1}, {2, 2}, {3, 3}},
 		valid:       true,
 	},
 	{
-		description: "nine elements",
+		description: "test_case_012",
 		dominoes:    []Domino{{1, 2}, {5, 3}, {3, 1}, {1, 2}, {2, 4}, {1, 6}, {2, 3}, {3, 4}, {5, 6}},
 		valid:       true,
 	},

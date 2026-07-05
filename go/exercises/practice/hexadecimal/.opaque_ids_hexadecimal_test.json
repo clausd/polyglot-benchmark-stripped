@@ -1,0 +1,4 @@
+{
+  "TestCase001": "TestParseHex",
+  "TestCase002": "TestHandleErrors"
+}

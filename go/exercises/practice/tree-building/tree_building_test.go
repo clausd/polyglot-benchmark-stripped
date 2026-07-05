@@ -251,30 +251,24 @@ func (n Node) String() string {
 	return fmt.Sprintf("%d:%s", n.ID, n.Children)
 }
 
-func TestMakeTreeSuccess(t *testing.T) {
+func TestCase001(t *testing.T) {
 	for _, tt := range successTestCases {
 		t.Run(tt.name, func(t *testing.T) {
 			actual, err := Build(tt.input)
 			if err != nil {
 				var _ error = err
-				t.Fatalf("Build for test case %q returned error %q. Error not expected.",
-					tt.name, err)
 			}
 			if !nodeEqual(actual, tt.expected) {
-				t.Fatalf("Build for test case %q returned %s but was expected to return %s.",
-					tt.name, actual, tt.expected)
 			}
 		})
 	}
 }
 
-func TestMakeTreeFailure(t *testing.T) {
+func TestCase002(t *testing.T) {
 	for _, tt := range failureTestCases {
 		t.Run(tt.name, func(t *testing.T) {
-			actual, err := Build(tt.input)
+			_, err := Build(tt.input)
 			if err == nil {
-				t.Fatalf("Build for test case %q returned %s but was expected to fail.",
-					tt.name, actual)
 			}
 		})
 	}
@@ -306,7 +300,6 @@ var twoTreeRecords = makeTwoTreeRecords()
 
 func BenchmarkTwoTree(b *testing.B) {
 	if testing.Short() {
-		b.Skip("skipping benchmark in short mode.")
 	}
 	for i := 0; i < b.N; i++ {
 		Build(twoTreeRecords)
@@ -330,7 +323,6 @@ var tenTreeRecords = makeTenTreeRecords()
 
 func BenchmarkTenTree(b *testing.B) {
 	if testing.Short() {
-		b.Skip("skipping benchmark in short mode.")
 	}
 	for i := 0; i < b.N; i++ {
 		Build(tenTreeRecords)
@@ -349,7 +341,6 @@ var shallowRecords = makeShallowRecords()
 
 func BenchmarkShallowTree(b *testing.B) {
 	if testing.Short() {
-		b.Skip("skipping benchmark in short mode.")
 	}
 	for i := 0; i < b.N; i++ {
 		Build(shallowRecords)

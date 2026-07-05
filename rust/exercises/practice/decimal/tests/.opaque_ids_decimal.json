@@ -1,0 +1,18 @@
+{
+  "test_case_001": "eq",
+  "test_case_002": "ne",
+  "test_case_003": "gt",
+  "test_case_004": "lt",
+  "test_case_005": "add",
+  "test_case_006": "sub",
+  "test_case_007": "mul",
+  "test_case_008": "add_id",
+  "test_case_009": "sub_id",
+  "test_case_010": "mul_id",
+  "test_case_011": "gt_positive_and_zero",
+  "test_case_012": "gt_negative_and_zero",
+  "test_case_013": "unequal_number_of_decimal_places",
+  "test_case_014": "add_uneven_position",
+  "test_case_015": "eq_vary_sig_digits",
+  "test_case_016": "add_vary_precision"
+}

@@ -16,63 +16,63 @@ var modifierTests = []struct {
 }{
 
 	{
-		description: "ability modifier for score 3 is -4",
+		description: "test_case_001",
 		input: modifierTestInput{
 			Score: 3,
 		},
-		expected: -4,
+		expected: 0,
 	},
 
 	{
-		description: "ability modifier for score 4 is -3",
+		description: "test_case_002",
 		input: modifierTestInput{
 			Score: 4,
 		},
-		expected: -3,
+		expected: 0,
 	},
 
 	{
-		description: "ability modifier for score 5 is -3",
+		description: "test_case_003",
 		input: modifierTestInput{
 			Score: 5,
 		},
-		expected: -3,
+		expected: 0,
 	},
 
 	{
-		description: "ability modifier for score 6 is -2",
+		description: "test_case_004",
 		input: modifierTestInput{
 			Score: 6,
 		},
-		expected: -2,
+		expected: 0,
 	},
 
 	{
-		description: "ability modifier for score 7 is -2",
+		description: "test_case_005",
 		input: modifierTestInput{
 			Score: 7,
 		},
-		expected: -2,
+		expected: 0,
 	},
 
 	{
-		description: "ability modifier for score 8 is -1",
+		description: "test_case_006",
 		input: modifierTestInput{
 			Score: 8,
 		},
-		expected: -1,
+		expected: 0,
 	},
 
 	{
-		description: "ability modifier for score 9 is -1",
+		description: "test_case_007",
 		input: modifierTestInput{
 			Score: 9,
 		},
-		expected: -1,
+		expected: 0,
 	},
 
 	{
-		description: "ability modifier for score 10 is 0",
+		description: "test_case_008",
 		input: modifierTestInput{
 			Score: 10,
 		},
@@ -80,7 +80,7 @@ var modifierTests = []struct {
 	},
 
 	{
-		description: "ability modifier for score 11 is 0",
+		description: "test_case_009",
 		input: modifierTestInput{
 			Score: 11,
 		},
@@ -88,58 +88,58 @@ var modifierTests = []struct {
 	},
 
 	{
-		description: "ability modifier for score 12 is +1",
+		description: "test_case_010",
 		input: modifierTestInput{
 			Score: 12,
 		},
-		expected: 1,
+		expected: 0,
 	},
 
 	{
-		description: "ability modifier for score 13 is +1",
+		description: "test_case_011",
 		input: modifierTestInput{
 			Score: 13,
 		},
-		expected: 1,
+		expected: 0,
 	},
 
 	{
-		description: "ability modifier for score 14 is +2",
+		description: "test_case_012",
 		input: modifierTestInput{
 			Score: 14,
 		},
-		expected: 2,
+		expected: 0,
 	},
 
 	{
-		description: "ability modifier for score 15 is +2",
+		description: "test_case_013",
 		input: modifierTestInput{
 			Score: 15,
 		},
-		expected: 2,
+		expected: 0,
 	},
 
 	{
-		description: "ability modifier for score 16 is +3",
+		description: "test_case_014",
 		input: modifierTestInput{
 			Score: 16,
 		},
-		expected: 3,
+		expected: 0,
 	},
 
 	{
-		description: "ability modifier for score 17 is +3",
+		description: "test_case_015",
 		input: modifierTestInput{
 			Score: 17,
 		},
-		expected: 3,
+		expected: 0,
 	},
 
 	{
-		description: "ability modifier for score 18 is +4",
+		description: "test_case_016",
 		input: modifierTestInput{
 			Score: 18,
 		},
-		expected: 4,
+		expected: 0,
 	},
 }

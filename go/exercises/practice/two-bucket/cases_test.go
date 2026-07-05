@@ -19,7 +19,7 @@ type bucketTestCase struct {
 
 var testCases = []bucketTestCase{
 	{
-		description:   "Measure using bucket one of size 3 and bucket two of size 5 - start with bucket one",
+		description:   "test_case_001",
 		bucketOne:     3,
 		bucketTwo:     5,
 		goal:          1,
@@ -30,7 +30,7 @@ var testCases = []bucketTestCase{
 		expectedError: "",
 	},
 	{
-		description:   "Measure using bucket one of size 3 and bucket two of size 5 - start with bucket two",
+		description:   "test_case_002",
 		bucketOne:     3,
 		bucketTwo:     5,
 		goal:          1,
@@ -41,7 +41,7 @@ var testCases = []bucketTestCase{
 		expectedError: "",
 	},
 	{
-		description:   "Measure using bucket one of size 7 and bucket two of size 11 - start with bucket one",
+		description:   "test_case_003",
 		bucketOne:     7,
 		bucketTwo:     11,
 		goal:          2,
@@ -52,7 +52,7 @@ var testCases = []bucketTestCase{
 		expectedError: "",
 	},
 	{
-		description:   "Measure using bucket one of size 7 and bucket two of size 11 - start with bucket two",
+		description:   "test_case_004",
 		bucketOne:     7,
 		bucketTwo:     11,
 		goal:          2,
@@ -63,7 +63,7 @@ var testCases = []bucketTestCase{
 		expectedError: "",
 	},
 	{
-		description:   "Measure one step using bucket one of size 1 and bucket two of size 3 - start with bucket two",
+		description:   "test_case_005",
 		bucketOne:     1,
 		bucketTwo:     3,
 		goal:          3,
@@ -74,7 +74,7 @@ var testCases = []bucketTestCase{
 		expectedError: "",
 	},
 	{
-		description:   "Measure using bucket one of size 2 and bucket two of size 3 - start with bucket one and end with bucket two",
+		description:   "test_case_006",
 		bucketOne:     2,
 		bucketTwo:     3,
 		goal:          3,
@@ -85,7 +85,7 @@ var testCases = []bucketTestCase{
 		expectedError: "",
 	},
 	{
-		description:   "Not possible to reach the goal",
+		description:   "test_case_007",
 		bucketOne:     6,
 		bucketTwo:     15,
 		goal:          5,
@@ -96,7 +96,7 @@ var testCases = []bucketTestCase{
 		expectedError: "impossible",
 	},
 	{
-		description:   "With the same buckets but a different goal, then it is possible",
+		description:   "test_case_008",
 		bucketOne:     6,
 		bucketTwo:     15,
 		goal:          9,
@@ -107,7 +107,7 @@ var testCases = []bucketTestCase{
 		expectedError: "",
 	},
 	{
-		description:   "Goal larger than both buckets is impossible",
+		description:   "test_case_009",
 		bucketOne:     5,
 		bucketTwo:     7,
 		goal:          8,

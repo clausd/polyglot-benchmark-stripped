@@ -1,0 +1,20 @@
+{
+  "test_case_001": "empty lists",
+  "test_case_002": "empty list within non empty list",
+  "test_case_003": "non empty list contains empty list",
+  "test_case_004": "list equals itself",
+  "test_case_005": "different lists",
+  "test_case_006": "false start",
+  "test_case_007": "consecutive",
+  "test_case_008": "sublist at start",
+  "test_case_009": "sublist in middle",
+  "test_case_010": "sublist at end",
+  "test_case_011": "at start of superlist",
+  "test_case_012": "in middle of superlist",
+  "test_case_013": "at end of superlist",
+  "test_case_014": "first list missing element from second list",
+  "test_case_015": "second list missing element from first list",
+  "test_case_016": "first list missing additional digits from second list",
+  "test_case_017": "order matters to a list",
+  "test_case_018": "same digits but different numbers"
+}

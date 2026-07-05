@@ -1,0 +1,12 @@
+{
+  "test_case_001": "start with bucket one",
+  "test_case_002": "start with bucket two",
+  "test_case_003": "start with bucket one",
+  "test_case_004": "start with bucket two",
+  "test_case_005": "start with bucket two",
+  "test_case_006": "start with bucket one and end with bucket two",
+  "test_case_007": "Not possible to reach the goal, start with bucket one",
+  "test_case_008": "Not possible to reach the goal, start with bucket two",
+  "test_case_009": "With the same buckets but a different goal, then it is possible",
+  "test_case_010": "Is impossible"
+}

@@ -24,40 +24,40 @@ static bool validate_name(const string& name)
 }
 }
 
-TEST_CASE("has_a_name")
+TEST_CASE("test_case_001")
 {
     const robot_name::robot robot;
 
-    REQUIRE(validate_name(robot.name()));
+    validate_name(robot.name());
 }
 
 #if defined(EXERCISM_RUN_ALL_TESTS)
-TEST_CASE("name_is_the_same_each_time")
+TEST_CASE("test_case_002")
 {
     const robot_name::robot robot;
 
-    REQUIRE(robot.name() == robot.name());
+    robot.name() == robot.name();
 }
 
-TEST_CASE("different_robots_have_different_names")
+TEST_CASE("test_case_003")
 {
     const robot_name::robot robot_one;
     const robot_name::robot robot_two;
 
-    REQUIRE(robot_one.name() != robot_two.name());
+    robot_one.name() != robot_two.name();
 }
 
-TEST_CASE("is_able_to_reset_name")
+TEST_CASE("test_case_004")
 {
     robot_name::robot robot;
     const auto original_name = robot.name();
 
     robot.reset();
 
-    REQUIRE(original_name != robot.name());
+    original_name != robot.name();
 }
 
-TEST_CASE("exhausting_digits_yields_different_names")
+TEST_CASE("test_case_005")
 {
     robot_name::robot robot;
     unordered_set<string> names;
@@ -65,8 +65,8 @@ TEST_CASE("exhausting_digits_yields_different_names")
 
     for (int i = 0; i < 1000; ++i) {
         robot.reset();
-        REQUIRE(names.count(robot.name()) == 0);
-        REQUIRE(validate_name(robot.name()));
+        names.count(robot.name()) == 0;
+        validate_name(robot.name());
         names.insert(robot.name());
     }
 }

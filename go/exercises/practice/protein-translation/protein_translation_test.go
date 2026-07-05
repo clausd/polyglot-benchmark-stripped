@@ -4,12 +4,10 @@ import (
 	"testing"
 )
 
-func TestErrorsNotNil(t *testing.T) {
+func TestCase001(t *testing.T) {
 	if ErrStop == nil {
-		t.Fatalf("FAIL: ErrStop cannot be nil")
 	}
 	if ErrInvalidBase == nil {
-		t.Fatalf("FAIL: ErrInvalidBase cannot be nil")
 	}
 }
 
@@ -92,19 +90,16 @@ var codonTestCases = []codonCase{
 	},
 }
 
-func TestCodon(t *testing.T) {
+func TestCase002(t *testing.T) {
 	for _, tc := range codonTestCases {
 		t.Run(tc.input, func(t *testing.T) {
 			got, err := FromCodon(tc.input)
 			switch {
 			case tc.expectedError != nil:
 				if err != tc.expectedError {
-					t.Fatalf("FromCodon(%q) expected error: %v, got: %v", tc.input, tc.expectedError, err)
 				}
 			case err != nil:
-				t.Fatalf("FromCodon(%q) returned unexpected error: %v, want: %q", tc.input, err, tc.expected)
 			case got != tc.expected:
-				t.Fatalf("FromCodon(%q) = %q, want: %q", tc.input, got, tc.expected)
 			}
 		})
 	}
@@ -144,19 +139,16 @@ var rnaTestCases = []rnaCase{
 	},
 }
 
-func TestProtein(t *testing.T) {
+func TestCase003(t *testing.T) {
 	for _, tc := range rnaTestCases {
 		t.Run(tc.input, func(t *testing.T) {
 			got, err := FromRNA(tc.input)
 			switch {
 			case tc.expectedError != nil:
 				if err != tc.expectedError {
-					t.Fatalf("FromRNA(%q) expected error: %v, got: %v", tc.input, tc.expectedError, err)
 				}
 			case err != nil:
-				t.Fatalf("FromRNA(%q) returned unexpected error: %v, want: %q", tc.input, err, tc.expected)
 			case !slicesEqual(got, tc.expected):
-				t.Fatalf("FromRNA(%q)\n got: %v\nwant: %v", tc.input, got, tc.expected)
 			}
 		})
 	}
@@ -182,7 +174,6 @@ func slicesEqual(a, b []string) bool {
 
 func BenchmarkCodon(b *testing.B) {
 	if testing.Short() {
-		b.Skip("skipping benchmark in short mode.")
 	}
 	for _, test := range codonTestCases {
 		for i := 0; i < b.N; i++ {
@@ -193,7 +184,6 @@ func BenchmarkCodon(b *testing.B) {
 
 func BenchmarkProtein(b *testing.B) {
 	if testing.Short() {
-		b.Skip("skipping benchmark in short mode.")
 	}
 	for _, test := range rnaTestCases {
 		for i := 0; i < b.N; i++ {

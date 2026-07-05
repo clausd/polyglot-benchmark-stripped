@@ -1,0 +1,22 @@
+{
+  "test_case_001": "Results in the same tree if the input tree is a singleton",
+  "test_case_002": "Can reroot a tree with a parent and one sibling",
+  "test_case_003": "Can reroot a tree with a parent and many siblings",
+  "test_case_004": "Can reroot a tree with new root deeply nested in tree",
+  "test_case_005": "Moves children of the new root to same level as former parent",
+  "test_case_006": "Can reroot a complex tree with cousins",
+  "test_case_007": "Errors if target does not exist in a singleton tree",
+  "test_case_008": "Errors if target does not exist in a large tree",
+  "test_case_009": "Can find path to parent",
+  "test_case_010": "Can find path to sibling",
+  "test_case_011": "Can find path to cousin",
+  "test_case_012": "Can find path not involving root",
+  "test_case_013": "Can find path from nodes other than x",
+  "test_case_014": "Errors if destination does not exist",
+  "test_case_015": "Errors if source does not exist",
+  "TestCase001": "TestNewNotNil",
+  "TestCase002": "TestValue",
+  "TestCase003": "TestChildren",
+  "TestCase004": "TestFromPov",
+  "TestCase005": "TestPathTo"
+}

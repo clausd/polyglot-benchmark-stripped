@@ -1,0 +1,18 @@
+{
+  "test_case_001": "test_encode_yes",
+  "test_case_002": "test_encode_no",
+  "test_case_003": "test_encode_omg",
+  "test_case_004": "test_encode_o_m_g",
+  "test_case_005": "test_encode_mindblowingly",
+  "test_case_006": "test_encode_numbers",
+  "test_case_007": "test_encode_deep_thought",
+  "test_case_008": "test_encode_all_the_letters",
+  "test_case_009": "test_encode_with_a_not_coprime_to_m",
+  "test_case_010": "test_decode_exercism",
+  "test_case_011": "test_decode_a_sentence",
+  "test_case_012": "test_decode_numbers",
+  "test_case_013": "test_decode_all_the_letters",
+  "test_case_014": "test_decode_with_no_spaces_in_input",
+  "test_case_015": "test_decode_with_too_many_spaces",
+  "test_case_016": "test_decode_with_a_not_coprime_to_m"
+}

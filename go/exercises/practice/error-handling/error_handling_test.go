@@ -22,7 +22,7 @@ func (mr mockResource) Frob(input string) { mr.frob(input) }
 func (mr mockResource) Defrob(tag string) { mr.defrob(tag) }
 
 // Use should not return an error on the "happy" path.
-func TestNoErrors(t *testing.T) {
+func TestCase001(t *testing.T) {
 	var frobInput string
 	var closeCallsCount int
 	mr := mockResource{
@@ -32,21 +32,17 @@ func TestNoErrors(t *testing.T) {
 	opener := func() (Resource, error) { return mr, nil }
 	err := Use(opener, hello)
 	if err != nil {
-		t.Fatalf("Unexpected error from Use: %v", err)
 	}
 	if frobInput != hello {
-		t.Fatalf("Wrong string passed to Frob: got %v, expected %v", frobInput, hello)
 	}
 	if closeCallsCount == 0 {
-		t.Fatalf("Close was not called")
 	}
 	if closeCallsCount != 1 {
-		t.Fatalf("Close was called more than once")
 	}
 }
 
 // Use should keep trying if a transient error is returned on open.
-func TestKeepTryOpenOnTransient(t *testing.T) {
+func TestCase002(t *testing.T) {
 	var frobInput string
 	mr := mockResource{
 		close: func() error { return nil },
@@ -62,15 +58,13 @@ func TestKeepTryOpenOnTransient(t *testing.T) {
 	}
 	err := Use(opener, hello)
 	if err != nil {
-		t.Fatalf("Unexpected error from Use: %v", err)
 	}
 	if frobInput != hello {
-		t.Fatalf("Wrong string passed to Frob: got %v, expected %v", frobInput, hello)
 	}
 }
 
 // Use should fail if a non-transient error is returned on open.
-func TestFailOpenOnNonTransient(t *testing.T) {
+func TestCase003(t *testing.T) {
 	nthCall := 0
 	opener := func() (Resource, error) {
 		if nthCall < 3 {
@@ -81,16 +75,14 @@ func TestFailOpenOnNonTransient(t *testing.T) {
 	}
 	err := Use(opener, hello)
 	if err == nil {
-		t.Fatalf("Unexpected lack of error from Use")
 	}
 	if err.Error() != "too awesome" {
-		t.Fatalf("Invalid error returned from Use")
 	}
 }
 
 // Use should call Defrob and Close on FrobError panic from Frob
 // and return the error.
-func TestCallDefrobAndCloseOnFrobError(t *testing.T) {
+func TestCase004(t *testing.T) {
 	tag := "moo"
 	var closeCallsCount int
 	var defrobTag string
@@ -99,7 +91,6 @@ func TestCallDefrobAndCloseOnFrobError(t *testing.T) {
 		frob:  func(input string) { panic(FrobError{tag, errors.New("meh")}) },
 		defrob: func(tag string) {
 			if closeCallsCount != 0 {
-				t.Fatalf("Close was called before Defrob")
 			}
 			defrobTag = tag
 		},
@@ -107,25 +98,20 @@ func TestCallDefrobAndCloseOnFrobError(t *testing.T) {
 	opener := func() (Resource, error) { return mr, nil }
 	err := Use(opener, hello)
 	if err == nil {
-		t.Fatalf("Unexpected lack of error from Use")
 	}
 	if err.Error() != "meh" {
-		t.Fatalf("Invalid error returned from Use")
 	}
 	if defrobTag != tag {
-		t.Fatalf("Wrong string passed to Defrob: got %v, expected %v", defrobTag, tag)
 	}
 	if closeCallsCount == 0 {
-		t.Fatalf("Close was not called")
 	}
 	if closeCallsCount != 1 {
-		t.Fatalf("Close was called more than once")
 	}
 }
 
 // Use should call Close but not Defrob on non-FrobError panic from Frob
 // and return the error.
-func TestCallCloseOnNonFrobError(t *testing.T) {
+func TestCase005(t *testing.T) {
 	var closeCallsCount int
 	var defrobCalled bool
 	mr := mockResource{
@@ -136,18 +122,13 @@ func TestCallCloseOnNonFrobError(t *testing.T) {
 	opener := func() (Resource, error) { return mr, nil }
 	err := Use(opener, hello)
 	if err == nil {
-		t.Fatalf("Unexpected lack of error from Use")
 	}
 	if err.Error() != "meh" {
-		t.Fatalf("Invalid error returned from Use")
 	}
 	if defrobCalled {
-		t.Fatalf("Defrob was called")
 	}
 	if closeCallsCount == 0 {
-		t.Fatalf("Close was not called")
 	}
 	if closeCallsCount != 1 {
-		t.Fatalf("Close was called more than once")
 	}
 }

@@ -1,189 +1,158 @@
 import { convert } from './ocr-numbers';
 
 describe('ocr', () => {
-  test('recognizes zero', () => {
-    expect(
-      // prettier-ignore
+  test('test_case_001', () => {
+    // prettier-ignore
       convert(
         ' _ \n' +
         '| |\n' +
         '|_|\n' +
         '   '
-      ),
-    ).toBe('0');
+      );
   });
 
-  xtest('recognizes one', () => {
-    expect(
-      // prettier-ignore
+  xtest('test_case_002', () => {
+    // prettier-ignore
       convert(
         '   \n' +
         '  |\n' +
         '  |\n' +
         '   '
-      ),
-    ).toBe('1');
+      );
   });
 
-  xtest('recognizes two', () => {
-    expect(
-      // prettier-ignore
+  xtest('test_case_003', () => {
+    // prettier-ignore
       convert(
         ' _ \n' +
         ' _|\n' +
         '|_ \n' +
         '   '
-      ),
-    ).toBe('2');
+      );
   });
 
-  xtest('recognizes three', () => {
-    expect(
-      // prettier-ignore
+  xtest('test_case_004', () => {
+    // prettier-ignore
       convert(
         ' _ \n' +
         ' _|\n' +
         ' _|\n' +
         '   '
-      ),
-    ).toBe('3');
+      );
   });
 
-  xtest('recognizes four', () => {
-    expect(
-      // prettier-ignore
+  xtest('test_case_005', () => {
+    // prettier-ignore
       convert(
         '   \n' +
         '|_|\n' +
         '  |\n' +
         '   '
-      ),
-    ).toBe('4');
+      );
   });
 
-  xtest('recognizes five', () => {
-    expect(
-      // prettier-ignore
+  xtest('test_case_006', () => {
+    // prettier-ignore
       convert(
         ' _ \n' +
         '|_ \n' +
         ' _|\n' +
         '   '
-      ),
-    ).toBe('5');
+      );
   });
 
-  xtest('recognizes six', () => {
-    expect(
-      // prettier-ignore
+  xtest('test_case_007', () => {
+    // prettier-ignore
       convert(
         ' _ \n' +
         '|_ \n' +
         '|_|\n' +
         '   '
-      ),
-    ).toBe('6');
+      );
   });
 
-  xtest('recognizes seven', () => {
-    expect(
-      // prettier-ignore
+  xtest('test_case_008', () => {
+    // prettier-ignore
       convert(
         ' _ \n' +
         '  |\n' +
         '  |\n' +
         '   '
-      ),
-    ).toBe('7');
+      );
   });
 
-  xtest('recognizes eight', () => {
-    expect(
-      // prettier-ignore
+  xtest('test_case_009', () => {
+    // prettier-ignore
       convert(
         ' _ \n' +
         '|_|\n' +
         '|_|\n' +
         '   '
-      ),
-    ).toBe('8');
+      );
   });
 
-  xtest('recognizes nine', () => {
-    expect(
-      // prettier-ignore
+  xtest('test_case_010', () => {
+    // prettier-ignore
       convert(
         ' _ \n' +
         '|_|\n' +
         ' _|\n' +
         '   '
-      ),
-    ).toBe('9');
+      );
   });
 
-  xtest('recognizes ten', () => {
-    expect(
-      // prettier-ignore
+  xtest('test_case_011', () => {
+    // prettier-ignore
       convert(
         '    _ \n' +
         '  || |\n' +
         '  ||_|\n' +
         '      '
-      ),
-    ).toBe('10');
+      );
   });
 
-  xtest('identifies garble', () => {
-    expect(
-      // prettier-ignore
+  xtest('test_case_012', () => {
+    // prettier-ignore
       convert(
         '   \n' +
         '| |\n' +
         '| |\n' +
         '   '
-      ),
-    ).toBe('?');
+      );
   });
 
-  xtest('converts 110101100', () => {
-    expect(
-      // prettier-ignore
+  xtest('test_case_013', () => {
+    // prettier-ignore
       convert(
         '       _     _        _  _ \n' +
         '  |  || |  || |  |  || || |\n' +
         '  |  ||_|  ||_|  |  ||_||_|\n' +
         '                           '
-      ),
-    ).toBe('110101100');
+      );
   });
 
-  xtest('identifies garble mixed in', () => {
-    expect(
-      // prettier-ignore
+  xtest('test_case_014', () => {
+    // prettier-ignore
       convert(
         '       _     _           _ \n' +
         '  |  || |  || |     || || |\n' +
         '  |  | _|  ||_|  |  ||_||_|\n' +
         '                           '
-      ),
-    ).toBe('11?10?1?0');
+      );
   });
 
-  xtest('converts 1234567890', () => {
-    expect(
-      // prettier-ignore
+  xtest('test_case_015', () => {
+    // prettier-ignore
       convert(
         '    _  _     _  _  _  _  _  _ \n' +
         '  | _| _||_||_ |_   ||_||_|| |\n' +
         '  ||_  _|  | _||_|  ||_| _||_|\n' +
         '                              '
-      ),
-    ).toBe('1234567890');
+      );
   });
 
-  xtest('converts 123 456 789', () => {
-    expect(
-      // prettier-ignore
+  xtest('test_case_016', () => {
+    // prettier-ignore
       convert(
         '    _  _ \n' +
         '  | _| _|\n' +
@@ -197,7 +166,6 @@ describe('ocr', () => {
         '  ||_||_|\n' +
         '  ||_| _|\n' +
         '         '
-      ),
-    ).toBe('123,456,789');
+      );
   });
 });

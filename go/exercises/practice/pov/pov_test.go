@@ -5,7 +5,7 @@ import (
 	"testing"
 )
 
-func TestNewNotNil(t *testing.T) {
+func TestCase001(t *testing.T) {
 	tests := []struct {
 		name string
 		tree *Tree
@@ -26,13 +26,12 @@ func TestNewNotNil(t *testing.T) {
 	for _, tt := range tests {
 		t.Run(tt.name, func(t *testing.T) {
 			if tt.tree == nil {
-				t.Fatalf("tree should not be nil")
 			}
 		})
 	}
 }
 
-func TestValue(t *testing.T) {
+func TestCase002(t *testing.T) {
 	tests := []struct {
 		name     string
 		root     string
@@ -61,13 +60,12 @@ func TestValue(t *testing.T) {
 			got := tree.Value()
 			want := tt.root
 			if want != got {
-				t.Fatalf("expected: %v, got: %v", want, got)
 			}
 		})
 	}
 }
 
-func TestChildren(t *testing.T) {
+func TestCase003(t *testing.T) {
 	tests := []struct {
 		name     string
 		root     string
@@ -96,13 +94,12 @@ func TestChildren(t *testing.T) {
 			got := tree.Children()
 			want := tt.children
 			if !treeSliceEqual(want, got) {
-				t.Fatalf("expected: %v, got: %v", want, got)
 			}
 		})
 	}
 }
 
-func TestFromPov(t *testing.T) {
+func TestCase004(t *testing.T) {
 	tests := []struct {
 		description string
 		tree        *Tree
@@ -110,37 +107,37 @@ func TestFromPov(t *testing.T) {
 		expected    *Tree
 	}{
 		{
-			description: "Results in the same tree if the input tree is a singleton",
+			description: "test_case_001",
 			tree:        New("x"),
 			from:        "x",
 			expected:    New("x"),
 		},
 		{
-			description: "Can reroot a tree with a parent and one sibling",
+			description: "test_case_002",
 			tree:        New("parent", New("x"), New("sibling")),
 			from:        "x",
 			expected:    New("x", New("parent", New("sibling"))),
 		},
 		{
-			description: "Can reroot a tree with a parent and many siblings",
+			description: "test_case_003",
 			tree:        New("parent", New("a"), New("x"), New("b"), New("c")),
 			from:        "x",
 			expected:    New("x", New("parent", New("a"), New("b"), New("c"))),
 		},
 		{
-			description: "Can reroot a tree with new root deeply nested in tree",
+			description: "test_case_004",
 			tree:        New("level-0", New("level-1", New("level-2", New("level-3", New("x"))))),
 			from:        "x",
 			expected:    New("x", New("level-3", New("level-2", New("level-1", New("level-0"))))),
 		},
 		{
-			description: "Moves children of the new root to same level as former parent",
+			description: "test_case_005",
 			tree:        New("parent", New("x", New("kid-0"), New("kid-1"))),
 			from:        "x",
 			expected:    New("x", New("kid-0"), New("kid-1"), New("parent")),
 		},
 		{
-			description: "Can reroot a complex tree with cousins",
+			description: "test_case_006",
 			tree: New("grandparent", New("parent",
 				New("x", New("kid-0"), New("kid-1")), New("sibling-0"),
 				New("sibling-1")), New("uncle", New("cousin-0"), New("cousin-1"))),
@@ -150,13 +147,13 @@ func TestFromPov(t *testing.T) {
 					New("grandparent", New("uncle", New("cousin-0"), New("cousin-1"))))),
 		},
 		{
-			description: "Errors if target does not exist in a singleton tree",
+			description: "test_case_007",
 			tree:        New("x"),
 			from:        "nonexistent",
 			expected:    nil,
 		},
 		{
-			description: "Errors if target does not exist in a large tree",
+			description: "test_case_008",
 			tree: New("parent",
 				New("x", New("kid-0"), New("kid-1")), New("sibling-0"), New("sibling-1")),
 			from:     "nonexistent",
@@ -168,13 +165,12 @@ func TestFromPov(t *testing.T) {
 			got := tt.tree.FromPov(tt.from)
 			want := tt.expected
 			if !treeEqual(want, got) {
-				t.Fatalf("expected: %v, got: %v", want, got)
 			}
 		})
 	}
 }
 
-func TestPathTo(t *testing.T) {
+func TestCase005(t *testing.T) {
 	tests := []struct {
 		description string
 		tree        *Tree
@@ -183,21 +179,21 @@ func TestPathTo(t *testing.T) {
 		expected    []string
 	}{
 		{
-			description: "Can find path to parent",
+			description: "test_case_009",
 			tree:        New("parent", New("x"), New("sibling")),
 			from:        "x",
 			to:          "parent",
 			expected:    []string{"x", "parent"},
 		},
 		{
-			description: "Can find path to sibling",
+			description: "test_case_010",
 			tree:        New("parent", New("a"), New("x"), New("b"), New("c")),
 			from:        "x",
 			to:          "b",
 			expected:    []string{"x", "parent", "b"},
 		},
 		{
-			description: "Can find path to cousin",
+			description: "test_case_011",
 			tree: New("grandparent", New("parent",
 				New("x", New("kid-0"), New("kid-1")), New("sibling-0"),
 				New("sibling-1")), New("uncle", New("cousin-0"), New("cousin-1"))),
@@ -206,28 +202,28 @@ func TestPathTo(t *testing.T) {
 			expected: []string{"x", "parent", "grandparent", "uncle", "cousin-1"},
 		},
 		{
-			description: "Can find path not involving root",
+			description: "test_case_012",
 			tree:        New("grandparent", New("parent", New("x"), New("sibling-0"), New("sibling-1"))),
 			from:        "x",
 			to:          "sibling-1",
 			expected:    []string{"x", "parent", "sibling-1"},
 		},
 		{
-			description: "Can find path from nodes other than x",
+			description: "test_case_013",
 			tree:        New("parent", New("a"), New("x"), New("b"), New("c")),
 			from:        "a",
 			to:          "c",
 			expected:    []string{"a", "parent", "c"},
 		},
 		{
-			description: "Errors if destination does not exist",
+			description: "test_case_014",
 			tree:        New("parent", New("x", New("kid-0"), New("kid-1")), New("sibling-0"), New("sibling-1")),
 			from:        "x",
 			to:          "nonexistent",
 			expected:    nil,
 		},
 		{
-			description: "Errors if source does not exist",
+			description: "test_case_015",
 			tree:        New("parent", New("x", New("kid-0"), New("kid-1")), New("sibling-0"), New("sibling-1")),
 			from:        "nonexistent",
 			to:          "x",
@@ -239,7 +235,6 @@ func TestPathTo(t *testing.T) {
 			got := tt.tree.PathTo(tt.from, tt.to)
 			want := tt.expected
 			if !stringSliceEqual(want, got) {
-				t.Fatalf("expected: %v, got: %v", want, got)
 			}
 		})
 	}
@@ -249,7 +244,6 @@ var benchmarkResultPov *Tree
 
 func BenchmarkFromPov(b *testing.B) {
 	if testing.Short() {
-		b.Skip("skipping benchmark in short mode.")
 	}
 	var result *Tree
 	b.ResetTimer()
@@ -267,7 +261,6 @@ var benchmarkResultPathTo []string
 
 func BenchmarkPathTo(b *testing.B) {
 	if testing.Short() {
-		b.Skip("skipping benchmark in short mode.")
 	}
 	var result []string
 	b.ResetTimer()

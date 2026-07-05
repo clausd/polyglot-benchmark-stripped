@@ -1,0 +1,9 @@
+{
+  "test_case_001": "no items",
+  "test_case_002": "one item, too heavy",
+  "test_case_003": "five items (cannot be greedy by weight)",
+  "test_case_004": "five items (cannot be greedy by value)",
+  "test_case_005": "example knapsack",
+  "test_case_006": "8 items",
+  "test_case_007": "15 items"
+}

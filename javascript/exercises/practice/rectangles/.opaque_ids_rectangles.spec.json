@@ -1,0 +1,16 @@
+{
+  "test_case_001": "no rows",
+  "test_case_002": "no columns",
+  "test_case_003": "no rectangles",
+  "test_case_004": "one rectangle",
+  "test_case_005": "two rectangles without shared parts",
+  "test_case_006": "five rectangles with shared parts",
+  "test_case_007": "rectangle of height 1 is counted",
+  "test_case_008": "rectangle of width 1 is counted",
+  "test_case_009": "1x1 square is counted",
+  "test_case_010": "only complete rectangles are counted",
+  "test_case_011": "rectangles can be of different sizes",
+  "test_case_012": "corner is required for a rectangle to be complete",
+  "test_case_013": "large input with many rectangles",
+  "test_case_014": "rectangles must have four sides"
+}

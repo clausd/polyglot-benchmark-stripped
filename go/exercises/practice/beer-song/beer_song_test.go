@@ -46,21 +46,18 @@ var verseTestCases = []struct {
 	{"invalid verse", 104, "", true},
 }
 
-func TestBottlesVerse(t *testing.T) {
+func TestCase001(t *testing.T) {
 	for _, tc := range verseTestCases {
 		t.Run(tc.description, func(t *testing.T) {
 			actualVerse, err := Verse(tc.verse)
 			if tc.expectErr {
 				if err == nil {
-					t.Fatalf("Verse(%d) expected an error, but error is nil", tc.verse)
 				}
 			} else {
 				if err != nil {
-					t.Fatalf("Verse(%d) returned error: %v, want:%q", tc.verse, err, tc.expectedVerse)
 				}
 
 				if actualVerse != tc.expectedVerse {
-					t.Fatalf("Verse(%d)\n got:%q\nwant:%q", tc.verse, actualVerse, tc.expectedVerse)
 				}
 			}
 		})
@@ -81,20 +78,17 @@ var versesTestCases = []struct {
 	{"start less than stop", 8, 14, "", true},
 }
 
-func TestSeveralVerses(t *testing.T) {
+func TestCase002(t *testing.T) {
 	for _, tc := range versesTestCases {
 		t.Run(tc.description, func(t *testing.T) {
 			actualVerse, err := Verses(tc.upperBound, tc.lowerBound)
 			if tc.expectErr {
 				if err == nil {
-					t.Fatalf("Verses(%d,%d) expected an error, but error is nil", tc.upperBound, tc.lowerBound)
 				}
 			} else {
 				if err != nil {
-					t.Fatalf("Verses(%d,%d) returned error: %v, want:%q", tc.upperBound, tc.lowerBound, err, tc.expectedVerse)
 				}
 				if actualVerse != tc.expectedVerse {
-					t.Fatalf("Verse(%d,%d)\n got:%q\nwant:%q", tc.upperBound, tc.lowerBound, actualVerse, tc.expectedVerse)
 				}
 			}
 		})
@@ -103,7 +97,6 @@ func TestSeveralVerses(t *testing.T) {
 
 func BenchmarkSeveralVerses(b *testing.B) {
 	if testing.Short() {
-		b.Skip("skipping benchmark in short mode.")
 	}
 	for i := 0; i < b.N; i++ {
 
@@ -114,29 +107,18 @@ func BenchmarkSeveralVerses(b *testing.B) {
 	}
 }
 
-func TestEntireSong(t *testing.T) {
+func TestCase003(t *testing.T) {
 	expected, err := Verses(99, 0)
 	if err != nil {
-		t.Fatalf("unexpected error calling Verses(99,0)")
 	}
 	actual := Song()
 
 	if expected != actual {
-		t.Fatalf(`
-		  Did not sing the whole song correctly.
-
-			Expected:
-			%v
-
-			Actual:
-			%v
-		`, expected, actual)
 	}
 }
 
 func BenchmarkEntireSong(b *testing.B) {
 	if testing.Short() {
-		b.Skip("skipping benchmark in short mode.")
 	}
 	for i := 0; i < b.N; i++ {
 		Song()

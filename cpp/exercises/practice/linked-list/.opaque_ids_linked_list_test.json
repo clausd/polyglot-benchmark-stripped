@@ -1,0 +1,21 @@
+{
+  "test_case_001": "pop gets element from the list",
+  "test_case_002": "push/pop respectively add/remove at the end of the list",
+  "test_case_003": "shift gets an element from the list",
+  "test_case_004": "shift gets first element from the list",
+  "test_case_005": "unshift adds element at start of the list",
+  "test_case_006": "pop, push, shift, and unshift can be used in any order",
+  "test_case_007": "count an empty list",
+  "test_case_008": "count a list with items",
+  "test_case_009": "count is correct after mutation",
+  "test_case_010": "popping to empty doesn't break the list",
+  "test_case_011": "shifting to empty doesn't break the list",
+  "test_case_012": "erases the only element",
+  "test_case_013": "erases the element with the specified value from the list",
+  "test_case_014": "erases the element with the specified value from the list, re-assigns tail",
+  "test_case_015": "erases the element with the specified value from the list, re-assigns head",
+  "test_case_016": "erases the first of two elements",
+  "test_case_017": "erases the second of two elements",
+  "test_case_018": "erase does not modify the list if the element is not found",
+  "test_case_019": "erases only the first occurrence"
+}

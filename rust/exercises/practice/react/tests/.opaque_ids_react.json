@@ -1,0 +1,22 @@
+{
+  "test_case_001": "input_cells_have_a_value",
+  "test_case_002": "an_input_cells_value_can_be_set",
+  "test_case_003": "error_setting_a_nonexistent_input_cell",
+  "test_case_004": "compute_cells_calculate_initial_value",
+  "test_case_005": "compute_cells_take_inputs_in_the_right_order",
+  "test_case_006": "error_creating_compute_cell_if_input_doesnt_exist",
+  "test_case_007": "do_not_break_cell_if_creating_compute_cell_with_valid_and_invalid_input",
+  "test_case_008": "compute_cells_update_value_when_dependencies_are_changed",
+  "test_case_009": "compute_cells_can_depend_on_other_compute_cells",
+  "test_case_010": "compute_cells_fire_callbacks",
+  "test_case_011": "error_adding_callback_to_nonexistent_cell",
+  "test_case_012": "error_removing_callback_from_nonexisting_cell",
+  "test_case_013": "callbacks_only_fire_on_change",
+  "test_case_014": "callbacks_can_be_called_multiple_times",
+  "test_case_015": "callbacks_can_be_called_from_multiple_cells",
+  "test_case_016": "callbacks_can_be_added_and_removed",
+  "test_case_017": "removing_a_callback_multiple_times_doesnt_interfere_with_other_callbacks",
+  "test_case_018": "callbacks_should_only_be_called_once_even_if_multiple_dependencies_change",
+  "test_case_019": "callbacks_should_not_be_called_if_dependencies_change_but_output_value_doesnt_change",
+  "test_case_020": "adder_with_boolean_values"
+}

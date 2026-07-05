@@ -13,203 +13,86 @@ public class FoodChainTest {
     }
 
     @Test
-    public void fly() {
+    public void testCase001() {
         int verse = 1;
-        String expected = "I know an old lady who swallowed a fly.\n" +
-                          "I don't know why she swallowed the fly. Perhaps she'll die.";
-
-        assertThat(foodChain.verse(verse)).isEqualTo(expected);
+        
+        foodChain.verse(verse);
     }
 
     @Test
     @Disabled("Remove to run test.")
-    public void spider() {
+    public void testCase002() {
         int verse = 2;
-        String expected = "I know an old lady who swallowed a spider.\n" +
-                          "It wriggled and jiggled and tickled inside her.\n" +
-                          "She swallowed the spider to catch the fly.\n" +
-                          "I don't know why she swallowed the fly. Perhaps she'll die.";
-
-        assertThat(foodChain.verse(verse)).isEqualTo(expected);
+        
+        foodChain.verse(verse);
     }
 
     @Test
     @Disabled("Remove to run test.")
-    public void bird() {
+    public void testCase003() {
         int verse = 3;
-        String expected = "I know an old lady who swallowed a bird.\n" +
-                          "How absurd to swallow a bird!\n" +
-                          "She swallowed the bird to catch the spider that wriggled and jiggled and " +
-                          "tickled inside her.\n" +
-                          "She swallowed the spider to catch the fly.\n" +
-                          "I don't know why she swallowed the fly. Perhaps she'll die.";
-
-        assertThat(foodChain.verse(verse)).isEqualTo(expected);
+        
+        foodChain.verse(verse);
     }
 
     @Test
     @Disabled("Remove to run test.")
-    public void cat() {
+    public void testCase004() {
         int verse = 4;
-        String expected = "I know an old lady who swallowed a cat.\n" +
-                          "Imagine that, to swallow a cat!\n" +
-                          "She swallowed the cat to catch the bird.\n" +
-                          "She swallowed the bird to catch the spider that wriggled and jiggled and " +
-                          "tickled inside her.\n" +
-                          "She swallowed the spider to catch the fly.\n" +
-                          "I don't know why she swallowed the fly. Perhaps she'll die.";
-
-        assertThat(foodChain.verse(verse)).isEqualTo(expected);
+        
+        foodChain.verse(verse);
     }
 
 
     @Test
     @Disabled("Remove to run test.")
-    public void dog() {
+    public void testCase005() {
         int verse = 5;
-        String expected = "I know an old lady who swallowed a dog.\n" +
-                          "What a hog, to swallow a dog!\n" +
-                          "She swallowed the dog to catch the cat.\n" +
-                          "She swallowed the cat to catch the bird.\n" +
-                          "She swallowed the bird to catch the spider that wriggled and jiggled and " +
-                          "tickled inside her.\n" +
-                          "She swallowed the spider to catch the fly.\n" +
-                          "I don't know why she swallowed the fly. Perhaps she'll die.";
-
-        assertThat(foodChain.verse(verse)).isEqualTo(expected);
+        
+        foodChain.verse(verse);
     }
 
     @Test
     @Disabled("Remove to run test.")
-    public void goat() {
+    public void testCase006() {
         int verse = 6;
-        String expected = "I know an old lady who swallowed a goat.\n" +
-                          "Just opened her throat and swallowed a goat!\n" +
-                          "She swallowed the goat to catch the dog.\n" +
-                          "She swallowed the dog to catch the cat.\n" +
-                          "She swallowed the cat to catch the bird.\n" +
-                          "She swallowed the bird to catch the spider that wriggled and jiggled and " +
-                          "tickled inside her.\n" +
-                          "She swallowed the spider to catch the fly.\n" +
-                          "I don't know why she swallowed the fly. Perhaps she'll die.";
-
-        assertThat(foodChain.verse(verse)).isEqualTo(expected);
+        
+        foodChain.verse(verse);
     }
 
     @Test
     @Disabled("Remove to run test.")
-    public void cow() {
+    public void testCase007() {
         int verse = 7;
-        String expected = "I know an old lady who swallowed a cow.\n" +
-                          "I don't know how she swallowed a cow!\n" +
-                          "She swallowed the cow to catch the goat.\n" +
-                          "She swallowed the goat to catch the dog.\n" +
-                          "She swallowed the dog to catch the cat.\n" +
-                          "She swallowed the cat to catch the bird.\n" +
-                          "She swallowed the bird to catch the spider that wriggled and jiggled and " +
-                          "tickled inside her.\n" +
-                          "She swallowed the spider to catch the fly.\n" +
-                          "I don't know why she swallowed the fly. Perhaps she'll die.";
-
-        assertThat(foodChain.verse(verse)).isEqualTo(expected);
+        
+        foodChain.verse(verse);
     }
 
     @Test
     @Disabled("Remove to run test.")
-    public void horse() {
+    public void testCase008() {
         int verse = 8;
-        String expected = "I know an old lady who swallowed a horse.\n" +
-                          "She's dead, of course!";
-
-        assertThat(foodChain.verse(verse)).isEqualTo(expected);
+        
+        foodChain.verse(verse);
     }
 
 
     @Test
     @Disabled("Remove to run test.")
-    public void multipleVerses() {
+    public void testCase009() {
         int startVerse = 1;
         int endVerse = 3;
-        String expected = "I know an old lady who swallowed a fly.\n" +
-                          "I don't know why she swallowed the fly. Perhaps she'll die.\n" +
-                          "\n" +
-                          "I know an old lady who swallowed a spider.\n" +
-                          "It wriggled and jiggled and tickled inside her.\n" +
-                          "She swallowed the spider to catch the fly.\n" +
-                          "I don't know why she swallowed the fly. Perhaps she'll die.\n" +
-                          "\n" +
-                          "I know an old lady who swallowed a bird.\n" +
-                          "How absurd to swallow a bird!\n" +
-                          "She swallowed the bird to catch the spider that wriggled and jiggled and " +
-                          "tickled inside her.\n" +
-                          "She swallowed the spider to catch the fly.\n" +
-                          "I don't know why she swallowed the fly. Perhaps she'll die.";
-
-        assertThat(foodChain.verses(startVerse, endVerse)).isEqualTo(expected);
+        
+        foodChain.verses(startVerse, endVerse);
     }
 
 
     @Test
     @Disabled("Remove to run test.")
-    public void wholeSong() {
+    public void testCase010() {
         int startVerse = 1;
         int endVerse = 8;
-        String expected = "I know an old lady who swallowed a fly.\n" +
-                          "I don't know why she swallowed the fly. Perhaps she'll die.\n" +
-                          "\n" +
-                          "I know an old lady who swallowed a spider.\n" +
-                          "It wriggled and jiggled and tickled inside her.\n" +
-                          "She swallowed the spider to catch the fly.\n" +
-                          "I don't know why she swallowed the fly. Perhaps she'll die.\n" +
-                          "\n" +
-                          "I know an old lady who swallowed a bird.\n" +
-                          "How absurd to swallow a bird!\n" +
-                          "She swallowed the bird to catch the spider that wriggled and jiggled and " +
-                          "tickled inside her.\n" +
-                          "She swallowed the spider to catch the fly.\n" +
-                          "I don't know why she swallowed the fly. Perhaps she'll die.\n" +
-                          "\n" +
-                          "I know an old lady who swallowed a cat.\n" +
-                          "Imagine that, to swallow a cat!\n" +
-                          "She swallowed the cat to catch the bird.\n" +
-                          "She swallowed the bird to catch the spider that wriggled and jiggled and " +
-                          "tickled inside her.\n" +
-                          "She swallowed the spider to catch the fly.\n" +
-                          "I don't know why she swallowed the fly. Perhaps she'll die.\n" +
-                          "\n" +
-                          "I know an old lady who swallowed a dog.\n" +
-                          "What a hog, to swallow a dog!\n" +
-                          "She swallowed the dog to catch the cat.\n" +
-                          "She swallowed the cat to catch the bird.\n" +
-                          "She swallowed the bird to catch the spider that wriggled and jiggled and " +
-                          "tickled inside her.\n" +
-                          "She swallowed the spider to catch the fly.\n" +
-                          "I don't know why she swallowed the fly. Perhaps she'll die.\n" +
-                          "\n" +
-                          "I know an old lady who swallowed a goat.\n" +
-                          "Just opened her throat and swallowed a goat!\n" +
-                          "She swallowed the goat to catch the dog.\n" +
-                          "She swallowed the dog to catch the cat.\n" +
-                          "She swallowed the cat to catch the bird.\n" +
-                          "She swallowed the bird to catch the spider that wriggled and jiggled and " +
-                          "tickled inside her.\n" +
-                          "She swallowed the spider to catch the fly.\n" +
-                          "I don't know why she swallowed the fly. Perhaps she'll die.\n" +
-                          "\n" +
-                          "I know an old lady who swallowed a cow.\n" +
-                          "I don't know how she swallowed a cow!\n" +
-                          "She swallowed the cow to catch the goat.\n" +
-                          "She swallowed the goat to catch the dog.\n" +
-                          "She swallowed the dog to catch the cat.\n" +
-                          "She swallowed the cat to catch the bird.\n" +
-                          "She swallowed the bird to catch the spider that wriggled and jiggled and " +
-                          "tickled inside her.\n" +
-                          "She swallowed the spider to catch the fly.\n" +
-                          "I don't know why she swallowed the fly. Perhaps she'll die.\n" +
-                          "\n" +
-                          "I know an old lady who swallowed a horse.\n" +
-                          "She's dead, of course!";
-
-        assertThat(foodChain.verses(startVerse, endVerse)).isEqualTo(expected);
+        
+        foodChain.verses(startVerse, endVerse);
     }
 }

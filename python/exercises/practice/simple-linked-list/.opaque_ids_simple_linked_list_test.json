@@ -1,0 +1,22 @@
+{
+  "test_case_001": "test_empty_list_has_len_zero",
+  "test_case_002": "test_singleton_list_has_len_one",
+  "test_case_003": "test_non_empty_list_has_correct_len",
+  "test_case_004": "test_error_on_empty_list_head",
+  "test_case_005": "test_singleton_list_has_head",
+  "test_case_006": "test_non_empty_list_has_correct_head",
+  "test_case_007": "test_can_push_to_non_empty_list",
+  "test_case_008": "test_pushing_to_empty_list_changes_head",
+  "test_case_009": "test_can_pop_from_non_empty_list",
+  "test_case_010": "test_pop_from_singleton_list_removes_head",
+  "test_case_011": "test_error_on_empty_list_pop",
+  "test_case_012": "test_push_and_pop",
+  "test_case_013": "test_singleton_list_head_has_no_next",
+  "test_case_014": "test_non_empty_list_traverse",
+  "test_case_015": "test_empty_linked_list_to_list_is_empty",
+  "test_case_016": "test_singleton_linked_list_to_list_list_with_singular_element",
+  "test_case_017": "test_non_empty_linked_list_to_list_is_list_with_all_elements",
+  "test_case_018": "test_reversed_empty_list_is_empty_list",
+  "test_case_019": "test_reversed_singleton_list_is_same_list",
+  "test_case_020": "test_reverse_non_empty_list"
+}

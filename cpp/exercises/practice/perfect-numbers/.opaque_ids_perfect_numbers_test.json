@@ -1,0 +1,15 @@
+{
+  "test_case_001": "Smallest perfect number is classified correctly",
+  "test_case_002": "Medium perfect number is classified correctly",
+  "test_case_003": "Large perfect number is classified correctly",
+  "test_case_004": "Smallest abundant number is classified correctly",
+  "test_case_005": "Medium abundant number is classified correctly",
+  "test_case_006": "Large abundant number is classified correctly",
+  "test_case_007": "Smallest prime deficient number is classified correctly",
+  "test_case_008": "Smallest non-prime deficient number is classified correctly",
+  "test_case_009": "Medium deficient number is classified correctly",
+  "test_case_010": "Large deficient number is classified correctly",
+  "test_case_011": "Edge case (no factors other than itself) is classified correctly",
+  "test_case_012": "Zero is rejected (as it is not a positive integer)",
+  "test_case_013": "Negative integer is rejected (as it is not a positive integer)"
+}

@@ -1,0 +1,22 @@
+{
+  "test_case_001": "2 rows, 2 columns",
+  "test_case_002": "2 rows, 2 columns",
+  "test_case_003": "2 rows, 3 columns",
+  "test_case_004": "2 rows, 3 columns",
+  "test_case_005": "4 rows, 3 columns",
+  "test_case_006": "3 rows, 3 columns",
+  "test_case_007": "1 row, 3 columns",
+  "test_case_008": "3 rows, 1 column",
+  "test_case_009": "1 row, 1 column",
+  "test_case_010": "int64 overflow",
+  "test_case_011": "uneven rows",
+  "test_case_012": "first row empty",
+  "test_case_013": "middle row empty",
+  "test_case_014": "last row empty",
+  "test_case_015": "non integer",
+  "test_case_016": "non numeric",
+  "TestCase001": "TestNew",
+  "TestCase002": "TestRows",
+  "TestCase003": "TestCols",
+  "TestCase004": "TestSet"
+}

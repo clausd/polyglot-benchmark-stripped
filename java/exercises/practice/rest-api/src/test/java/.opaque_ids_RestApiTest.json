@@ -1,0 +1,11 @@
+{
+  "testCase001": "noUsers",
+  "testCase002": "addUser",
+  "testCase003": "getSingleUser",
+  "testCase004": "bothUsersHave0Balance",
+  "testCase005": "borrowerHasNegativeBalance",
+  "testCase006": "lenderHasNegativeBalance",
+  "testCase007": "lenderOwesBorrower",
+  "testCase008": "lenderOwesBorrowerLessThanNewLoan",
+  "testCase009": "lenderOwesBorrowerSameAsNewLoan"
+}

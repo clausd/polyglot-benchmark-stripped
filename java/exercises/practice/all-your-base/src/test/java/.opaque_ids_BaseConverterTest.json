@@ -1,0 +1,22 @@
+{
+  "testCase001": "testSingleBitOneToDecimal",
+  "testCase002": "testBinaryToSingleDecimal",
+  "testCase003": "testSingleDecimalToBinary",
+  "testCase004": "testBinaryToMultipleDecimal",
+  "testCase005": "testDecimalToBinary",
+  "testCase006": "testTrinaryToHexadecimal",
+  "testCase007": "testHexadecimalToTrinary",
+  "testCase008": "test15BitInteger",
+  "testCase009": "testEmptyDigits",
+  "testCase010": "testSingleZero",
+  "testCase011": "testMultipleZeros",
+  "testCase012": "testLeadingZeros",
+  "testCase013": "testFirstBaseIsOne",
+  "testCase014": "testFirstBaseIsZero",
+  "testCase015": "testFirstBaseIsNegative",
+  "testCase016": "testNegativeDigit",
+  "testCase017": "testInvalidPositiveDigit",
+  "testCase018": "testSecondBaseIsOne",
+  "testCase019": "testSecondBaseIsZero",
+  "testCase020": "testSecondBaseIsNegative"
+}
