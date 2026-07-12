@@ -1,0 +1,6 @@
+# This file lists the test cases exposed by whenword_test.py. Kept minimal —
+# the aider benchmark grader iterates every test method regardless of what's
+# listed here; this file just documents what exists.
+
+[whenword]
+description = "whenword — five human-friendly time functions (Drew Breunig / whenwords)"

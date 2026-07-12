@@ -1,0 +1,18 @@
+{
+  "blurb": "Human-friendly time formatting and parsing: implement timeago, duration, parse_duration, human_date, and date_range.",
+  "authors": ["dbreunig"],
+  "contributors": [],
+  "files": {
+    "solution": [
+      "whenword.py"
+    ],
+    "test": [
+      "whenword_test.py"
+    ],
+    "example": [
+      ".meta/example.py"
+    ]
+  },
+  "source": "Drew Breunig — whenwords",
+  "source_url": "https://github.com/dbreunig/whenwords"
+}
