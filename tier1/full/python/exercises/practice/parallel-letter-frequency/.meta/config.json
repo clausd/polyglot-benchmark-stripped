@@ -1,0 +1,15 @@
+{
+  "authors": [
+    "run_aider_benchmark emitter-only port"
+  ],
+  "files": {
+    "solution": [
+      "parallel_letter_frequency.py"
+    ],
+    "test": [
+      "parallel_letter_frequency_test.py"
+    ],
+    "example": []
+  },
+  "blurb": "Tier-2 emitter-only: parallel-letter-frequency"
+}

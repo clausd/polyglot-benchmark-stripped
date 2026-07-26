@@ -1,0 +1,14 @@
+{
+  "test_case_001": "case_001_an_empty_board_has_no_winner",
+  "test_case_002": "case_002_x_can_win_on_a_1x1_board",
+  "test_case_003": "case_003_o_can_win_on_a_1x1_board",
+  "test_case_004": "case_004_only_edges_does_not_make_a_winner",
+  "test_case_005": "case_005_illegal_diagonal_does_not_make_a_winner",
+  "test_case_006": "case_006_nobody_wins_crossing_adjacent_angles",
+  "test_case_007": "case_007_x_wins_crossing_from_left_to_right",
+  "test_case_008": "case_008_x_wins_with_left_hand_dead_end_fork",
+  "test_case_009": "case_009_x_wins_with_right_hand_dead_end_fork",
+  "test_case_010": "case_010_o_wins_crossing_from_top_to_bottom",
+  "test_case_011": "case_011_x_wins_using_a_convoluted_path",
+  "test_case_012": "case_012_x_wins_using_a_spiral_path"
+}

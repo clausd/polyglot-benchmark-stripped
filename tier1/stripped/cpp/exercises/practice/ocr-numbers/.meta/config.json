@@ -1,0 +1,16 @@
+{
+  "authors": [
+    "run_aider_benchmark emitter-only port"
+  ],
+  "files": {
+    "solution": [
+      "ocr_numbers.h",
+      "ocr_numbers.cpp"
+    ],
+    "test": [
+      "ocr_numbers_test.cpp"
+    ],
+    "example": []
+  },
+  "blurb": "Tier-2 emitter-only: ocr-numbers"
+}

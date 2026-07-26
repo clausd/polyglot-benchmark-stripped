@@ -1,0 +1,22 @@
+{
+  "test_case_001": "test_only_a_single_book",
+  "test_case_002": "test_two_of_the_same_book",
+  "test_case_003": "test_empty_basket",
+  "test_case_004": "test_two_different_books",
+  "test_case_005": "test_three_different_books",
+  "test_case_006": "test_four_different_books",
+  "test_case_007": "test_five_different_books",
+  "test_case_008": "test_two_groups_of_four_is_cheaper_than_group_of_five_plus_group_of_three",
+  "test_case_009": "test_two_groups_of_four_is_cheaper_than_groups_of_five_and_three",
+  "test_case_010": "test_group_of_four_plus_group_of_two_is_cheaper_than_two_groups_of_three",
+  "test_case_011": "test_two_each_of_first_four_books_and_one_copy_each_of_rest",
+  "test_case_012": "test_two_copies_of_each_book",
+  "test_case_013": "test_three_copies_of_first_book_and_two_each_of_remaining",
+  "test_case_014": "test_three_each_of_first_two_books_and_two_each_of_remaining_books",
+  "test_case_015": "test_four_groups_of_four_are_cheaper_than_two_groups_each_of_five_and_three",
+  "test_case_016": "test_check_that_groups_of_four_are_created_properly_even_when_there_are_more_groups_of_three_than_groups_of_five",
+  "test_case_017": "test_one_group_of_one_and_four_is_cheaper_than_one_group_of_two_and_three",
+  "test_case_018": "test_one_group_of_one_and_two_plus_three_groups_of_four_is_cheaper_than_one_group_of_each_size",
+  "test_case_019": "test_two_groups_of_four_and_a_group_of_five",
+  "test_case_020": "test_shuffled_book_order"
+}

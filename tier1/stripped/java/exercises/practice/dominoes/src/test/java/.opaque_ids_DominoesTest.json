@@ -1,0 +1,15 @@
+{
+  "testCase001": "emtpyInputEmptyOutputTest",
+  "testCase002": "singletonInputSingletonOutput",
+  "testCase003": "singletonCantBeChainedTest",
+  "testCase004": "threeElementsTest",
+  "testCase005": "canReverseDominoesTest",
+  "testCase006": "cantBeChainedTest",
+  "testCase007": "disconnectedSimpleTest",
+  "testCase008": "disconnectedDoubleLoopTest",
+  "testCase009": "disconnectedSingleIsolatedTest",
+  "testCase010": "needBacktrackTest",
+  "testCase011": "separateLoopsTest",
+  "testCase012": "nineElementsTest",
+  "testCase013": "separateThreeDominoLoopsTest"
+}

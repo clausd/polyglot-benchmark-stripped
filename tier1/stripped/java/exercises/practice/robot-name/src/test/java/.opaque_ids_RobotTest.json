@@ -1,0 +1,7 @@
+{
+  "testCase001": "hasName",
+  "testCase002": "sameRobotsHaveSameNames",
+  "testCase003": "differentRobotsHaveDifferentNames",
+  "testCase004": "resetName",
+  "testCase005": "robotNamesAreUnique"
+}

@@ -1,0 +1,9 @@
+{
+  "test_case_001": "first generic verse",
+  "test_case_002": "last generic verse",
+  "test_case_003": "verse with 2 bottles",
+  "test_case_004": "verse with 1 bottle",
+  "test_case_005": "first two verses",
+  "test_case_006": "last three verses",
+  "test_case_007": "all verses"
+}

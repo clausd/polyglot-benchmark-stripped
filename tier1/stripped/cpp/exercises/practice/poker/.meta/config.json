@@ -1,0 +1,16 @@
+{
+  "authors": [
+    "run_aider_benchmark emitter-only port"
+  ],
+  "files": {
+    "solution": [
+      "poker.h",
+      "poker.cpp"
+    ],
+    "test": [
+      "poker_test.cpp"
+    ],
+    "example": []
+  },
+  "blurb": "Tier-1b emitter-only: poker"
+}

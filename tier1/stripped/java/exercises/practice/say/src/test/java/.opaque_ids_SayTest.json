@@ -1,0 +1,21 @@
+{
+  "testCase001": "zero",
+  "testCase002": "one",
+  "testCase003": "fourteen",
+  "testCase004": "twenty",
+  "testCase005": "twentyTwo",
+  "testCase006": "thirty",
+  "testCase007": "ninetyNine",
+  "testCase008": "oneHundred",
+  "testCase009": "oneHundredTwentyThree",
+  "testCase010": "twoHundred",
+  "testCase011": "nineHundredNinetyNine",
+  "testCase012": "oneThousand",
+  "testCase013": "oneThousandTwoHundredThirtyFour",
+  "testCase014": "oneMillion",
+  "testCase015": "oneMillionTwoThousandThreeHundredFortyFive",
+  "testCase016": "oneBillion",
+  "testCase017": "nineHundredEightySevenBillionSixHundredFiftyFourThreeHundredTwentyOneThousandOneHundredTwentyThree",
+  "testCase018": "illegalNegativeNumber",
+  "testCase019": "illegalTooBigNumber"
+}

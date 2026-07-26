@@ -1,0 +1,10 @@
+{
+  "test_case_001": "cannot attack",
+  "test_case_002": "can attack on same row",
+  "test_case_003": "can attack on same column",
+  "test_case_004": "can attack on first diagonal",
+  "test_case_005": "can attack on second diagonal",
+  "test_case_006": "can attack on third diagonal",
+  "test_case_007": "can attack on fourth diagonal",
+  "test_case_008": "cannot attack if falling diagonals are only the same when reflected across the longest falling diagonal"
+}

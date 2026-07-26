@@ -1,0 +1,20 @@
+{
+  "testCase001": "onlyASingleBook",
+  "testCase002": "twoOfSameBook",
+  "testCase003": "emptyBasket",
+  "testCase004": "twoDifferentBooks",
+  "testCase005": "threeDifferentBooks",
+  "testCase006": "fourDifferentBooks",
+  "testCase007": "fiveDifferentBooks",
+  "testCase008": "twoGroupsOfFourIsCheaperThanGroupOfFivePlusGroupOfThree",
+  "testCase009": "twoGroupsOfFourIsCheaperThanGroupsOfFiveAndThree",
+  "testCase010": "groupOfFourPlusGroupOfTwoIsCheaperThanTwoGroupsOfThree",
+  "testCase011": "twoEachOfFirst4BooksAnd1CopyEachOfRest",
+  "testCase012": "twoCopiesOfEachBook",
+  "testCase013": "threeCopiesOfFirstBookAnd2EachOfRemaining",
+  "testCase014": "threeEachOFirst2BooksAnd2EachOfRemainingBooks",
+  "testCase015": "fourGroupsOfFourAreCheaperThanTwoGroupsEachOfFiveAndThree",
+  "testCase016": "groupsOfFourAreCreatedEvenWhenThereAreMoreGroupsOfThreeThanGroupsOfFive",
+  "testCase017": "oneGroupOfOneAndFourIsCheaperThanOneGroupOfTwoAndThree",
+  "testCase018": "oneGroupOfOneAndTwoPlusThreeGroupsOfFourIsCheaperThanOneGroupOfEachSize"
+}

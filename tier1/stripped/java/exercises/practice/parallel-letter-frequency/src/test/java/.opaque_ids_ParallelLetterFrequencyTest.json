@@ -1,0 +1,15 @@
+{
+  "testCase001": "testNoTexts",
+  "testCase002": "testOneTextWithOneLetter",
+  "testCase003": "testOneTextWithMultipleLetters",
+  "testCase004": "testTwoTextsWithOneLetter",
+  "testCase005": "testTwoTextsWithMultipleLetters",
+  "testCase006": "testIgnoreLetterCasing",
+  "testCase007": "testIgnoreWhitespace",
+  "testCase008": "testIgnorePunctuation",
+  "testCase009": "testIgnoreNumbers",
+  "testCase010": "testUnicodeLetters",
+  "testCase011": "testCombinationOfLowerAndUppercaseLettersPunctuationAndWhiteSpace",
+  "testCase012": "testLargeTexts",
+  "testCase013": "testManySmallTexts"
+}

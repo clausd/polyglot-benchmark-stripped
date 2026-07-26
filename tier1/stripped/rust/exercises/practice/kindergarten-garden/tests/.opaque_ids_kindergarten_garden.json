@@ -1,0 +1,19 @@
+{
+  "test_case_001": "garden_with_single_student",
+  "test_case_002": "different_garden_with_single_student",
+  "test_case_003": "garden_with_two_students",
+  "test_case_004": "second_students_garden",
+  "test_case_005": "third_students_garden",
+  "test_case_006": "for_alice_first_students_garden",
+  "test_case_007": "for_bob_second_students_garden",
+  "test_case_008": "for_charlie",
+  "test_case_009": "for_david",
+  "test_case_010": "for_eve",
+  "test_case_011": "for_fred",
+  "test_case_012": "for_ginny",
+  "test_case_013": "for_harriet",
+  "test_case_014": "for_ileana",
+  "test_case_015": "for_joseph",
+  "test_case_016": "for_kincaid_second_to_last_students_garden",
+  "test_case_017": "for_larry_last_students_garden"
+}

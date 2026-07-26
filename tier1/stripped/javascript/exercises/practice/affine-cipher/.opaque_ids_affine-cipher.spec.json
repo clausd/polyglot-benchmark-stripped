@@ -1,0 +1,18 @@
+{
+  "test_case_001": "encode yes",
+  "test_case_002": "encode no",
+  "test_case_003": "encode OMG",
+  "test_case_004": "encode O M G",
+  "test_case_005": "encode mindblowingly",
+  "test_case_006": "encode numbers",
+  "test_case_007": "encode deep thought",
+  "test_case_008": "encode all the letters",
+  "test_case_009": "encode with a not coprime to m",
+  "test_case_010": "decode exercism",
+  "test_case_011": "decode a sentence",
+  "test_case_012": "decode numbers",
+  "test_case_013": "decode all the letters",
+  "test_case_014": "decode with no spaces in input",
+  "test_case_015": "decode with too many spaces",
+  "test_case_016": "decode with a not coprime to m"
+}

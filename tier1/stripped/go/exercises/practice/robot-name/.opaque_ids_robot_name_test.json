@@ -1,0 +1,8 @@
+{
+  "TestCase001": "TestNameValid",
+  "TestCase002": "TestNameSticks",
+  "TestCase003": "TestSuccessiveRobotsHaveDifferentNames",
+  "TestCase004": "TestResetName",
+  "TestCase005": "TestMultipleNames",
+  "TestCase006": "TestCollisions"
+}

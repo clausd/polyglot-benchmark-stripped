@@ -1,0 +1,7 @@
+{
+  "test_case_001": "name_should_match_expected_pattern",
+  "test_case_002": "different_robots_have_different_names",
+  "test_case_003": "many_different_robots_have_different_names",
+  "test_case_004": "new_name_should_match_expected_pattern",
+  "test_case_005": "new_name_is_different_from_old_name"
+}

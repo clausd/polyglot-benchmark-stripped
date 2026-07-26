@@ -1,0 +1,15 @@
+{
+  "test_case_001": "empty string",
+  "test_case_002": "two characters in a row",
+  "test_case_003": "two characters in a column",
+  "test_case_004": "simple",
+  "test_case_005": "single line",
+  "test_case_006": "first line longer than second line",
+  "test_case_007": "second line longer than first line",
+  "test_case_008": "mixed line length",
+  "test_case_009": "square",
+  "test_case_010": "rectangle",
+  "test_case_011": "triangle",
+  "test_case_012": "jagged triangle",
+  "test_case_013": "many lines"
+}

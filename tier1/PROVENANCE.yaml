@@ -1,0 +1,851 @@
+# Machine-readable provenance for polyglot-benchmark-tier1
+# Regenerate with `python3 build_provenance.py`
+
+generated: 2026-07-26T06:55:05.880749
+total_cells: 168
+count_polyglot_original: 112
+count_upstream: 37
+count_handport_verified: 8
+count_emitter_only: 11
+
+cells:
+  - cell: cpp/affine-cipher
+    source: upstream
+    verified: true
+    notes: "Pulled from github.com/exercism/<lang> org repo"
+    recorded: 2026-07-26
+  - cell: cpp/alphametics
+    source: upstream
+    verified: true
+    notes: "Pulled from github.com/exercism/<lang> org repo"
+    recorded: 2026-07-26
+  - cell: cpp/beer-song
+    source: upstream
+    verified: true
+    notes: "Pulled from github.com/exercism/<lang> org repo"
+    recorded: 2026-07-26
+  - cell: cpp/book-store
+    source: handport-verified
+    verified: true
+    notes: "Ref impl written, verified 100% pass against emitted tests"
+    recorded: 2026-07-26
+  - cell: cpp/bottle-song
+    source: handport-verified
+    verified: true
+    notes: "Ref impl written, verified 100% pass against emitted tests"
+    recorded: 2026-07-26
+  - cell: cpp/bowling
+    source: handport-verified
+    verified: true
+    notes: "Ref impl written, verified 100% pass against emitted tests"
+    recorded: 2026-07-26
+  - cell: cpp/connect
+    source: emitter-only
+    verified: false
+    notes: "Tests emitted from canonical-data.json; no same-language ref impl"
+    recorded: 2026-07-26
+  - cell: cpp/dominoes
+    source: emitter-only
+    verified: false
+    notes: "Tests emitted from canonical-data.json; no same-language ref impl"
+    recorded: 2026-07-26
+  - cell: cpp/food-chain
+    source: upstream
+    verified: true
+    notes: "Pulled from github.com/exercism/<lang> org repo"
+    recorded: 2026-07-26
+  - cell: cpp/forth
+    source: emitter-only
+    verified: false
+    notes: "Tests emitted from canonical-data.json; no same-language ref impl"
+    recorded: 2026-07-26
+  - cell: cpp/grade-school
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: cpp/kindergarten-garden
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: cpp/ocr-numbers
+    source: emitter-only
+    verified: false
+    notes: "Tests emitted from canonical-data.json; no same-language ref impl"
+    recorded: 2026-07-26
+  - cell: cpp/palindrome-products
+    source: emitter-only
+    verified: false
+    notes: "Tests emitted from canonical-data.json; no same-language ref impl"
+    recorded: 2026-07-26
+  - cell: cpp/parallel-letter-frequency
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: cpp/phone-number
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: cpp/pig-latin
+    source: upstream
+    verified: true
+    notes: "Pulled from github.com/exercism/<lang> org repo"
+    recorded: 2026-07-26
+  - cell: cpp/poker
+    source: emitter-only
+    verified: false
+    notes: "Tests emitted from canonical-data.json; no same-language ref impl"
+    recorded: 2026-07-26
+  - cell: cpp/queen-attack
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: cpp/robot-name
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: cpp/say
+    source: upstream
+    verified: true
+    notes: "Pulled from github.com/exercism/<lang> org repo"
+    recorded: 2026-07-26
+  - cell: cpp/scale-generator
+    source: emitter-only
+    verified: false
+    notes: "Tests emitted from canonical-data.json; no same-language ref impl"
+    recorded: 2026-07-26
+  - cell: cpp/simple-linked-list
+    source: upstream
+    verified: true
+    notes: "Pulled from github.com/exercism/<lang> org repo"
+    recorded: 2026-07-26
+  - cell: cpp/transpose
+    source: handport-verified
+    verified: true
+    notes: "Ref impl written, verified 100% pass against emitted tests"
+    recorded: 2026-07-26
+  - cell: cpp/two-bucket
+    source: upstream
+    verified: true
+    notes: "Pulled from github.com/exercism/<lang> org repo"
+    recorded: 2026-07-26
+  - cell: cpp/variable-length-quantity
+    source: handport-verified
+    verified: true
+    notes: "Ref impl written, verified 100% pass against emitted tests"
+    recorded: 2026-07-26
+  - cell: cpp/wordy
+    source: handport-verified
+    verified: true
+    notes: "Ref impl written, verified 100% pass against emitted tests"
+    recorded: 2026-07-26
+  - cell: cpp/zebra-puzzle
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: go/affine-cipher
+    source: upstream
+    verified: true
+    notes: "Pulled from github.com/exercism/<lang> org repo"
+    recorded: 2026-07-26
+  - cell: go/alphametics
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: go/beer-song
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: go/book-store
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: go/bottle-song
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: go/bowling
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: go/connect
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: go/dominoes
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: go/food-chain
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: go/forth
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: go/grade-school
+    source: upstream
+    verified: true
+    notes: "Pulled from github.com/exercism/<lang> org repo"
+    recorded: 2026-07-26
+  - cell: go/kindergarten-garden
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: go/ocr-numbers
+    source: upstream
+    verified: true
+    notes: "Pulled from github.com/exercism/<lang> org repo"
+    recorded: 2026-07-26
+  - cell: go/palindrome-products
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: go/parallel-letter-frequency
+    source: upstream
+    verified: true
+    notes: "Pulled from github.com/exercism/<lang> org repo"
+    recorded: 2026-07-26
+  - cell: go/phone-number
+    source: upstream
+    verified: true
+    notes: "Pulled from github.com/exercism/<lang> org repo"
+    recorded: 2026-07-26
+  - cell: go/pig-latin
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: go/poker
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: go/queen-attack
+    source: upstream
+    verified: true
+    notes: "Pulled from github.com/exercism/<lang> org repo"
+    recorded: 2026-07-26
+  - cell: go/robot-name
+    source: upstream
+    verified: true
+    notes: "Pulled from github.com/exercism/<lang> org repo"
+    recorded: 2026-07-26
+  - cell: go/say
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: go/scale-generator
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: go/simple-linked-list
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: go/transpose
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: go/two-bucket
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: go/variable-length-quantity
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: go/wordy
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: go/zebra-puzzle
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: java/affine-cipher
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: java/alphametics
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: java/beer-song
+    source: upstream
+    verified: true
+    notes: "Pulled from github.com/exercism/<lang> org repo"
+    recorded: 2026-07-26
+  - cell: java/book-store
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: java/bottle-song
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: java/bowling
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: java/connect
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: java/dominoes
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: java/food-chain
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: java/forth
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: java/grade-school
+    source: upstream
+    verified: true
+    notes: "Pulled from github.com/exercism/<lang> org repo"
+    recorded: 2026-07-26
+  - cell: java/kindergarten-garden
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: java/ocr-numbers
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: java/palindrome-products
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: java/parallel-letter-frequency
+    source: upstream
+    verified: true
+    notes: "Pulled from github.com/exercism/<lang> org repo"
+    recorded: 2026-07-26
+  - cell: java/phone-number
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: java/pig-latin
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: java/poker
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: java/queen-attack
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: java/robot-name
+    source: upstream
+    verified: true
+    notes: "Pulled from github.com/exercism/<lang> org repo"
+    recorded: 2026-07-26
+  - cell: java/say
+    source: upstream
+    verified: true
+    notes: "Pulled from github.com/exercism/<lang> org repo"
+    recorded: 2026-07-26
+  - cell: java/scale-generator
+    source: emitter-only
+    verified: false
+    notes: "Tests emitted from canonical-data.json; no same-language ref impl"
+    recorded: 2026-07-26
+  - cell: java/simple-linked-list
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: java/transpose
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: java/two-bucket
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: java/variable-length-quantity
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: java/wordy
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: java/zebra-puzzle
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: javascript/affine-cipher
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: javascript/alphametics
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: javascript/beer-song
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: javascript/book-store
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: javascript/bottle-song
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: javascript/bowling
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: javascript/connect
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: javascript/dominoes
+    source: upstream
+    verified: true
+    notes: "Pulled from github.com/exercism/<lang> org repo"
+    recorded: 2026-07-26
+  - cell: javascript/food-chain
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: javascript/forth
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: javascript/grade-school
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: javascript/kindergarten-garden
+    source: upstream
+    verified: true
+    notes: "Pulled from github.com/exercism/<lang> org repo"
+    recorded: 2026-07-26
+  - cell: javascript/ocr-numbers
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: javascript/palindrome-products
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: javascript/parallel-letter-frequency
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: javascript/phone-number
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: javascript/pig-latin
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: javascript/poker
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: javascript/queen-attack
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: javascript/robot-name
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: javascript/say
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: javascript/scale-generator
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: javascript/simple-linked-list
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: javascript/transpose
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: javascript/two-bucket
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: javascript/variable-length-quantity
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: javascript/wordy
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: javascript/zebra-puzzle
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: python/affine-cipher
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: python/alphametics
+    source: upstream
+    verified: true
+    notes: "Pulled from github.com/exercism/<lang> org repo"
+    recorded: 2026-07-26
+  - cell: python/beer-song
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: python/book-store
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: python/bottle-song
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: python/bowling
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: python/connect
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: python/dominoes
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: python/food-chain
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: python/forth
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: python/grade-school
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: python/kindergarten-garden
+    source: upstream
+    verified: true
+    notes: "Pulled from github.com/exercism/<lang> org repo"
+    recorded: 2026-07-26
+  - cell: python/ocr-numbers
+    source: upstream
+    verified: true
+    notes: "Pulled from github.com/exercism/<lang> org repo"
+    recorded: 2026-07-26
+  - cell: python/palindrome-products
+    source: upstream
+    verified: true
+    notes: "Pulled from github.com/exercism/<lang> org repo"
+    recorded: 2026-07-26
+  - cell: python/parallel-letter-frequency
+    source: emitter-only
+    verified: false
+    notes: "Tests emitted from canonical-data.json; no same-language ref impl"
+    recorded: 2026-07-26
+  - cell: python/phone-number
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: python/pig-latin
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: python/poker
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: python/queen-attack
+    source: upstream
+    verified: true
+    notes: "Pulled from github.com/exercism/<lang> org repo"
+    recorded: 2026-07-26
+  - cell: python/robot-name
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: python/say
+    source: upstream
+    verified: true
+    notes: "Pulled from github.com/exercism/<lang> org repo"
+    recorded: 2026-07-26
+  - cell: python/scale-generator
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: python/simple-linked-list
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: python/transpose
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: python/two-bucket
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: python/variable-length-quantity
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: python/wordy
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: python/zebra-puzzle
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: rust/affine-cipher
+    source: upstream
+    verified: true
+    notes: "Pulled from github.com/exercism/<lang> org repo"
+    recorded: 2026-07-26
+  - cell: rust/alphametics
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: rust/beer-song
+    source: upstream
+    verified: true
+    notes: "Pulled from github.com/exercism/<lang> org repo"
+    recorded: 2026-07-26
+  - cell: rust/book-store
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: rust/bottle-song
+    source: upstream
+    verified: true
+    notes: "Pulled from github.com/exercism/<lang> org repo"
+    recorded: 2026-07-26
+  - cell: rust/bowling
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: rust/connect
+    source: emitter-only
+    verified: false
+    notes: "Tests emitted from canonical-data.json; no same-language ref impl"
+    recorded: 2026-07-26
+  - cell: rust/dominoes
+    source: upstream
+    verified: true
+    notes: "Pulled from github.com/exercism/<lang> org repo"
+    recorded: 2026-07-26
+  - cell: rust/food-chain
+    source: handport-verified
+    verified: true
+    notes: "Ref impl written, verified 100% pass against emitted tests"
+    recorded: 2026-07-26
+  - cell: rust/forth
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: rust/grade-school
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: rust/kindergarten-garden
+    source: upstream
+    verified: true
+    notes: "Pulled from github.com/exercism/<lang> org repo"
+    recorded: 2026-07-26
+  - cell: rust/ocr-numbers
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: rust/palindrome-products
+    source: upstream
+    verified: true
+    notes: "Pulled from github.com/exercism/<lang> org repo"
+    recorded: 2026-07-26
+  - cell: rust/parallel-letter-frequency
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: rust/phone-number
+    source: upstream
+    verified: true
+    notes: "Pulled from github.com/exercism/<lang> org repo"
+    recorded: 2026-07-26
+  - cell: rust/pig-latin
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: rust/poker
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: rust/queen-attack
+    source: upstream
+    verified: true
+    notes: "Pulled from github.com/exercism/<lang> org repo"
+    recorded: 2026-07-26
+  - cell: rust/robot-name
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: rust/say
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: rust/scale-generator
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: rust/simple-linked-list
+    source: upstream
+    verified: true
+    notes: "Pulled from github.com/exercism/<lang> org repo"
+    recorded: 2026-07-26
+  - cell: rust/transpose
+    source: handport-verified
+    verified: true
+    notes: "Ref impl written, verified 100% pass against emitted tests"
+    recorded: 2026-07-26
+  - cell: rust/two-bucket
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: rust/variable-length-quantity
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: rust/wordy
+    source: polyglot-original
+    verified: true
+    notes: "Existed in Aider-AI/polyglot-benchmark before this project"
+    recorded: 2026-07-26
+  - cell: rust/zebra-puzzle
+    source: emitter-only
+    verified: false
+    notes: "Tests emitted from canonical-data.json; no same-language ref impl"
+    recorded: 2026-07-26

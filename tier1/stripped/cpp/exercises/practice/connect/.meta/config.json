@@ -1,0 +1,16 @@
+{
+  "authors": [
+    "run_aider_benchmark emitter-only port"
+  ],
+  "files": {
+    "solution": [
+      "connect.h",
+      "connect.cpp"
+    ],
+    "test": [
+      "connect_test.cpp"
+    ],
+    "example": []
+  },
+  "blurb": "Tier-1b emitter-only: connect"
+}

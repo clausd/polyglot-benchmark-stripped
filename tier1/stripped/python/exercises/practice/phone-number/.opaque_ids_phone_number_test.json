@@ -1,0 +1,23 @@
+{
+  "test_case_001": "test_cleans_the_number",
+  "test_case_002": "test_cleans_numbers_with_dots",
+  "test_case_003": "test_cleans_numbers_with_multiple_spaces",
+  "test_case_004": "test_invalid_when_9_digits",
+  "test_case_005": "test_invalid_when_11_digits_does_not_start_with_a_1",
+  "test_case_006": "test_valid_when_11_digits_and_starting_with_1",
+  "test_case_007": "test_valid_when_11_digits_and_starting_with_1_even_with_punctuation",
+  "test_case_008": "test_invalid_when_more_than_11_digits",
+  "test_case_009": "test_invalid_with_letters",
+  "test_case_010": "test_invalid_with_punctuations",
+  "test_case_011": "test_invalid_if_area_code_starts_with_0",
+  "test_case_012": "test_invalid_if_area_code_starts_with_1",
+  "test_case_013": "test_invalid_if_exchange_code_starts_with_0",
+  "test_case_014": "test_invalid_if_exchange_code_starts_with_1",
+  "test_case_015": "test_invalid_if_area_code_starts_with_0_on_valid_11_digit_number",
+  "test_case_016": "test_invalid_if_area_code_starts_with_1_on_valid_11_digit_number",
+  "test_case_017": "test_invalid_if_exchange_code_starts_with_0_on_valid_11_digit_number",
+  "test_case_018": "test_invalid_if_exchange_code_starts_with_1_on_valid_11_digit_number",
+  "test_case_019": "test_area_code",
+  "test_case_020": "test_pretty_print",
+  "test_case_021": "test_pretty_print_with_full_us_phone_number"
+}

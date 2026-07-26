@@ -1,0 +1,19 @@
+{
+  "testCase001": "singleStudent",
+  "testCase002": "singleStudent2",
+  "testCase003": "twoStudents",
+  "testCase004": "oneGardenSecondStudent",
+  "testCase005": "oneGardenThirdStudent",
+  "testCase006": "fullGardenForAlice",
+  "testCase007": "fullGardenForBob",
+  "testCase008": "fullGardenForCharlie",
+  "testCase009": "fullGardenForDavid",
+  "testCase010": "fullGardenForEve",
+  "testCase011": "fullGardenForFred",
+  "testCase012": "fullGardenForGinny",
+  "testCase013": "fullGardenForHarriet",
+  "testCase014": "fullGardenForIleana",
+  "testCase015": "fullGardenForJoseph",
+  "testCase016": "fullGardenForKincaid",
+  "testCase017": "fullGardenForLarry"
+}

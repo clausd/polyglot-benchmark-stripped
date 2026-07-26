@@ -1,0 +1,19 @@
+{
+  "authors": [
+    "run_aider_benchmark hand-port"
+  ],
+  "files": {
+    "solution": [
+      "bowling.h",
+      "bowling.cpp"
+    ],
+    "test": [
+      "bowling_test.cpp"
+    ],
+    "example": [
+      ".meta/example.cpp",
+      ".meta/example.h"
+    ]
+  },
+  "blurb": "Tier-1 hand-port: bowling"
+}

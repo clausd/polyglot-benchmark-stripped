@@ -1,0 +1,11 @@
+{
+  "test_case_001": "new_list_is_empty",
+  "test_case_002": "push_increments_length",
+  "test_case_003": "pop_decrements_length",
+  "test_case_004": "is_empty",
+  "test_case_005": "pop_returns_head_element_and_removes_it",
+  "test_case_006": "peek_returns_reference_to_head_element_but_does_not_remove_it",
+  "test_case_007": "from_slice",
+  "test_case_008": "reverse",
+  "test_case_009": "into_vector"
+}

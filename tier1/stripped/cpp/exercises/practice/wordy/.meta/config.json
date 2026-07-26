@@ -1,0 +1,19 @@
+{
+  "authors": [
+    "run_aider_benchmark hand-port"
+  ],
+  "files": {
+    "solution": [
+      "wordy.h",
+      "wordy.cpp"
+    ],
+    "test": [
+      "wordy_test.cpp"
+    ],
+    "example": [
+      ".meta/example.cpp",
+      ".meta/example.h"
+    ]
+  },
+  "blurb": "Tier-1 hand-port: wordy"
+}

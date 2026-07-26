@@ -1,0 +1,21 @@
+{
+  "test_case_001": "test_partial_garden_garden_with_single_student",
+  "test_case_002": "test_partial_garden_different_garden_with_single_student",
+  "test_case_003": "test_partial_garden_garden_with_two_students",
+  "test_case_004": "test_partial_garden_second_student_s_garden",
+  "test_case_005": "test_partial_garden_third_student_s_garden",
+  "test_case_006": "test_full_garden_for_alice_first_student_s_garden",
+  "test_case_007": "test_full_garden_for_bob_second_student_s_garden",
+  "test_case_008": "test_full_garden_for_charlie",
+  "test_case_009": "test_full_garden_for_david",
+  "test_case_010": "test_full_garden_for_eve",
+  "test_case_011": "test_full_garden_for_fred",
+  "test_case_012": "test_full_garden_for_ginny",
+  "test_case_013": "test_full_garden_for_harriet",
+  "test_case_014": "test_full_garden_for_ileana",
+  "test_case_015": "test_full_garden_for_joseph",
+  "test_case_016": "test_full_garden_for_kincaid_second_to_last_student_s_garden",
+  "test_case_017": "test_full_garden_for_larry_last_student_s_garden",
+  "test_case_018": "test_students_are_unordered_first_student",
+  "test_case_019": "test_students_are_unordered_last_student"
+}

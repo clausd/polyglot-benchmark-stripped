@@ -1,0 +1,17 @@
+{
+  "authors": [
+    "run_aider_benchmark hand-port"
+  ],
+  "files": {
+    "solution": [
+      "src/lib.rs"
+    ],
+    "test": [
+      "tests/food-chain.rs"
+    ],
+    "example": [
+      ".meta/example.rs"
+    ]
+  },
+  "blurb": "Tier-1 hand-port: food-chain"
+}

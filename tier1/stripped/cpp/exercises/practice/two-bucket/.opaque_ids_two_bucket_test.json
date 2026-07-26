@@ -1,0 +1,5 @@
+{
+  "test_case_001": "Not possible to reach the goal",
+  "test_case_002": "With the same buckets but a different goal, then it is possible",
+  "test_case_003": "Goal larger than both buckets is impossible"
+}

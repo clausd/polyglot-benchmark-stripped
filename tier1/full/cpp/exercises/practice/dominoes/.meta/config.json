@@ -1,0 +1,16 @@
+{
+  "authors": [
+    "run_aider_benchmark emitter-only port"
+  ],
+  "files": {
+    "solution": [
+      "dominoes.h",
+      "dominoes.cpp"
+    ],
+    "test": [
+      "dominoes_test.cpp"
+    ],
+    "example": []
+  },
+  "blurb": "Tier-2 emitter-only: dominoes"
+}

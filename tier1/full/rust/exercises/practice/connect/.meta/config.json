@@ -1,0 +1,15 @@
+{
+  "authors": [
+    "run_aider_benchmark emitter-only port"
+  ],
+  "files": {
+    "solution": [
+      "src/lib.rs"
+    ],
+    "test": [
+      "tests/connect.rs"
+    ],
+    "example": []
+  },
+  "blurb": "Tier-1b emitter-only: connect"
+}

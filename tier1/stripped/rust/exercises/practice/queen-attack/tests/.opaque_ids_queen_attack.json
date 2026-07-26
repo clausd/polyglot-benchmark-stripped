@@ -1,0 +1,15 @@
+{
+  "test_case_001": "queen_with_a_valid_position",
+  "test_case_002": "queen_must_have_positive_row",
+  "test_case_003": "queen_must_have_row_on_board",
+  "test_case_004": "queen_must_have_positive_column",
+  "test_case_005": "queen_must_have_column_on_board",
+  "test_case_006": "cannot_attack",
+  "test_case_007": "can_attack_on_same_row",
+  "test_case_008": "can_attack_on_same_column",
+  "test_case_009": "can_attack_on_first_diagonal",
+  "test_case_010": "can_attack_on_second_diagonal",
+  "test_case_011": "can_attack_on_third_diagonal",
+  "test_case_012": "can_attack_on_fourth_diagonal",
+  "test_case_013": "cannot_attack_if_falling_diagonals_are_only_the_same_when_reflected_across_the_longest_falling_diagonal"
+}

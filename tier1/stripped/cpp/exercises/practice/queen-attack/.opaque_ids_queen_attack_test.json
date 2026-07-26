@@ -1,0 +1,16 @@
+{
+  "test_case_001": "newly_placed_queen_with_a_valid_position",
+  "test_case_002": "newly_placed_queen_must_have_positive_row",
+  "test_case_003": "newly_placed_queen_must_have_row_on_board",
+  "test_case_004": "newly_placed_queen_must_have_positive_column",
+  "test_case_005": "newly_placed_queen_must_have_column_on_board",
+  "test_case_006": "queen_positions_must_be_distinct",
+  "test_case_007": "queens_cannot_attack",
+  "test_case_008": "queens_can_attack_on_same_row",
+  "test_case_009": "queens_can_attack_on_same_column",
+  "test_case_010": "queens_can_attack_on_first_diagonal",
+  "test_case_011": "queens_can_attack_on_second_diagonal",
+  "test_case_012": "queens_can_attack_on_third_diagonal",
+  "test_case_013": "queens_can_attack_on_fourth_diagonal",
+  "test_case_014": "queens_cannot_attack_if_falling_diagonals_are_only_the_same_when_reflected_across_the_longest_falling_diagonal"
+}

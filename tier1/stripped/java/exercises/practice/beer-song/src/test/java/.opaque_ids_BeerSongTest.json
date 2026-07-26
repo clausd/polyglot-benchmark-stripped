@@ -1,0 +1,10 @@
+{
+  "testCase001": "singFirstVerse",
+  "testCase002": "singLastGenericVerse",
+  "testCase003": "verseWithTwoBottles",
+  "testCase004": "verseWithOneBottle",
+  "testCase005": "verseWithZeroBottles",
+  "testCase006": "singFirstTwoVerses",
+  "testCase007": "singLastThreeVerses",
+  "testCase008": "singEntireSong"
+}

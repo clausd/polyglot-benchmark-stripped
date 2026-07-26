@@ -1,0 +1,14 @@
+{
+  "test_case_001": "case_001_empty_string",
+  "test_case_002": "case_002_two_characters_in_a_row",
+  "test_case_003": "case_003_two_characters_in_a_column",
+  "test_case_004": "case_004_simple",
+  "test_case_005": "case_005_single_line",
+  "test_case_006": "case_006_first_line_longer_than_second_line",
+  "test_case_007": "case_007_second_line_longer_than_first_line",
+  "test_case_008": "case_008_mixed_line_length",
+  "test_case_009": "case_009_square",
+  "test_case_010": "case_010_rectangle",
+  "test_case_011": "case_011_triangle",
+  "test_case_012": "case_012_jagged_triangle"
+}

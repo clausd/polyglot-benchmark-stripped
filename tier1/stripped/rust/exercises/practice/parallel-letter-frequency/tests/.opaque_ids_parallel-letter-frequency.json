@@ -1,0 +1,12 @@
+{
+  "test_case_001": "no_texts",
+  "test_case_002": "one_letter",
+  "test_case_003": "case_insensitivity",
+  "test_case_004": "many_empty_lines",
+  "test_case_005": "many_times_same_text",
+  "test_case_006": "punctuation_doesnt_count",
+  "test_case_007": "numbers_dont_count",
+  "test_case_008": "all_three_anthems_1_worker",
+  "test_case_009": "all_three_anthems_3_workers",
+  "test_case_010": "non_integer_multiple_of_threads"
+}

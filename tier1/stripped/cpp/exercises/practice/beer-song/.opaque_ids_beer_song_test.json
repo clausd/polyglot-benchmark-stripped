@@ -1,0 +1,7 @@
+{
+  "test_case_001": "prints_an_arbitrary_verse",
+  "test_case_002": "handles_1_bottle",
+  "test_case_003": "handles_0_bottles",
+  "test_case_004": "sings_several_verses",
+  "test_case_005": "sings_the_rest_of_the_verses"
+}

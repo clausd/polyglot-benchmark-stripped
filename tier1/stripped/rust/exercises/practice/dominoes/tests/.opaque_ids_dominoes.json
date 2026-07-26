@@ -1,0 +1,15 @@
+{
+  "test_case_001": "empty_input_empty_output",
+  "test_case_002": "singleton_input_singleton_output",
+  "test_case_003": "singleton_that_can_t_be_chained",
+  "test_case_004": "three_elements",
+  "test_case_005": "can_reverse_dominoes",
+  "test_case_006": "can_t_be_chained",
+  "test_case_007": "disconnected_simple",
+  "test_case_008": "disconnected_double_loop",
+  "test_case_009": "disconnected_single_isolated",
+  "test_case_010": "need_backtrack",
+  "test_case_011": "separate_loops",
+  "test_case_012": "nine_elements",
+  "test_case_013": "separate_three_domino_loops"
+}

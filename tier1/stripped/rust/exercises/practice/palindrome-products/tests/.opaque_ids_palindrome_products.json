@@ -1,0 +1,15 @@
+{
+  "test_case_001": "find_the_smallest_palindrome_from_single_digit_factors",
+  "test_case_002": "find_the_largest_palindrome_from_single_digit_factors",
+  "test_case_003": "find_the_smallest_palindrome_from_double_digit_factors",
+  "test_case_004": "find_the_largest_palindrome_from_double_digit_factors",
+  "test_case_005": "find_the_smallest_palindrome_from_triple_digit_factors",
+  "test_case_006": "find_the_largest_palindrome_from_triple_digit_factors",
+  "test_case_007": "find_the_smallest_palindrome_from_four_digit_factors",
+  "test_case_008": "find_the_largest_palindrome_from_four_digit_factors",
+  "test_case_009": "empty_result_for_smallest_if_no_palindrome_in_the_range",
+  "test_case_010": "empty_result_for_largest_if_no_palindrome_in_the_range",
+  "test_case_011": "error_result_for_smallest_if_min_is_more_than_max",
+  "test_case_012": "error_result_for_largest_if_min_is_more_than_max",
+  "test_case_013": "smallest_product_does_not_use_the_smallest_factor"
+}

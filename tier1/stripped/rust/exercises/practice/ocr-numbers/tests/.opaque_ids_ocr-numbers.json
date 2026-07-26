@@ -1,0 +1,19 @@
+{
+  "test_case_001": "input_with_lines_not_multiple_of_four_is_error",
+  "test_case_002": "input_with_columns_not_multiple_of_three_is_error",
+  "test_case_003": "unrecognized_characters_return_question_mark",
+  "test_case_004": "recognizes_0",
+  "test_case_005": "recognizes_1",
+  "test_case_006": "recognizes_2",
+  "test_case_007": "recognizes_3",
+  "test_case_008": "recognizes_4",
+  "test_case_009": "recognizes_5",
+  "test_case_010": "recognizes_6",
+  "test_case_011": "recognizes_7",
+  "test_case_012": "recognizes_8",
+  "test_case_013": "recognizes_9",
+  "test_case_014": "recognizes_110101100",
+  "test_case_015": "replaces_only_garbled_numbers_with_question_mark",
+  "test_case_016": "recognizes_string_of_decimal_numbers",
+  "test_case_017": "numbers_across_multiple_lines_are_joined_by_commas"
+}

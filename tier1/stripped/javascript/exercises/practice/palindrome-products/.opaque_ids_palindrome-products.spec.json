@@ -1,0 +1,13 @@
+{
+  "test_case_001": "smallest palindrome from single digit factors",
+  "test_case_002": "largest palindrome from single digit factors",
+  "test_case_003": "smallest palindrome from double digit factors",
+  "test_case_004": "largest palindrome from double digit factors",
+  "test_case_005": "smallest palindrome from triple digit factors",
+  "test_case_006": "largest palindrome from triple digit factors",
+  "test_case_007": "smallest palindrome from four digit factors",
+  "test_case_008": "empty result for smallest if no palindrome in range",
+  "test_case_009": "empty result for largest if no palindrome in range",
+  "test_case_010": "error for smallest if min is more than max",
+  "test_case_011": "error for largest if min is more than max"
+}

@@ -1,0 +1,21 @@
+{
+  "testCase001": "rosterReturnsAnEmptyListIfThereAreNoStudentsEnrolled",
+  "testCase002": "addAStudent",
+  "testCase003": "addingAStudentAddsThemToTheSortedRoster",
+  "testCase004": "addingMultipleStudentsInTheSameGrade",
+  "testCase005": "addingMoreStudentsAddsThemToTheSameSortedRoster",
+  "testCase006": "cannotAddStudentsToSameGradeInTheRosterMoreThanOnce",
+  "testCase007": "studentNotAddedToSameGradeInTheRosterMoreThanOnce",
+  "testCase008": "addingStudentsInMultipleGrades",
+  "testCase009": "addingStudentsToDifferentGradesAddsThemToTheSameSortedRoster",
+  "testCase010": "cannotAddSameStudentToMultipleGradesInTheRoster",
+  "testCase011": "studentNotAddedToMultipleGradesInTheRoster",
+  "testCase012": "studentsAreSortedByGradeInTheRoster",
+  "testCase013": "studentsAreSortedByNameInTheRoster",
+  "testCase014": "studentsAreSortedByGradeAndThenByNameInTheRoster",
+  "testCase015": "gradeIsEmptyIfNoStudentsInTheRoster",
+  "testCase016": "gradeIsEmptyIfNoStudentsInThatGrade",
+  "testCase017": "studentNotAddedToTheSameGradeMoreThanOnce",
+  "testCase018": "studentNotAddedToMultipleGrades",
+  "testCase019": "studentsAreSortedByNameInAGrade"
+}

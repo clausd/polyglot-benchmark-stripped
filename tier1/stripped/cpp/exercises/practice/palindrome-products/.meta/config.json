@@ -1,0 +1,16 @@
+{
+  "authors": [
+    "run_aider_benchmark emitter-only port"
+  ],
+  "files": {
+    "solution": [
+      "palindrome_products.h",
+      "palindrome_products.cpp"
+    ],
+    "test": [
+      "palindrome_products_test.cpp"
+    ],
+    "example": []
+  },
+  "blurb": "Tier-2 emitter-only: palindrome-products"
+}

@@ -1,0 +1,19 @@
+{
+  "test_case_001": "case_001_recognizes_0",
+  "test_case_002": "case_002_recognizes_1",
+  "test_case_003": "case_003_unreadable_but_correctly_sized_inputs_return",
+  "test_case_004": "case_004_input_with_a_number_of_lines_that_is_not_a_multiple_of_four_raises_an_error",
+  "test_case_005": "case_005_input_with_a_number_of_columns_that_is_not_a_multiple_of_three_raises_an_error",
+  "test_case_006": "case_006_recognizes_110101100",
+  "test_case_007": "case_007_garbled_numbers_in_a_string_are_replaced_with",
+  "test_case_008": "case_008_recognizes_2",
+  "test_case_009": "case_009_recognizes_3",
+  "test_case_010": "case_010_recognizes_4",
+  "test_case_011": "case_011_recognizes_5",
+  "test_case_012": "case_012_recognizes_6",
+  "test_case_013": "case_013_recognizes_7",
+  "test_case_014": "case_014_recognizes_8",
+  "test_case_015": "case_015_recognizes_9",
+  "test_case_016": "case_016_recognizes_string_of_decimal_numbers",
+  "test_case_017": "case_017_numbers_separated_by_empty_lines_are_recognized_lines_are_joined_by_commas"
+}

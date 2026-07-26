@@ -1,0 +1,19 @@
+{
+  "authors": [
+    "run_aider_benchmark hand-port"
+  ],
+  "files": {
+    "solution": [
+      "bottle_song.h",
+      "bottle_song.cpp"
+    ],
+    "test": [
+      "bottle_song_test.cpp"
+    ],
+    "example": [
+      ".meta/example.cpp",
+      ".meta/example.h"
+    ]
+  },
+  "blurb": "Tier-1 hand-port: bottle-song"
+}

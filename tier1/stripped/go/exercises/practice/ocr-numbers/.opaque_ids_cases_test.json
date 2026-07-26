@@ -1,0 +1,19 @@
+{
+  "test_case_001": "Recognizes 0",
+  "test_case_002": "Recognizes 1",
+  "test_case_003": "Unreadable but correctly sized inputs return ?",
+  "test_case_004": "Input with a number of lines that is not a multiple of four raises an error",
+  "test_case_005": "Input with a number of columns that is not a multiple of three raises an error",
+  "test_case_006": "Recognizes 110101100",
+  "test_case_007": "Garbled numbers in a string are replaced with ?",
+  "test_case_008": "Recognizes 2",
+  "test_case_009": "Recognizes 3",
+  "test_case_010": "Recognizes 4",
+  "test_case_011": "Recognizes 5",
+  "test_case_012": "Recognizes 6",
+  "test_case_013": "Recognizes 7",
+  "test_case_014": "Recognizes 8",
+  "test_case_015": "Recognizes 9",
+  "test_case_016": "Recognizes string of decimal numbers",
+  "test_case_017": "Numbers separated by empty lines are recognized. Lines are joined by commas."
+}

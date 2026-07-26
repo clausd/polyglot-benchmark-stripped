@@ -1,0 +1,15 @@
+{
+  "test_case_001": "no texts",
+  "test_case_002": "one text with one letter",
+  "test_case_003": "one text with multiple letters",
+  "test_case_004": "two texts with one letter",
+  "test_case_005": "two texts with multiple letters",
+  "test_case_006": "ignore letter casing",
+  "test_case_007": "ignore whitespace",
+  "test_case_008": "ignore punctuation",
+  "test_case_009": "ignore numbers",
+  "test_case_010": "combination of lower- and uppercase letters, punctuation and white space",
+  "test_case_011": "large texts",
+  "test_case_012": "many small texts",
+  "test_case_013": "benchmark"
+}

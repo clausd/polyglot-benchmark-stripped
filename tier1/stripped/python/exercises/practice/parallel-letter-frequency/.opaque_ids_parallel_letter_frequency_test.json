@@ -1,0 +1,15 @@
+{
+  "test_case_001": "test_case_001_no_texts",
+  "test_case_002": "test_case_002_one_text_with_one_letter",
+  "test_case_003": "test_case_003_one_text_with_multiple_letters",
+  "test_case_004": "test_case_004_two_texts_with_one_letter",
+  "test_case_005": "test_case_005_two_texts_with_multiple_letters",
+  "test_case_006": "test_case_006_ignore_letter_casing",
+  "test_case_007": "test_case_007_ignore_whitespace",
+  "test_case_008": "test_case_008_ignore_punctuation",
+  "test_case_009": "test_case_009_ignore_numbers",
+  "test_case_010": "test_case_010_unicode_letters",
+  "test_case_011": "test_case_011_combination_of_lower_and_uppercase_letters_punctuation_and_white_space",
+  "test_case_012": "test_case_012_large_texts",
+  "test_case_013": "test_case_013_many_small_texts"
+}

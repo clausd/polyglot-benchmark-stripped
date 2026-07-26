@@ -1,0 +1,8 @@
+{
+  "test_case_001": "Should not have a chain",
+  "test_case_002": "Should have a chain",
+  "test_case_003": "The number of dominoes in the output equals the number of dominoes in the input.",
+  "test_case_004": "For each adjacent pair of dominoes ... (a, b), (c, d) ...: b is equal to c.",
+  "test_case_005": "For the dominoes on the ends (a, b) ... (c, d): a is equal to d.",
+  "test_case_006": "Should have the same dominoes"
+}

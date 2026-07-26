@@ -1,0 +1,12 @@
+{
+  "test_case_001": "puzzle with three letters",
+  "test_case_002": "solution must have unique value for each letter",
+  "test_case_003": "leading zero solution is invalid",
+  "test_case_004": "puzzle with two digits final carry",
+  "test_case_005": "puzzle with four letters",
+  "test_case_006": "puzzle with six letters",
+  "test_case_007": "puzzle with seven letters",
+  "test_case_008": "puzzle with eight letters",
+  "test_case_009": "puzzle with ten letters",
+  "test_case_010": "puzzle with ten letters and 199 addends"
+}

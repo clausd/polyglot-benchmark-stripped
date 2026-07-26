@@ -1,0 +1,12 @@
+{
+  "test_case_001": "EmptyListHasSizeZero",
+  "test_case_002": "SingletonListHasSizeOne",
+  "test_case_003": "NonEmptyListHasCorrectSize",
+  "test_case_004": "ListHasCorrectSizeAfterPop",
+  "test_case_005": "ListHasCorrectSizeAfterPopAndPush",
+  "test_case_006": "PopFromSize1",
+  "test_case_007": "PopFromSizeTwo",
+  "test_case_008": "PopAndPushList",
+  "test_case_009": "ReverseEmptyList",
+  "test_case_010": "ReverseNonEmptyList"
+}

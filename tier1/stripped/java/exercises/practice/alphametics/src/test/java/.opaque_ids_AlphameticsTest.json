@@ -1,0 +1,12 @@
+{
+  "testCase001": "testThreeLetters",
+  "testCase002": "testUniqueValue",
+  "testCase003": "testLeadingZero",
+  "testCase004": "testTwoDigitsFinalCarry",
+  "testCase005": "testFourLetters",
+  "testCase006": "testSixLetters",
+  "testCase007": "testSevenLetters",
+  "testCase008": "testEightLetters",
+  "testCase009": "testTenLetters",
+  "testCase010": "testTenLetters41Addends"
+}

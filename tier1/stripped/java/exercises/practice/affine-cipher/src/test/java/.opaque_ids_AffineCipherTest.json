@@ -1,0 +1,18 @@
+{
+  "testCase001": "testEncodeYes",
+  "testCase002": "testEncodeNo",
+  "testCase003": "testEncodeOMG",
+  "testCase004": "testEncodeO_M_G",
+  "testCase005": "testEncodeMindBlowingly",
+  "testCase006": "testEncodeNumbers",
+  "testCase007": "testEncodeDeepThought",
+  "testCase008": "testEncodeAllTheLetters",
+  "testCase009": "testEncodeThrowsMeaningfulException",
+  "testCase010": "testDecodeExercism",
+  "testCase011": "testDecodeSentence",
+  "testCase012": "testDecodeNumbers",
+  "testCase013": "testDecodeAllTheLetters",
+  "testCase014": "testDecodeWithNoSpaces",
+  "testCase015": "testDecodeWithTooManySpaces",
+  "testCase016": "testDecodeThrowsMeaningfulException"
+}

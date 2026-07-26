@@ -1,0 +1,18 @@
+{
+  "test_case_001": "recognizes zero",
+  "test_case_002": "recognizes one",
+  "test_case_003": "recognizes two",
+  "test_case_004": "recognizes three",
+  "test_case_005": "recognizes four",
+  "test_case_006": "recognizes five",
+  "test_case_007": "recognizes six",
+  "test_case_008": "recognizes seven",
+  "test_case_009": "recognizes eight",
+  "test_case_010": "recognizes nine",
+  "test_case_011": "recognizes ten",
+  "test_case_012": "identifies garble",
+  "test_case_013": "converts 110101100",
+  "test_case_014": "identifies garble mixed in",
+  "test_case_015": "converts 1234567890",
+  "test_case_016": "converts 123 456 789"
+}

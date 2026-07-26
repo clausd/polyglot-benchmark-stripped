@@ -1,0 +1,12 @@
+{
+  "testCase001": "anEmptyBoardHasNoWinner",
+  "testCase002": "xCanWinOnA1x1Board",
+  "testCase003": "oCanWinOnA1x1Board",
+  "testCase004": "onlyEdgesDoesNotMakeAWinner",
+  "testCase005": "illegalDiagonalDoesNotMakeAWinner",
+  "testCase006": "nobodyWinsCrossingAdjacentAngles",
+  "testCase007": "xWinsCrossingFromLeftToRight",
+  "testCase008": "oWinsCrossingFromTopToBottom",
+  "testCase009": "xWinsUsingConvolutedPath",
+  "testCase010": "xWinsUsingASpiralPath"
+}

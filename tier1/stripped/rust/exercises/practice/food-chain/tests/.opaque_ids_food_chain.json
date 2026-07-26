@@ -1,0 +1,12 @@
+{
+  "test_case_001": "case_001_fly",
+  "test_case_002": "case_002_spider",
+  "test_case_003": "case_003_bird",
+  "test_case_004": "case_004_cat",
+  "test_case_005": "case_005_dog",
+  "test_case_006": "case_006_goat",
+  "test_case_007": "case_007_cow",
+  "test_case_008": "case_008_horse",
+  "test_case_009": "case_009_multiple_verses",
+  "test_case_010": "case_010_full_song"
+}

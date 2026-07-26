@@ -1,0 +1,12 @@
+{
+  "test_case_001": "valid limits 1-9",
+  "test_case_002": "valid limits 10-99",
+  "test_case_003": "valid limits 100-999",
+  "test_case_004": "no palindromes",
+  "test_case_005": "fmin > fmax",
+  "test_case_006": "bonus test 1: error for negative limits",
+  "test_case_007": "bonus test 1: no error for negative limits",
+  "test_case_008": "bonus test 2",
+  "test_case_009": "bonus test 2",
+  "TestCase001": "TestPalindromeProducts"
+}

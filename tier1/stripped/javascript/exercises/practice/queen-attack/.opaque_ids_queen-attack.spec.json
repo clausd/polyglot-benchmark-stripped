@@ -1,0 +1,21 @@
+{
+  "test_case_001": "queen with a valid position",
+  "test_case_002": "queen must have positive row",
+  "test_case_003": "queen must have row on board",
+  "test_case_004": "queen must have positive column",
+  "test_case_005": "queen must have column on board",
+  "test_case_006": "two queens cannot occupy the same space",
+  "test_case_007": "queens cannot attack",
+  "test_case_008": "queens can attack when they are on the same row",
+  "test_case_009": "queens can attack when they are on the same column",
+  "test_case_010": "queens can attack diagonally",
+  "test_case_011": "queens can attack another diagonally",
+  "test_case_012": "queens can attack yet another diagonally",
+  "test_case_013": "queens can attack diagonally, really",
+  "test_case_014": "queens can attack on a north-east/south-west diagonal",
+  "test_case_015": "queens can attack on another ne/sw diagonal",
+  "test_case_016": "board",
+  "test_case_017": "board with queens at their starting positions",
+  "test_case_018": "board with the black queen at her starting positions",
+  "test_case_019": "board with queens at the edges"
+}

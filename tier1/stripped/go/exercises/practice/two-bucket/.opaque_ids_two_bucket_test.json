@@ -1,0 +1,7 @@
+{
+  "test_case_001": "Invalid first bucket size",
+  "test_case_002": "Invalid second bucket size",
+  "test_case_003": "Invalid goal amount",
+  "test_case_004": "Invalid start bucket name",
+  "TestCase001": "TestSolve"
+}

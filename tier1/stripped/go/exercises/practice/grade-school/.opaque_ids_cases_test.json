@@ -1,0 +1,22 @@
+{
+  "test_case_001": "Add a student",
+  "test_case_002": "Adding multiple students in the same grade in the roster",
+  "test_case_003": "Cannot add student to same grade in the roster more than once",
+  "test_case_004": "Adding students in multiple grades",
+  "test_case_005": "Cannot add same student to multiple grades in the roster",
+  "test_case_006": "Roster is empty when no student is added",
+  "test_case_007": "Student is added to the roster",
+  "test_case_008": "Multiple students in the same grade are added to the roster",
+  "test_case_009": "Student not added to same grade in the roster more than once",
+  "test_case_010": "Students in multiple grades are added to the roster",
+  "test_case_011": "Student not added to multiple grades in the roster",
+  "test_case_012": "Students are sorted by grades in the roster",
+  "test_case_013": "Students are sorted by name in the roster",
+  "test_case_014": "Students are sorted by grades and then by name in the roster",
+  "test_case_015": "Grade is empty if no students in the roster",
+  "test_case_016": "Grade is empty if no students in that grade",
+  "test_case_017": "Student not added to same grade more than once",
+  "test_case_018": "Student not added to multiple grades",
+  "test_case_019": "Student not added to other grade for multiple grades",
+  "test_case_020": "Students are sorted by name in a grade"
+}

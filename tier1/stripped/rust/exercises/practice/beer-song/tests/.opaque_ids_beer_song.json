@@ -1,0 +1,10 @@
+{
+  "test_case_001": "first_generic_verse",
+  "test_case_002": "last_generic_verse",
+  "test_case_003": "verse_with_2_bottles",
+  "test_case_004": "verse_with_1_bottle",
+  "test_case_005": "verse_with_0_bottles",
+  "test_case_006": "first_two_verses",
+  "test_case_007": "last_three_verses",
+  "test_case_008": "all_verses"
+}

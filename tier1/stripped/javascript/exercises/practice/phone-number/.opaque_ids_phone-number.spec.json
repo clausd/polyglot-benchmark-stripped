@@ -1,0 +1,20 @@
+{
+  "test_case_001": "cleans the number",
+  "test_case_002": "cleans numbers with dots",
+  "test_case_003": "cleans numbers with multiple spaces",
+  "test_case_004": "invalid when 9 digits",
+  "test_case_005": "invalid when 11 digits does not start with a 1",
+  "test_case_006": "valid when 11 digits and starting with 1",
+  "test_case_007": "valid when 11 digits and starting with 1 even with punctuation",
+  "test_case_008": "invalid when more than 11 digits",
+  "test_case_009": "invalid with letters",
+  "test_case_010": "invalid with punctuations",
+  "test_case_011": "invalid if area code starts with 0",
+  "test_case_012": "invalid if area code starts with 1",
+  "test_case_013": "invalid if exchange code starts with 0",
+  "test_case_014": "invalid if exchange code starts with 1",
+  "test_case_015": "invalid if area code starts with 0 on valid 11-digit number",
+  "test_case_016": "invalid if area code starts with 1 on valid 11-digit number",
+  "test_case_017": "invalid if exchange code starts with 0 on valid 11-digit number",
+  "test_case_018": "invalid if exchange code starts with 1 on valid 11-digit number"
+}

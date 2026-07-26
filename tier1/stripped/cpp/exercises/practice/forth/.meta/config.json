@@ -1,0 +1,16 @@
+{
+  "authors": [
+    "run_aider_benchmark emitter-only port"
+  ],
+  "files": {
+    "solution": [
+      "forth.h",
+      "forth.cpp"
+    ],
+    "test": [
+      "forth_test.cpp"
+    ],
+    "example": []
+  },
+  "blurb": "Tier-1b emitter-only: forth"
+}

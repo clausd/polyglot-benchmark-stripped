@@ -1,0 +1,11 @@
+{
+  "test_case_001": "measure_using_bucket_one_of_size_3_and_bucket_two_of_size_5_start_with_bucket_one",
+  "test_case_002": "measure_using_bucket_one_of_size_3_and_bucket_two_of_size_5_start_with_bucket_two",
+  "test_case_003": "measure_using_bucket_one_of_size_7_and_bucket_two_of_size_11_start_with_bucket_one",
+  "test_case_004": "measure_using_bucket_one_of_size_7_and_bucket_two_of_size_11_start_with_bucket_two",
+  "test_case_005": "measure_one_step_using_bucket_one_of_size_1_and_bucket_two_of_size_3_start_with_bucket_two",
+  "test_case_006": "measure_using_bucket_one_of_size_2_and_bucket_two_of_size_3_start_with_bucket_one_and_end_with_bucket_two",
+  "test_case_007": "not_possible_to_reach_the_goal",
+  "test_case_008": "with_the_same_buckets_but_a_different_goal_then_it_is_possible",
+  "test_case_009": "goal_larger_than_both_buckets_is_impossible"
+}

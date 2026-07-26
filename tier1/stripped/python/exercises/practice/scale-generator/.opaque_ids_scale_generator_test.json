@@ -1,0 +1,19 @@
+{
+  "test_case_001": "test_chromatic_scale_with_sharps",
+  "test_case_002": "test_chromatic_scale_with_flats",
+  "test_case_003": "test_simple_major_scale",
+  "test_case_004": "test_major_scale_with_sharps",
+  "test_case_005": "test_major_scale_with_flats",
+  "test_case_006": "test_minor_scale_with_sharps",
+  "test_case_007": "test_minor_scale_with_flats",
+  "test_case_008": "test_dorian_mode",
+  "test_case_009": "test_mixolydian_mode",
+  "test_case_010": "test_lydian_mode",
+  "test_case_011": "test_phrygian_mode",
+  "test_case_012": "test_locrian_mode",
+  "test_case_013": "test_harmonic_minor",
+  "test_case_014": "test_octatonic",
+  "test_case_015": "test_hexatonic",
+  "test_case_016": "test_pentatonic",
+  "test_case_017": "test_enigmatic"
+}
